@@ -1,0 +1,434 @@
+{
+  "date": "2026-11-29",
+  "generated_at": "11:29",
+  "cards": [
+    {
+      "title": "中国电信用8192张昇腾训出285B开源模型",
+      "what": "中国电信发布 Xing4.1-Preview，总参数 2850 亿、单 token 激活 170 亿，采用 MoE 架构，支持百万 token 上下文，主打代码与长程 Agent 任务。据量子位报道，该模型全程用 8192 张昇腾 910C 和昇思 MindSpore 训练，权重已开源并开放 API，同时公开 32 页技术报告。",
+      "background": "此前国产算力训练千亿级模型鲜有完整公开的训练方案，外界通常只看到「跑通」结论。据 IDC 2026 年上半年统计，国内非 GPU 加速器出货量首次在半年度周期内超过 GPU。中国电信此前已通过 TeleChat 系列和 Xing4.0-29B 逐步积累国产集群训练经验。",
+      "why": "这是国产芯片首次公开千亿级模型的完整训练方法，包括架构选型、八千卡集群方案和 Agent 后训练流程。对准备在昇腾上搭集群的团队，这些已验证的算子、通信和显存管理细节可直接参照，降低了从零复现的成本。",
+      "next": "团队称正在昇腾平台训练万亿参数模型。若 285B 上验证的方案能迁移到万亿规模，国产集群训练更大模型的门槛会进一步降低；但报道也提到万亿训练中出现过 Loss 更低而评测反降的误差问题，说明扩展仍存在不确定性。",
+      "confidence": "中",
+      "importance": 5,
+      "terms": [],
+      "sources": [
+        {
+          "name": "量子位",
+          "url": "https://www.qbitai.com/2026/11/513535.html"
+        }
+      ]
+    },
+    {
+      "title": "阿伦森称AI实验室或已掌握未公开密码分析突破",
+      "what": "美国理论计算机科学家斯科特·阿伦森11月25日和27日在个人博客发文称，OpenAI和Anthropic近期在数学及理论计算机科学领域取得突破，包括证明矩阵乘法指数为9/4、证明VNP不等于VP、改进傅里叶变换线性电路复杂度界限。他还表示，据多个可靠消息来源，他几乎可以确定AI实验室掌握一项或多项尚未公开的重大密码分析突破，但未掌握具体细节。",
+      "background": "阿伦森是理论计算机科学领域知名学者，其博客常讨论复杂性理论与AI交叉问题。近期AI实验室在数学证明上接连取得进展，引发学界对AI能否攻克长期悬而未决难题的讨论。阿伦森据此推测P≠NP证明可能不再遥远，但他强调P≠NP本身不意味着RSA等加密系统已被破解。",
+      "why": "若AI实验室确实掌握未公开的密码分析突破，可能对现有密码系统的安全假设构成潜在威胁，影响范围从互联网加密到金融基础设施。同时，AI在复杂性理论上的进展若属实，将改变数学研究的范式，但阿伦森本人也强调相关突破的具体影响仍有待观察。",
+      "next": "由于阿伦森未披露细节，短期内难以核实这些密码分析突破的性质与影响。若相关实验室选择公开，可能引发密码学界对现有加密标准安全性的重新评估；若保持沉默，学界可能通过后续论文或复现实验逐步验证。前提是这些突破真实存在且可被独立检验。",
+      "confidence": "中",
+      "importance": 5,
+      "terms": [
+        {
+          "term": "P≠NP",
+          "gloss": "计算复杂性理论中最重要的未解问题之一，问的是：所有能被快速验证解的问题，是否也都能被快速求解。若P≠NP成立，则许多密码系统的安全性有了理论根基；但证明它本身并不直接破解任何具体加密方案。"
+        },
+        {
+          "term": "VNP",
+          "gloss": "计算复杂性理论中的一个类，可视为NP在代数电路下的类比。证明VNP不等于VP意味着某些代数计算问题本质上难以高效求解，与P≠NP问题结构相似但针对代数模型。"
+        }
+      ],
+      "sources": [
+        {
+          "name": "界面新闻",
+          "url": "https://www.jiemian.com/article/15386699.html"
+        }
+      ]
+    },
+    {
+      "title": "OpenAI 反诉苹果窃取商业机密",
+      "what": "当地时间 11 月 27 日，OpenAI 在美国加州圣何塞联邦法院对苹果提起反诉，指控苹果窃取其商业机密并阻挠其与硬件供应商合作。今年 7 月苹果曾以窃取商业机密为由起诉 OpenAI，此次反诉使双方进入互诉状态。OpenAI 在诉状中称苹果「不择手段地进行不公平竞争」，并利用规模和财力阻碍竞争。两家公司均未立即回应置评请求。",
+      "background": "OpenAI 正筹备推出新的个人设备，并称这些设备有望在苹果视为自家地盘的领域胜过苹果。分析认为这类设备可能不再依赖传统应用或操作系统，从而分走消费者对 iPhone 的关注。苹果 7 月的起诉与 OpenAI 此次反诉，使双方围绕 AI 硬件主导权的矛盾公开化。",
+      "why": "诉讼结果可能影响 AI 设备能否绕开现有应用与操作系统生态。若 OpenAI 的设备路线成立，硬件入口的竞争将从手机延伸到以 AI 为核心的新形态终端，苹果最畅销产品 iPhone 的注意力份额面临分流。",
+      "next": "案件将进入证据开示与管辖权博弈阶段，短期内难有裁决。若 OpenAI 的设备发布节奏不变，双方可能在法庭外同时展开供应商与渠道争夺；前提是法院不颁布临时禁令。目前双方均未公开回应，具体诉求细节仍待诉状全文披露。",
+      "confidence": "中",
+      "importance": 4,
+      "terms": [],
+      "sources": [
+        {
+          "name": "极客公园",
+          "url": "http://www.geekpark.net/news/374621"
+        }
+      ]
+    },
+    {
+      "title": "Azure AI Gateway 独立 GA，按网关收费",
+      "what": "微软将 Azure AI Gateway 从 Azure API Management 中拆出，作为独立服务正式可用。它统一代理对多家模型和 MCP 工具的访问，支持按优先级、权重或自定义条件路由与故障转移。每网关每月 1 万次免费请求，2027 年 1 月 1 日起计费：每网关每月 500 美元含 1000 万次请求，超出每百万次 20 美元。",
+      "background": "该服务三个月前以 API Management 专用层进入公开预览，当时仅两个区域、无 SLA、无定价。GA 后微软将其定位为 hub-and-spoke 的中心，Foundry 项目作为 spoke 共享部署；私有网络、Defender 与 Purview 工具调用防护仍在预览。有评论者质疑 Foundry 已提供 RBAC、令牌配额和模型路由，为何还需第二个网关。",
+      "why": "它把跨厂商模型调用和 MCP 工具访问收敛到一个入口，并按用户、团队、应用、代理和厂商追踪 token 与估算成本，预算超限即拦截新请求。对多模型、多代理的生产系统，这提供了应用层之外的统一治理点；但预算基于估算而非账单，且关联 Foundry 后不阻止直连，需私有端点和 RBAC 强制走网关。",
+      "next": "若企业采纳，模型流量可能逐步从直连 SDK 迁到网关别名，但迁移工具和 APIOps 支持有限，短期或出现 IaC 与手工配置混用。计费启动后，500 美元起步价是否被中小团队接受尚待观察；私有网络 GA 前，安全敏感场景可能仍观望。前提是微软按计划在计费时公布各区域价格。",
+      "confidence": "中",
+      "importance": 4,
+      "terms": [
+        {
+          "term": "MCP",
+          "gloss": "Model Context Protocol，一种让 AI 应用以统一接口发现和调用外部工具与数据源的协议；网关可联邦多个 MCP 服务器并把 OpenAPI 规范转成 MCP 工具。"
+        },
+        {
+          "term": "hub-and-spoke",
+          "gloss": "中心辐射式架构：一个中心网关统一承接流量，多个后端（此处为 Foundry 项目）作为辐射节点共享部署并可互相故障转移。"
+        }
+      ],
+      "sources": [
+        {
+          "name": "InfoQ 英文",
+          "url": "https://www.infoq.com/news/2026/11/azure-ai-gateway-ga/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+        }
+      ]
+    },
+    {
+      "title": "Google 为 MaxText 加入四种上下文并行策略",
+      "what": "Google 在其开源 JAX 训练框架 MaxText 中集成四种上下文并行策略：All-Gather、All-to-All（Ulysses）、P2P（Ring Attention）和 A2A+P2P（USP）。据 InfoQ 报道，这些策略让模型可在 Cloud TPU 上以最长 1400 万 token 的上下文训练。Google 称在 Llama 3.1 8b 上，400 万 token 序列长度下达到 70% MFU。",
+      "background": "Google 工程师指出，上下文窗口三年内从 128K–200K token 增长到 1M–2M，面向 10M token 训练的模型正在出现。长序列训练会遇到两个瓶颈：注意力计算量随序列长度平方增长，激活值和 KV 缓存随序列长度线性增长。上下文并行把序列分散到多块芯片上，避免每块芯片都保存完整序列。",
+      "why": "长上下文能力此前多集中在推理侧，训练侧的系统限制更早出现。MaxText 把四种策略的取舍公开化：它们在 HBM 占用、通信与计算重叠能力、以及可扩展性是否受 KV 头数量限制上各不相同。对自研长上下文训练的团队，这是一份可参照的工程方案。",
+      "next": "Google 列出两个后续方向：支持滑动窗口与全局注意力混合的架构，以及 Gated Delta Net、Kimi Delta Attention 等线性注意力；并优化 Tokamax kernel、改进 P2P 反向传播、按模型和上下文长度给出 TPU 配方。若这些落地，长上下文训练的成本门槛可能进一步下降。",
+      "confidence": "中",
+      "importance": 4,
+      "terms": [
+        {
+          "term": "MFU",
+          "gloss": "Model FLOPs Utilization，模型浮点运算利用率，指训练时实际用于模型计算的算力占硬件峰值算力的比例，用来衡量训练效率。"
+        },
+        {
+          "term": "KV 缓存",
+          "gloss": "key-value cache，推理或训练时缓存注意力中的键和值向量，避免重复计算；其占用随序列长度线性增长，是长上下文的主要显存开销之一。"
+        }
+      ],
+      "sources": [
+        {
+          "name": "InfoQ 英文",
+          "url": "https://www.infoq.com/news/2026/11/google-long-context-training/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+        }
+      ]
+    },
+    {
+      "title": "特斯拉申请收购德国机床商 Emag 以掌控 Optimus 供应链",
+      "what": "据德国《商报》报道，特斯拉已请求德国联邦卡特尔局批准收购机床制造商 Emag。Emag 位于斯图加特附近萨拉赫，生产用于批量制造金属零部件的机床和生产系统，包括人形机器人所用的驱动系统。特斯拉新设公司 Tesla Machining Technologies Management SE，其营业地址设在 Emag 总部。交易仍需反垄断批准。",
+      "background": "特斯拉上月已在弗里蒙特启动 Optimus 生产，使用原 Model S 和 Model X 产线厂房，弗里蒙特目标年产 100 万台，筹建中的得州产线目标最高 1000 万台。德国已有数十条 Optimus 子生产线制造并测试后运往弗里蒙特。Emag 因机床行业放缓处境艰难，此前在寻找投资者并宣布裁员，萨拉赫总部约 300 人。",
+      "why": "收购 Emag 意味着特斯拉把 Optimus 量产所需的机床和驱动系统制造环节纳入内部，减少对外部设备供应商的依赖。在 Optimus 产能目标远高于当前实际产量的情况下，掌控上游制造设备是量产爬坡的关键一步，也反映人形机器人竞争正从算法延伸到制造装备。",
+      "next": "若德国联邦卡特尔局批准，交易细节预计未来几周披露。特斯拉可能借 Emag 的机床能力在德国扩大 Optimus 零部件产线；但审批结果、Emag 裁员计划如何与收购整合，以及 Optimus 实际产量能否接近目标，目前均不确定。",
+      "confidence": "中",
+      "importance": 3,
+      "terms": [],
+      "sources": [
+        {
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/034/034.htm"
+        }
+      ]
+    },
+    {
+      "title": "三星自研人形机器人将于 CES 2027 首秀，主打工厂作业",
+      "what": "韩媒《电子新闻》报道，三星电子将于明年 1 月 CES 2027 首次展示自研人形机器人，这是今年 7 月成立的 CEO 直属 RX 业务推进室的首份成果。11 月 26 日，三星董事会观看演示，重点为全身控制、机械臂与机械手抓取操控等精细作业能力。机器人通过模仿人类动作并结合虚拟环境训练。三星未公布规格、性能及名称。",
+      "background": "三星今年初提出到 2030 年将国内外工厂改造为 AI 自主工厂，分阶段引入人形制造机器人，此次展示的机器人将优先用于自有工厂。行业竞争正从行走与全身运动能力延伸至手部作业能力，三星将量产折叠屏铰链积累的超精密加工技术用于机械手。",
+      "why": "三星选择以工厂实际作业而非炫技动作作为商业化起点，并计划用全球生产基地验证性能、积累训练数据。若成立，人形机器人落地路径可能从通用场景转向自有产线，手部精细操作成为竞争焦点。",
+      "next": "若 CES 2027 展示顺利，三星可能先在自有工厂小批量试用，再逐步扩展。但具体规格、成本和量产时间均未公布，2030 年 AI 自主工厂目标能否按期推进，取决于手部作业可靠性与数据积累速度。",
+      "confidence": "中",
+      "importance": 3,
+      "terms": [
+        {
+          "term": "RX 业务推进室",
+          "gloss": "三星电子今年 7 月成立的 CEO 直属机器人体验业务推进组织，负责统筹人形机器人研发与商业化，此次展示是其首份成果。"
+        }
+      ],
+      "sources": [
+        {
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/034/056.htm"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "Hacker News",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "Techmeme",
+      "count": 15,
+      "error": ""
+    },
+    {
+      "name": "TechCrunch",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "The Verge",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "Ars Technica",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "Wired",
+      "count": 50,
+      "error": ""
+    },
+    {
+      "name": "MIT Technology Review",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "VentureBeat AI",
+      "count": 0,
+      "error": "请求失败"
+    },
+    {
+      "name": "The Register",
+      "count": 50,
+      "error": ""
+    },
+    {
+      "name": "Engadget",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "IEEE Spectrum",
+      "count": 30,
+      "error": ""
+    },
+    {
+      "name": "Tom's Hardware",
+      "count": 50,
+      "error": ""
+    },
+    {
+      "name": "Hugging Face Blog",
+      "count": 60,
+      "error": ""
+    },
+    {
+      "name": "OpenAI News",
+      "count": 60,
+      "error": ""
+    },
+    {
+      "name": "Google DeepMind",
+      "count": 60,
+      "error": ""
+    },
+    {
+      "name": "NVIDIA Blog",
+      "count": 18,
+      "error": ""
+    },
+    {
+      "name": "Microsoft Research",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "Import AI",
+      "count": 0,
+      "error": "请求失败"
+    },
+    {
+      "name": "Simon Willison",
+      "count": 30,
+      "error": ""
+    },
+    {
+      "name": "SemiAnalysis",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "arXiv cs.AI",
+      "count": 25,
+      "error": ""
+    },
+    {
+      "name": "arXiv cs.LG",
+      "count": 25,
+      "error": ""
+    },
+    {
+      "name": "Reddit r/MachineLearning",
+      "count": 0,
+      "error": "请求失败"
+    },
+    {
+      "name": "Reddit r/LocalLLaMA",
+      "count": 0,
+      "error": "请求失败"
+    },
+    {
+      "name": "GitHub Trending",
+      "count": 16,
+      "error": ""
+    },
+    {
+      "name": "Google Research",
+      "count": 60,
+      "error": ""
+    },
+    {
+      "name": "Apple ML Research",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "AWS Machine Learning",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "PyTorch Blog",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "BAIR",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "CNBC Technology",
+      "count": 30,
+      "error": ""
+    },
+    {
+      "name": "Crunchbase News",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "Platformer",
+      "count": 15,
+      "error": ""
+    },
+    {
+      "name": "Sifted",
+      "count": 24,
+      "error": ""
+    },
+    {
+      "name": "Data Center Dynamics",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "EE Times",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "GitHub Blog",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "Lobsters",
+      "count": 25,
+      "error": ""
+    },
+    {
+      "name": "The New Stack",
+      "count": 0,
+      "error": "请求失败"
+    },
+    {
+      "name": "InfoQ 英文",
+      "count": 15,
+      "error": ""
+    },
+    {
+      "name": "TLDR AI",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "arXiv cs.CL",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "arXiv cs.CV",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "雷峰网",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "量子位",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "钛媒体",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "IT之家",
+      "count": 60,
+      "error": ""
+    },
+    {
+      "name": "新浪科技",
+      "count": 15,
+      "error": ""
+    },
+    {
+      "name": "Solidot",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "爱范儿",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "少数派",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "阮一峰的网络日志",
+      "count": 3,
+      "error": ""
+    },
+    {
+      "name": "InfoQ 中文",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "OSCHINA",
+      "count": 50,
+      "error": ""
+    },
+    {
+      "name": "极客公园",
+      "count": 30,
+      "error": ""
+    },
+    {
+      "name": "界面新闻",
+      "count": 30,
+      "error": ""
+    }
+  ],
+  "degraded": false,
+  "degraded_reason": ""
+}
