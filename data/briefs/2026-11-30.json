@@ -1,0 +1,428 @@
+{
+  "date": "2026-11-30",
+  "generated_at": "11:56",
+  "cards": [
+    {
+      "title": "亚马逊拟向其他企业出售自研 AI 芯片",
+      "what": "据彭博社报道，亚马逊 CEO 安迪·贾西在财报电话会议上明确表示，公司将大举进军自研 AI 芯片销售市场，向其他企业出售芯片，打造数十亿美元规模业务。负责芯片业务的彼得·德桑蒂斯称，自研芯片已有能力挑战英伟达、AMD 和谷歌，即将推出的 Trainium4 在列。亚马逊还以 75 亿美元收购 Decart AI 的技术资产和团队，以解决芯片软件适配问题。",
+      "background": "亚马逊此前主要通过 AWS 出租芯片使用权，而非直接出售。贾西曾称若直接出售，芯片部门可能对应年规模 500 亿美元的业务，高管透露该业务同比增长超 100%。软件适配问题此前一直制约其芯片业务发展，而台积电产能有限、客户高度集中于 OpenAI 和 Anthropic 也是待解难题。",
+      "why": "若亚马逊直接卖芯片，将从云服务商变成英伟达的正面竞争者，为企业客户提供英伟达之外的第二个采购选项。但成败取决于软件栈成熟度和供应保障，这两点此前正是客户流失的原因。",
+      "next": "亚马逊预计在周一开幕的 AWS re:Invent 大会上进一步介绍自研芯片和模型。若软件适配和台积电产能问题得到缓解，首批芯片可能按报道所述于 2027 年末交付客户数据中心；但客户能否从 OpenAI、Anthropic 之外扩展，仍是关键不确定性。",
+      "confidence": "中",
+      "importance": 5,
+      "terms": [
+        {
+          "term": "Trainium4",
+          "gloss": "亚马逊自研的第四代 AI 训练芯片，属于 Trainium 系列，最初设计目的是训练 AI 模型。"
+        }
+      ],
+      "sources": [
+        {
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/034/264.htm"
+        }
+      ]
+    },
+    {
+      "title": "美收紧芯片管制，中国AI模型差距或扩大",
+      "what": "美国商务部工业与安全局（BIS）本月出台规则，阻止中国企业使用位于境外数据中心的英伟达芯片，堵住此前通过海外算力租用获取先进芯片的通道。据路透社报道，Z.AI 下一代旗舰模型已落后于原定进度，Moonshot 预计开发周期将拉长。CNBC 称，新云服务商被告知，若算力将租给中国公司，就不能采购英伟达芯片。",
+      "background": "英伟达最先进芯片本就禁止对华出口，中国企业此前主要靠境外数据中心、较旧英伟达芯片和华为昇腾等国产芯片组合训练模型。Futurum Group 分析师 Nick Patience 对 CNBC 表示，新规比前几轮更关键，因为它针对的是中国实验室依赖的主要绕道方式——在东南亚等地租用英伟达算力。与此同时，OpenAI 和 Anthropic 也在打击针对中国公司的模型蒸馏行为。",
+      "why": "中国开源权重模型此前被认为正在缩小与美国的差距，新规直接打击前沿规模训练。Patience 认为，受冲击最大的是 Z.AI 计划中的 3 万亿参数级模型这类前沿训练，而中国实验室最擅长的小型高效开源模型短期内受影响较小，因为国内算力可能够用。若美国实验室的反蒸馏措施奏效，这些小型模型将失去学习来源，质量提升可能在 2027 年放缓。",
+      "next": "据 Patience 判断，在华为等国产芯片形成足够供应量之前，美中顶尖前沿模型的差距可能在 2027 年前持续扩大。值得观察的是中国实验室是否维持开源权重模型的发布节奏，这关系到其全球影响力。前提是 BIS 新规执行到位、反蒸馏措施确实有效；若国产芯片产能提前放量，这一判断需修正。",
+      "confidence": "中",
+      "importance": 4,
+      "terms": [
+        {
+          "term": "模型蒸馏",
+          "gloss": "用一个更强模型的输出或答案来训练另一个模型，使后者以较低成本获得接近的能力。"
+        },
+        {
+          "term": "开源权重",
+          "gloss": "模型训练完成后公开参数权重，任何人都可下载、部署或在此基础上继续训练，与只提供 API 访问的闭源模型相对。"
+        }
+      ],
+      "sources": [
+        {
+          "name": "CNBC Technology",
+          "url": "https://www.cnbc.com/2026/11/30/us-chip-curbs-china-ai-models.html"
+        }
+      ]
+    },
+    {
+      "title": "黄仁勋本周将就芯片走私等问题在国会作证",
+      "what": "据 The Verge 报道，Nvidia CEO 黄仁勋本周将先后在众议院和参议院作证：周二出席三个众议院委员会（含情报委员会和外交事务委员会）的闭门会议，周三由 Nvidia 总法律顾问 Tim Teter 接受部分众议院委员会闭门质询，周四出席参议院银行委员会的公开听证会。报道称，质询将集中于他与被指为中国间谍的 Alice Huang 的关系，以及公司向可能走私芯片至中国的中间商销售芯片的问题。",
+      "background": "报道称黄仁勋的 CEO 身份此前经历反复，其回归伴随特朗普被指施压要求其复职的说法。众议院民主党人、参议院少数党领袖 Chuck Schumer 已表示不会轻易放过此事，部分共和党人也对黄仁勋回归及上述施压说法持怀疑态度。",
+      "why": "这是美国国会对 Nvidia 芯片流向中国问题的一次集中公开质询，涉及出口管制执行与公司治理两条线。听证结果可能影响 Nvidia 对中间商和东南亚等地区的销售政策，也为立法者推动更严芯片出口限制提供依据。",
+      "next": "若两党在听证中形成共识，后续可能推动收紧芯片出口管制或要求企业加强客户审查；但报道未给出具体立法安排，且黄仁勋回归本身仍存党派争议，实际推进节奏取决于听证披露的内容。",
+      "confidence": "中",
+      "importance": 4,
+      "terms": [
+        {
+          "term": "出口管制",
+          "gloss": "一国政府限制特定商品、技术对外出口的法规，芯片领域常以清单和许可证方式限制先进芯片及设备流向特定国家。"
+        }
+      ],
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week"
+        }
+      ]
+    },
+    {
+      "title": "AI 基建热潮推高光网络设备价格，交付最长等 18 个月",
+      "what": "网络运营商 RETN 警告，AI 基础设施建设热潮正推高光网络设备价格，自 2026 年初以来上涨约 50%，交货周期从原本的三个月延长到 12 至 15 个月，部分订单长达 18 个月。RETN 称，运营商正与 AI 数据中心争夺芯片等硬件零部件，过去一年内存价格涨到原来的四五倍。",
+      "background": "超大规模云服务商和 AI 园区突然增加设备需求，是供应紧张的原因之一。RETN 还列出原材料短缺、专业技术人员不足、能源供应限制、地缘政治紧张和物流困难等因素。RETN 也承认，部分运营商此前为节省开支推迟网络升级，如今不得不在供应最紧张时推进建设。",
+      "why": "供应危机严重程度被 RETN 认为不亚于疫情期间。光网络设备是数据中心互联的基础设施，交付延迟会直接拖慢 AI 数据中心上线节奏。同时，网络路径多样化正从可选配置变成必备条件，客户从要求两条冗余线路提高到至少四条，进一步放大设备需求。",
+      "next": "若 AI 需求持续超过供应能力，光网络设备涨价和长交付周期可能延续。RETN 建议，在传统数据中心枢纽以外建设项目的开发商，应提前两至五年让网络运营商参与规划。运营商可能被迫更早锁定订单或调整建设时序，但这一判断取决于 AI 资本开支是否维持当前增速。",
+      "confidence": "中",
+      "importance": 4,
+      "terms": [
+        {
+          "term": "光网络设备",
+          "gloss": "用于光纤通信网络中传输、交换和路由光信号的硬件，是数据中心之间互联的基础设施。"
+        },
+        {
+          "term": "网络路径多样化",
+          "gloss": "为同一目的地提供多条物理上相互独立的网络线路，避免单点故障导致全部连接中断；若多条线路共用同一管道或线缆路由，则保护作用失效。"
+        }
+      ],
+      "sources": [
+        {
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/034/305.htm"
+        }
+      ]
+    },
+    {
+      "title": "Pinecone 发布 PostgreSQL 开源向量搜索扩展",
+      "what": "Pinecone 宣布开源 PostgreSQL 扩展 pg_pinecone，可直接在已有 pgvector 列上做向量搜索，无需 Pinecone 账号。其原生引擎使用 IVF 索引和 RaBitQ 量化，在搜索过程中应用过滤而非检索后过滤，以解决 pgvector 的 HNSW 在选择性查询上的局限。扩展完全运行在本地 PostgreSQL 内，也支持已有 pgvector 索引和可选远程引擎。",
+      "background": "向量搜索正从独立数据库向 PostgreSQL 靠拢，TensorChord 的 VectorChord、Tiger Data 的 pg_vectorsearch 等扩展也在做类似的事。pgvector 的 HNSW 采用检索后过滤，高选择性过滤会丢弃大部分候选、返回不足或增加延迟，Pinecone 称其原生引擎在搜索中过滤可避免这一问题。",
+      "why": "对已有 PostgreSQL 和 pgvector 的团队，这意味着不必迁移数据或引入独立向量库就能尝试不同索引策略，且扩展以 Apache 2.0 开源、无需账号。若其宣称的过滤时召回优势成立，会削弱独立向量数据库在中小规模场景的迁移理由。",
+      "next": "Pinecone 公布的性能数字（如 100 万条 768 维向量下索引 136 MB 对比 pgvector HNSW 的 2 GB）来自其自身基准，尚未被独立验证。接下来要看社区复现结果，尤其是租户规模差异大时召回和延迟的表现；若复现良好，其他向量库厂商可能跟进类似开源扩展。",
+      "confidence": "中",
+      "importance": 3,
+      "terms": [
+        {
+          "term": "IVF",
+          "gloss": "倒排文件索引（Inverted File Index），一种向量索引：先用聚类把向量分到若干簇，搜索时只查最相近的少数簇，以牺牲少量召回换取速度和内存效率。"
+        },
+        {
+          "term": "RaBitQ",
+          "gloss": "一种向量量化方法，把每个维度压缩到约 1 比特并附加校正值，大幅缩小索引体积，同时尽量保持距离估计精度。"
+        }
+      ],
+      "sources": [
+        {
+          "name": "InfoQ 英文",
+          "url": "https://www.infoq.com/news/2026/11/pinecone-postgresql-vector/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+        }
+      ]
+    },
+    {
+      "title": "印度 Astrobase 融资 7500 万美元造可复用火箭",
+      "what": "印度班加罗尔初创公司 Astrobase 完成 7500 万美元 A 轮全股权融资，由 Peak XV Partners 领投，阿布扎比投资局子公司等参投，累计融资 8400 万美元。公司正在研发采用全流量分级燃烧循环的 Everest 液氧甲烷发动机，目标 2029 年初首次入轨发射。",
+      "background": "印度近年向私营企业开放航天领域，据政府数据已有约 440 家航天初创公司。Astrobase 由 CoinDCX 联合创始人 Neeraj Khandelwal 与前 ISRO 推进科学家 Devakumar Thammisetty 于 2024 年创立，试图复制 SpaceX 的可复用路线，但印度本土尚无公司完成入轨验证。",
+      "why": "全流量分级燃烧是 Raptor 发动机的核心技术，工程难度高。Astrobase 尚未完成全尺寸发动机整机热试车，却已规划 60 次以上复用和 2029 年入轨，融资能否支撑其跨过发动机验证这一关键节点，是印度可复用火箭路线可行性的观察样本。",
+      "next": "若未来数月全尺寸发动机热试车成功，Astrobase 可能按计划启动发射预订并扩产至 2029 年年产约 50 台发动机；若试车失败或推迟，2029 年入轨目标及后续融资节奏都可能受影响。前提是公司披露的试车时间表准确。",
+      "confidence": "中",
+      "importance": 3,
+      "terms": [
+        {
+          "term": "全流量分级燃烧",
+          "gloss": "一种液体火箭发动机循环方式，把氧化剂和燃料分别送入各自的预燃室驱动涡轮，再全部进入主燃烧室燃烧，理论上效率更高、热负荷更分散，但系统复杂。"
+        }
+      ],
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "Hacker News",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "Techmeme",
+      "count": 15,
+      "error": ""
+    },
+    {
+      "name": "TechCrunch",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "The Verge",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "Ars Technica",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "Wired",
+      "count": 50,
+      "error": ""
+    },
+    {
+      "name": "MIT Technology Review",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "VentureBeat AI",
+      "count": 0,
+      "error": "请求失败"
+    },
+    {
+      "name": "The Register",
+      "count": 50,
+      "error": ""
+    },
+    {
+      "name": "Engadget",
+      "count": 0,
+      "error": ""
+    },
+    {
+      "name": "IEEE Spectrum",
+      "count": 30,
+      "error": ""
+    },
+    {
+      "name": "Tom's Hardware",
+      "count": 50,
+      "error": ""
+    },
+    {
+      "name": "Hugging Face Blog",
+      "count": 60,
+      "error": ""
+    },
+    {
+      "name": "OpenAI News",
+      "count": 60,
+      "error": ""
+    },
+    {
+      "name": "Google DeepMind",
+      "count": 60,
+      "error": ""
+    },
+    {
+      "name": "NVIDIA Blog",
+      "count": 18,
+      "error": ""
+    },
+    {
+      "name": "Microsoft Research",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "Import AI",
+      "count": 0,
+      "error": "请求失败"
+    },
+    {
+      "name": "Simon Willison",
+      "count": 30,
+      "error": ""
+    },
+    {
+      "name": "SemiAnalysis",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "arXiv cs.AI",
+      "count": 25,
+      "error": ""
+    },
+    {
+      "name": "arXiv cs.LG",
+      "count": 25,
+      "error": ""
+    },
+    {
+      "name": "Reddit r/MachineLearning",
+      "count": 0,
+      "error": "请求失败"
+    },
+    {
+      "name": "Reddit r/LocalLLaMA",
+      "count": 0,
+      "error": "请求失败"
+    },
+    {
+      "name": "GitHub Trending",
+      "count": 16,
+      "error": ""
+    },
+    {
+      "name": "Google Research",
+      "count": 60,
+      "error": ""
+    },
+    {
+      "name": "Apple ML Research",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "AWS Machine Learning",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "PyTorch Blog",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "BAIR",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "CNBC Technology",
+      "count": 30,
+      "error": ""
+    },
+    {
+      "name": "Crunchbase News",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "Platformer",
+      "count": 15,
+      "error": ""
+    },
+    {
+      "name": "Sifted",
+      "count": 24,
+      "error": ""
+    },
+    {
+      "name": "Data Center Dynamics",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "EE Times",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "GitHub Blog",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "Lobsters",
+      "count": 25,
+      "error": ""
+    },
+    {
+      "name": "The New Stack",
+      "count": 0,
+      "error": "请求失败"
+    },
+    {
+      "name": "InfoQ 英文",
+      "count": 15,
+      "error": ""
+    },
+    {
+      "name": "TLDR AI",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "arXiv cs.CL",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "arXiv cs.CV",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "雷峰网",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "量子位",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "钛媒体",
+      "count": 19,
+      "error": ""
+    },
+    {
+      "name": "IT之家",
+      "count": 60,
+      "error": ""
+    },
+    {
+      "name": "新浪科技",
+      "count": 15,
+      "error": ""
+    },
+    {
+      "name": "Solidot",
+      "count": 15,
+      "error": ""
+    },
+    {
+      "name": "爱范儿",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "少数派",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "阮一峰的网络日志",
+      "count": 3,
+      "error": ""
+    },
+    {
+      "name": "InfoQ 中文",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "OSCHINA",
+      "count": 50,
+      "error": ""
+    },
+    {
+      "name": "极客公园",
+      "count": 30,
+      "error": ""
+    },
+    {
+      "name": "界面新闻",
+      "count": 30,
+      "error": ""
+    }
+  ],
+  "degraded": false,
+  "degraded_reason": ""
+}
