@@ -1,0 +1,461 @@
+{
+  "date": "2026-12-01",
+  "generated_at": "19:30",
+  "cards": [
+    {
+      "title": "Anthropic 公布格密码分析进展，称不影响现有安全系统",
+      "what": "Anthropic 发表声明称，发现一种算法能比已知方法更快求解支撑 ML-KEM 和 ML-DSA 两项后量子标准的某些数学问题，但仅适用于非常大的密钥尺寸。公司表示该结果对当今安全系统没有实际影响，仍认为这两项算法是最强的公钥算法之一，但降低了对结构化格的长期信心。",
+      "background": "此前数日，AI 与安全研究者圈内流传某 AI 实验室取得加密领域「重磅」突破的传闻，引发对通信、医疗和金融系统风险的担忧。Anthropic 的成果实际针对的是用于替代 RSA 的后量子密码技术，而非攻破现有系统。",
+      "why": "ML-KEM 和 ML-DSA 是 NIST 后量子迁移的核心标准，Anthropic 的结果虽无现实威胁，但表明结构化格可能存在未知弱点。密码学事件审查组（CIRG）指出，该攻击所需算力远超实际，且依赖大规模量子计算。",
+      "next": "Anthropic 与 CIRG 均建议继续推进向后量子密码迁移。若后续研究能改进该攻击、降低破解 NIST 标准的成本，迁移策略可能需重新评估；但前提是量子计算或算法优化取得实质进展。",
+      "confidence": "中",
+      "importance": 5,
+      "terms": [
+        {
+          "term": "ML-KEM",
+          "gloss": "NIST 标准化的后量子密钥封装机制，基于模格数学问题，用于密钥交换。"
+        },
+        {
+          "term": "ML-DSA",
+          "gloss": "NIST 标准化的后量子数字签名算法，同样基于格结构，用于身份认证和签名。"
+        }
+      ],
+      "sources": [
+        {
+          "name": "MIT Technology Review",
+          "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/"
+        }
+      ]
+    },
+    {
+      "title": "英伟达发布 Nemotron 4 开源权重模型，黄仁勋复任 CEO",
+      "what": "英伟达周二发布 Nemotron 4 系列开源权重模型，定位为面向编程与智能体的前沿模型，分 Ultra、Super、Lightning 三档，Super 将于 2027 年初率先上线。同时发布面向生物技术、自动驾驶、机器人和结构化数据分析的模型，以及首个「决策模型」Nemotron Decision。公司称其是 Hugging Face 上最大的 AI 数据与模型贡献者。",
+      "background": "黄仁勋此前因《纽约时报》报道其婚外情风波辞去 CEO，上周复职；据路透社报道，白宫因视其为开源权重模型的保护者而推动其回归。开源权重模型正成为监管目标，部分最强开源模型来自中国公司，安全人士担忧其被用于攻击。英伟达 9 月宣布计划以近 130 亿美元收购 Hugging Face。",
+      "why": "英伟达以开源权重模型强化其作为该路线最大企业支持者的角色，在国会与白宫讨论是否限制开源模型之际具有政策信号意义。Nemotron 4 分档覆盖从高成本规划到高频常规任务，决策模型试图通过任务路由降低前沿模型推理成本，可能影响企业部署开源模型的经济性。",
+      "next": "若 Super 按计划于 2027 年初上线且表现符合「足以胜任编程与知识工作」的说法，开源权重模型在企业智能体场景的采用可能加快；但黄仁勋复职与白宫推动的关系目前仅来自路透社单一报道，且国会是否收紧开源模型监管仍不确定，Nemotron 4 的实际能力也需第三方评测验证。",
+      "confidence": "中",
+      "importance": 5,
+      "terms": [
+        {
+          "term": "开源权重",
+          "gloss": "指模型权重可公开下载、用户可自行部署和修改的发布方式，与只能通过 API 调用、不公开权重的闭源前沿模型相对。"
+        },
+        {
+          "term": "决策模型",
+          "gloss": "英伟达对 Nemotron Decision 的称呼，指把任务分配给最合适的 AI 模型来执行、从而减少大模型过度推理的调度层模型。"
+        }
+      ],
+      "sources": [
+        {
+          "name": "CNBC Technology",
+          "url": "https://www.cnbc.com/2026/12/01/nvidia-nemotron-4-open-models.html"
+        }
+      ]
+    },
+    {
+      "title": "阶跃星辰发布旗舰模型 Step 5，主打低 Token 消耗",
+      "what": "阶跃星辰发布旗舰基座模型 Step 5，延续 600B 总参数、27B 激活参数架构，支持 1M 上下文，主打 Coding 与 Working 场景。据量子位报道，其在 Artificial Analysis 综合智能指数得 40 分，较 Preview 版提升 11 分，在已知参数低于万亿的参评模型中居首；完成评测任务的加权平均输出 Token 降至约 53K，较 Preview 版减少 53%，单任务加权平均 API 成本降低 36%。",
+      "background": "据量子位报道，Step 5 此前以匿名代号 HungerG 在 Qoder 和 OpenCode 社区测试，因响应快、不产生冗长思考而受关注。文章认为，Agentic 任务调用链变长后，每步都进行深度推理会导致耗时和成本快速上升，因此阶跃将任务延迟设为后训练阶段的核心优化目标。",
+      "why": "文章指出，静态基准刷分时代正在过去，端到端交付耗时、执行可靠性和单任务成本正成为衡量旗舰模型的新标准。Step 5 试图证明智能上限与推理效率可以同步提升，这对需要长链条执行的 Agent 编程场景有直接影响。",
+      "next": "若 Step 5 的低 Token 路线在真实 Agent 工作流中稳定复现，其他厂商可能跟进优化任务延迟与单任务成本；但当前评测数据主要来自单一来源和厂商自述，实际表现仍需更多独立测试验证。",
+      "confidence": "中",
+      "importance": 4,
+      "terms": [
+        {
+          "term": "Artificial Analysis",
+          "gloss": "一个第三方模型评测机构，发布综合智能指数等榜单，常被用来横向比较不同模型的性能与成本。"
+        },
+        {
+          "term": "后训练",
+          "gloss": "指模型预训练完成后的训练阶段，通常包括指令微调、对齐和针对特定任务目标的优化。"
+        }
+      ],
+      "sources": [
+        {
+          "name": "量子位",
+          "url": "https://www.qbitai.com/2026/12/514193.html"
+        }
+      ]
+    },
+    {
+      "title": "百度开源文心Unlimited SVG，0.5B参数本地生成矢量图",
+      "what": "12月1日，百度发布并开源文心 Unlimited SVG，可将图像转换为可编辑的 SVG 矢量图。该模型约 0.5B 激活参数，能实时生成超过 10,000 个 Token 的复杂 SVG 内容。与传统像素描点矢量化不同，它理解物体、轮廓、颜色和空间关系，推理遮挡并分层重绘。已开源至 HuggingFace 和 Github。",
+      "background": "将复杂图像转为结构化 SVG 的强视觉感知能力，此前主要由 GPT-6.2 Astra、Claude Fable 5.2 等前沿大模型具备。百度此前已推出文心 Unlimited OCR 系列，此次是其在视觉理解领域的延续，试图把同类能力下放到小模型并支持本地部署。",
+      "why": "若报道属实，这意味着图像到结构化矢量的能力不再依赖超大模型，0.5B 激活参数即可本地实时运行，降低了 CAD、建筑图纸、设计等场景的部署门槛，也为小模型具备强视觉感知提供了一个效率优化样本。",
+      "next": "接下来需观察第三方复现与实测效果，尤其是复杂图纸场景下的坐标精度和图层合理性。若社区验证通过，可能推动更多小模型走「输入压缩+MoE 解码」的轻量化路线；但单一来源报道，实际能力边界仍待确认。",
+      "confidence": "中",
+      "importance": 4,
+      "terms": [
+        {
+          "term": "MoE",
+          "gloss": "混合专家架构，模型由多个专家子网络组成，每个 Token 只激活其中一部分参数，从而在控制计算量的同时保留较大总参数量。"
+        },
+        {
+          "term": "激活参数",
+          "gloss": "推理时每个 Token 实际参与计算的参数量，区别于模型总参数量，直接决定单次前向的计算开销。"
+        }
+      ],
+      "sources": [
+        {
+          "name": "雷峰网",
+          "url": "https://www.leiphone.com/category/industrynews/gu8oO7GkK7kxTTHG.html"
+        }
+      ]
+    },
+    {
+      "title": "字节跳动发布音频模型 Seed Audio 1.5，新增视频参考与分轨",
+      "what": "11 月 30 日，字节跳动发布 Seed Audio 1.5。据雷峰网报道，该模型新增视频参考和音频分轨能力，单次生成时长从 2 分钟提升至 6 分钟，支持 30 个语种视频翻配，可基于提示词、参考音频、参考视频生成含对白、情绪、环境音、配乐的完整音频。目前已接入即梦、剪映，API 即将在火山引擎上线。",
+      "background": "Seed Audio 1.0 已能生成完整声音场景，但文本难以稳定描述画面节奏与情绪，音频与视频匹配成本高。此次新增视频参考，正是针对这一创作流程中的缺口；同时，专业后期需要分别处理对白、音乐、音效，分轨能力补上了生成之后的编辑环节。",
+      "why": "对影视、有声书、广告等专业场景，6 分钟单次生成可减少多段拼接造成的边界割裂，分轨输出让生成音频能直接进入后期流程。30 语种翻配则降低了出海素材的重制成本，意味着音频生成模型正从演示走向可交付的生产工具。",
+      "next": "若火山引擎 API 如期上线，音频生成可能被更多视频与营销工具调用。字节跳动表示将继续提升跨模态对齐稳定性、长音频质量和分轨能力，并探索更多编辑能力；但内部测试的可用率数据尚未经第三方验证，实际生产表现仍需观察。",
+      "confidence": "中",
+      "importance": 4,
+      "terms": [
+        {
+          "term": "音频分轨",
+          "gloss": "把一段混合音频分离成人声、音乐、音效等独立轨道，便于后期分别调整清晰度、响度和空间关系。"
+        },
+        {
+          "term": "跨模态对齐",
+          "gloss": "让文本、视频、音频等不同模态的信息在时间与语义上相互对应，例如生成的音效与画面动作同步。"
+        }
+      ],
+      "sources": [
+        {
+          "name": "雷峰网",
+          "url": "https://www.leiphone.com/category/industrynews/Xz3Mj9s06wsmwweM.html"
+        }
+      ]
+    },
+    {
+      "title": "NVIDIA 用 Groq 3 LPX 加速量子纠错解码",
+      "what": "NVIDIA 称，用原本为推理设计的 Groq 3 LPX 系统运行量子纠错解码算法，准确率最高提升 5 倍、速度提升近 14 倍，并可将运行有影响力量子应用所需的物理量子比特数减少 20% 以上。该工作基于 CUDA-Q QEC 等已有工具，通过 NVQLink 与量子控制器对接。",
+      "background": "容错量子计算机预计需要数万至数百万个含噪声物理量子比特，高精度、低延迟的解码一直是核心瓶颈。NVIDIA 正借 GTC 华盛顿场次推进其量子软件栈，并将该成果与美国能源部 2028 年量子计算目标挂钩。",
+      "why": "若解码效率提升可复现，物理量子比特需求下降会直接降低容错量子计算机的硬件规模与成本门槛。同时，把推理芯片复用到量子控制链路，说明量子纠错正从算法研究转向工程系统集成。",
+      "next": "NVIDIA 称 LPX 的编程灵活性可让研究者无需定制硬件即可跟进纠错算法进展。后续需观察第三方能否复现 5 倍准确率与 14 倍加速，以及 Infleqtion、IonQ 等接入 NVAQC 的系统能否在真实量子比特上验证这些指标。",
+      "confidence": "中",
+      "importance": 4,
+      "terms": [
+        {
+          "term": "解码",
+          "gloss": "量子纠错中的解码，指根据纠错码的测量结果推断最可能发生的错误并加以修正；其延迟和准确率直接决定纠错能否跟上量子比特的退相干速度。"
+        },
+        {
+          "term": "NVQLink",
+          "gloss": "NVIDIA 提出的参考架构，用于把 GPU 加速计算与量子控制器低延迟连接，使纠错解码能在量子实验的实时回路中运行。"
+        }
+      ],
+      "sources": [
+        {
+          "name": "NVIDIA Blog",
+          "url": "https://blogs.nvidia.com/blog/us-quantum-groq-3-lpx-error-correction/"
+        }
+      ]
+    },
+    {
+      "title": "中国将限制大型人形机器人及技术出口",
+      "what": "中国商务部和海关总署联合宣布，自12月29日起对超大型、高功率人形机器人及相关软件、灵巧手技术实施出口管制。受控机器人需满足带电池重量至少80公斤或不带电池至少65公斤，或在极端温度、超速等条件下运行。出口需向商务部申请许可。",
+      "background": "中国此前已出台规定限制违反技术出口管制的人员出境，美国FCC也于7月以网络安全为由限制进口外国先进机器人。同时，中国科技部发布“智能机器人”发展指南，强调以人为本和确保对机器人的控制。",
+      "why": "这是中国首次将人形机器人及底层技术纳入出口管制，可能影响全球人形机器人供应链和技术合作。受控范围包括数据采集、模型训练系统和操作系统，显示监管重点从硬件扩展到软件能力。",
+      "next": "如果执行严格，中国机器人企业向海外销售大型人形机器人或相关技术将需审批，可能延缓其国际化进程。美国等国的进口限制与中国出口管制叠加，或加速机器人供应链的区域化分割。",
+      "confidence": "中",
+      "importance": 4,
+      "terms": [
+        {
+          "term": "灵巧手",
+          "gloss": "一种模仿人手结构和运动能力的机器人末端执行器，通常具备多手指和精细操作能力，用于抓取、装配等复杂任务。"
+        }
+      ],
+      "sources": [
+        {
+          "name": "CNBC Technology",
+          "url": "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "Hacker News",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "Techmeme",
+      "count": 15,
+      "error": ""
+    },
+    {
+      "name": "TechCrunch",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "The Verge",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "Ars Technica",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "Wired",
+      "count": 50,
+      "error": ""
+    },
+    {
+      "name": "MIT Technology Review",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "VentureBeat AI",
+      "count": 0,
+      "error": "请求失败"
+    },
+    {
+      "name": "The Register",
+      "count": 50,
+      "error": ""
+    },
+    {
+      "name": "Engadget",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "IEEE Spectrum",
+      "count": 30,
+      "error": ""
+    },
+    {
+      "name": "Tom's Hardware",
+      "count": 50,
+      "error": ""
+    },
+    {
+      "name": "Hugging Face Blog",
+      "count": 60,
+      "error": ""
+    },
+    {
+      "name": "OpenAI News",
+      "count": 60,
+      "error": ""
+    },
+    {
+      "name": "Google DeepMind",
+      "count": 60,
+      "error": ""
+    },
+    {
+      "name": "NVIDIA Blog",
+      "count": 18,
+      "error": ""
+    },
+    {
+      "name": "Microsoft Research",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "Import AI",
+      "count": 0,
+      "error": "请求失败"
+    },
+    {
+      "name": "Simon Willison",
+      "count": 30,
+      "error": ""
+    },
+    {
+      "name": "SemiAnalysis",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "arXiv cs.AI",
+      "count": 25,
+      "error": ""
+    },
+    {
+      "name": "arXiv cs.LG",
+      "count": 25,
+      "error": ""
+    },
+    {
+      "name": "Reddit r/MachineLearning",
+      "count": 0,
+      "error": "请求失败"
+    },
+    {
+      "name": "Reddit r/LocalLLaMA",
+      "count": 0,
+      "error": "请求失败"
+    },
+    {
+      "name": "GitHub Trending",
+      "count": 16,
+      "error": ""
+    },
+    {
+      "name": "Google Research",
+      "count": 60,
+      "error": ""
+    },
+    {
+      "name": "Apple ML Research",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "AWS Machine Learning",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "PyTorch Blog",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "BAIR",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "CNBC Technology",
+      "count": 30,
+      "error": ""
+    },
+    {
+      "name": "Crunchbase News",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "Platformer",
+      "count": 15,
+      "error": ""
+    },
+    {
+      "name": "Sifted",
+      "count": 24,
+      "error": ""
+    },
+    {
+      "name": "Data Center Dynamics",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "EE Times",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "GitHub Blog",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "Lobsters",
+      "count": 25,
+      "error": ""
+    },
+    {
+      "name": "The New Stack",
+      "count": 0,
+      "error": "请求失败"
+    },
+    {
+      "name": "InfoQ 英文",
+      "count": 15,
+      "error": ""
+    },
+    {
+      "name": "TLDR AI",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "arXiv cs.CL",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "arXiv cs.CV",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "雷峰网",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "量子位",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "钛媒体",
+      "count": 17,
+      "error": ""
+    },
+    {
+      "name": "IT之家",
+      "count": 60,
+      "error": ""
+    },
+    {
+      "name": "新浪科技",
+      "count": 15,
+      "error": ""
+    },
+    {
+      "name": "Solidot",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "爱范儿",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "少数派",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "阮一峰的网络日志",
+      "count": 3,
+      "error": ""
+    },
+    {
+      "name": "InfoQ 中文",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "OSCHINA",
+      "count": 50,
+      "error": ""
+    },
+    {
+      "name": "极客公园",
+      "count": 0,
+      "error": "请求失败"
+    },
+    {
+      "name": "界面新闻",
+      "count": 30,
+      "error": ""
+    }
+  ],
+  "degraded": false,
+  "degraded_reason": ""
+}
