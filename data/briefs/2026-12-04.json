@@ -1,0 +1,453 @@
+{
+  "date": "2026-12-04",
+  "generated_at": "19:26",
+  "cards": [
+    {
+      "title": "MiniMax 发布 M4 旗舰模型，总参数 2.74 万亿",
+      "what": "12 月 3 日，MiniMax 发布原生多模态大模型 M4，并上线 MiniMax Code。据官方，M4 总参数 2.74 万亿、单 Token 激活 660 亿，支持百万 Token 上下文，长程编码能力提升，适配华为 950DT 及平头哥真武 M890 等国产芯片。MiniMax 称将在完成内部及第三方安全评测后继续开放模型权重。",
+      "background": "M4 是 MiniMax 迄今训练过的最智能模型，官方称其经大规模强化学习，在专业知识、芯片设计、3D 建模与电脑操作等任务上达到国内模型与开源模型前沿水平。同期 DeepSeek 发布三级风险管理政策，对开源权重发布设门槛，头部厂商在能力与开源节奏上同时加码。",
+      "why": "M4 以超大总参数配小激活量，并宣称适配国产芯片，若属实将降低对特定算力供应链的依赖；其承诺后续开放权重，与 DeepSeek 的风险分级形成对照，开源前沿模型的发布条件正在被厂商自行定义。",
+      "next": "若第三方安全评测按期完成，M4 权重可能分阶段开放；国产芯片适配的实际性能与稳定性尚待外部验证。DeepSeek 的三级标准是否被其他厂商跟进，将影响开源前沿模型的发布节奏，目前仅有单一来源描述。",
+      "confidence": "中",
+      "importance": 5,
+      "terms": [
+        {
+          "term": "单 Token 激活",
+          "gloss": "混合专家（MoE）模型处理每个 Token 时实际参与计算的参数量，远小于总参数，决定单次推理的算力开销。"
+        }
+      ],
+      "sources": [
+        {
+          "name": "极客公园",
+          "url": "http://www.geekpark.net/news/374873"
+        }
+      ]
+    },
+    {
+      "title": "Google 发布 MedGemma 2 开放医疗模型",
+      "what": "Google Research 宣布 MedGemma 2 正式可用，基于 Gemma 4 构建，提供 26B MoE（每 token 激活 4B 参数）和 E4B 两个版本，支持原生医疗工具调用与引用溯源。据 Google 称，初代 MedGemma 已被下载超 1000 万次、6 万多名用户使用，衍生出 1000 多个模型。",
+      "background": "Google 于 2025 年发布初代 MedGemma，定位为开放、计算高效的基础模型，相关研究发表于 Nature Medicine。一年后开发者社区已在其上构建大量下游应用，但初代仅支持简单问答，无法满足临床工作流中对电子健康记录、术语服务器和药物相互作用数据库等多源工具的调用需求。",
+      "why": "医疗 AI 的瓶颈正从模型能力转向与临床系统的集成。MedGemma 2 把思维链推理与结构化函数调用结合，使其可作为临床智能体的推理与编排 backbone，并支持在院内服务器、私有云和移动设备上本地部署，这对数据合规要求高的医疗场景是关键一步。",
+      "next": "若开放权重模型在医疗工具调用上的精度持续提升，医院和开发者可能更倾向于在本地基础设施上构建智能体，而非依赖闭源 API。但 Google 公布的基准提升均来自其自建或内部评测，实际临床效果仍需独立验证；监管审批路径也尚未明确。",
+      "confidence": "中",
+      "importance": 5,
+      "terms": [
+        {
+          "term": "MoE",
+          "gloss": "Mixture-of-Experts，混合专家架构。模型包含多个专家子网络，每个 token 只激活其中一部分参数，从而在总参数量较大时保持较低推理成本。"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Google Research",
+          "url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/"
+        }
+      ]
+    },
+    {
+      "title": "Qwen 4 发布，主打端侧智能",
+      "what": "Hugging Face 博客发布文章《Welcome Qwen 4: Cutting-edge intelligence on-device》。页面列出一个模型条目 Qwen/Qwen4-35B-A3B，任务类型为 Image-Text-to-Text，参数规模标注为 57B，更新时间显示约 7 小时前。",
+      "background": "材料只有博客标题和模型页面的片段，没有给出发布方说明、技术细节或评测数据。标题强调 on-device，即把能力放到设备本地运行，这与模型条目中 A3B 这类稀疏激活命名方式指向的方向一致，但材料本身未作解释。",
+      "why": "对技术从业者来说，值得关注的是端侧定位与 57B 标注规模之间的张力：如果模型真要在本地运行，实际激活参数、量化方案和内存占用才是关键，而材料没有提供这些信息，暂时无法判断可行性。",
+      "next": "接下来需要看官方模型卡是否公布激活参数量、量化版本和端侧硬件要求。若这些信息缺失，社区可能先根据权重自行测试实际显存占用和推理速度，再判断 on-device 的说法是否成立。",
+      "confidence": "低",
+      "importance": 5,
+      "terms": [
+        {
+          "term": "A3B",
+          "gloss": "模型命名中的后缀，通常表示总参数与激活参数的配置，此处材料未给出具体含义，需以官方模型卡为准。"
+        },
+        {
+          "term": "Image-Text-to-Text",
+          "gloss": "Hugging Face 上的任务类型标签，表示模型接受图像和文本输入、输出文本。"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Hugging Face Blog",
+          "url": "https://huggingface.co/blog/qwen4"
+        }
+      ]
+    },
+    {
+      "title": "亚马逊首发开放权重模型，英伟达扩展 Nemotron",
+      "what": "亚马逊发布其首个开放权重 AI 模型，英伟达计划扩展 Nemotron 模型家族。分析师认为，这两项动作旨在吸引开发者，为 AWS、芯片及英伟达计算生态带来工作负载。据 OpenRouter 数据，截至 12 月 3 日当周，中国实验室在该平台 token 占比达 73%，美国实验室为 19%。",
+      "background": "中国开放模型在部分开发者平台获得显著使用份额，给美国公司带来竞争压力。同时，亚马逊和英伟达也可能在回应 Anthropic、OpenAI 等美国实验室占据的高性能、高算力市场，转向更便宜、可定制的模型层。",
+      "why": "开放权重模型可把开发者工作负载引向云服务和硬件，是基础设施公司争夺开发者的手段。但下载量和聚合平台数据只能反映专业开发者行为，不能代表整体采用；美国模型在网站流量和应用下载份额上仍占优，指标之间互相矛盾。",
+      "next": "若开放模型能带动更多企业使用 AI，可能推高算力需求，但单价下降可能使支出增长不及用量。能否转化为持续的生产环境使用和收入尚不确定，取决于独立开发者是否在其上构建应用，以及美国模型在聚合平台上的份额能否回升。",
+      "confidence": "中",
+      "importance": 4,
+      "terms": [
+        {
+          "term": "开放权重",
+          "gloss": "指模型训练后的参数权重公开可下载，开发者可自行部署、微调，但通常不公开训练数据和代码。"
+        },
+        {
+          "term": "token",
+          "gloss": "模型处理文本的基本单位，可理解为词或词片段；API 按 token 数量计费，平台也按 token 统计使用量。"
+        }
+      ],
+      "sources": [
+        {
+          "name": "CNBC Technology",
+          "url": "https://www.cnbc.com/2026/12/04/aws-nvidia-open-weight-ai.html"
+        }
+      ]
+    },
+    {
+      "title": "NSA 警告后，多家科技巨头呼吁迁移后量子加密",
+      "what": "美国国家安全局（NSA）周三警告企业需紧急升级数字系统，以应对 AI 对加密系统构成的安全威胁。随后 Amazon、Anthropic、Apple、Cloudflare、Google、Microsoft、OpenAI 和 Oracle 发表联合声明，支持按 NIST 后量子密码（PQC）标准加速迁移。Cloudflare CEO 称「不要忽视，这不是演习」。CrowdStrike、Palo Alto Networks、IBM、IonQ 等安全与量子计算股盘前涨 6%–10%。",
+      "background": "Anthropic 周一称其内部 Claude 模型发现了一种破解后量子密码学所依赖的数十年数学难题的方法，但表示对当前系统无即时威胁。NSA 的警告与科技巨头的联合声明均发生在此之后。Cloudflare CEO 称已听取简报但暂不能披露细节，材料未说明具体技术内容。",
+      "why": "后量子迁移从长期规划变成被官方和产业联合推动的紧迫事项。若 AI 能加速发现密码学弱点，现有加密基础设施的迁移时间表可能需要提前，安全、云和芯片厂商的合规与产品路线将随之调整。",
+      "next": "若 NSA 与 NIST 的指引按现有节奏推进，企业可能被要求给出 PQC 迁移时间表，云厂商会先在其 TLS 与密钥管理服务中默认启用 PQC 算法。但 Anthropic 所述突破的细节尚未公开，其真实影响取决于后续论文与复现结果。",
+      "confidence": "中",
+      "importance": 4,
+      "terms": [
+        {
+          "term": "PQC",
+          "gloss": "后量子密码（Post-Quantum Cryptography），指能抵抗量子计算机攻击的新一代公钥算法，由 NIST 标准化，用于替换 RSA、ECC 等现有加密方案。"
+        },
+        {
+          "term": "NIST",
+          "gloss": "美国国家标准与技术研究院，负责制定包括后量子密码在内的联邦技术标准。"
+        }
+      ],
+      "sources": [
+        {
+          "name": "CNBC Technology",
+          "url": "https://www.cnbc.com/2026/12/03/tech-microsoft-anthropic-quantum-crypto-nsa-warning.html"
+        }
+      ]
+    },
+    {
+      "title": "Cognition 以 780 亿美元估值融资超 30 亿美元",
+      "what": "AI 编程公司 Cognition 于周四宣布完成超 30 亿美元新融资，估值达 780 亿美元，投资方包括 Founders Fund、General Catalyst、Lightspeed、Khosla Ventures 和 Avenir。该公司称其年化收入运行率已从 9 月的近 9 亿美元增至目前的超 14 亿美元。这距离其 9 月以 480 亿美元估值融资 20 亿美元仅过去三个月。",
+      "background": "Cognition 成立于 2023 年，总部位于旧金山，开发编程智能体 Devin。2026 年内其估值连续跳升：5 月以 260 亿美元估值融资 10 亿美元，9 月以 480 亿美元估值融资 20 亿美元，本次再以 780 亿美元估值融资超 30 亿美元。公司称估值快速上涨的依据是年化收入运行率在三个月内从近 9 亿美元增至超 14 亿美元。",
+      "why": "半年内估值翻三倍、融资超 60 亿美元，反映资本对 AI 编程智能体赛道的集中押注。Cognition 披露的收入增速为这一估值提供了可验证的支撑点，但三个月内估值上涨 300 亿美元仍属罕见，其可持续性取决于收入能否继续匹配估值扩张。",
+      "next": "若 Cognition 披露的年化收入运行率保持当前增速，其下一轮融资的估值门槛可能进一步抬高；但若收入增速放缓，资本对该赛道的定价逻辑可能面临修正。目前信息均来自公司单方披露，后续需观察独立数据或客户增长情况来验证。",
+      "confidence": "中",
+      "importance": 4,
+      "terms": [
+        {
+          "term": "年化收入运行率",
+          "gloss": "将当前某个月或某季度的收入按比例折算成一整年的数字，用于快速衡量增长期公司的收入规模，并非已实现的全年收入。"
+        }
+      ],
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/"
+        }
+      ]
+    },
+    {
+      "title": "Baseten 完成 30 亿美元 G 轮融资，估值 300 亿美元",
+      "what": "AI 推理初创公司 Baseten 完成 30 亿美元 G 轮融资，分两笔交易，估值分别为 260 亿和 300 亿美元，由 Sands Capital 和 Altimeter Capital 领投。这是其六个月内的第二轮大额融资，上一轮为 15 亿美元、估值 110 亿至 130 亿美元。公司称年化收入运行率已增长两倍。",
+      "background": "Baseten 提供 AI 推理基础设施，包括 AI 网关、护栏、智能体沙箱等工具，并推出 Loops 产品切入训练后领域。其客户包括 Canva、Cognition、Coinbase 等。推理市场热度高，英伟达等机构也参与了本轮投资。",
+      "why": "推理层正成为 AI 基础设施竞争焦点，Baseten 估值半年翻倍反映资本对持续运行 AI 需求的押注。其工具链覆盖多模型管理和智能体沙箱，若收入增长属实，说明企业级推理管理需求正在兑现。",
+      "next": "若收入运行率持续增长，Baseten 可能进一步扩展训练后与推理协同的产品线；但双估值结构也暗示投资方对增长预期存在分歧，后续融资节奏或取决于收入能否支撑高估值。",
+      "confidence": "中",
+      "importance": 4,
+      "terms": [
+        {
+          "term": "推理",
+          "gloss": "指用已训练好的模型对新输入进行计算并生成输出，是模型上线服务后的日常运行环节。"
+        },
+        {
+          "term": "训练后",
+          "gloss": "指在预训练基础模型之上，用特定数据进一步调整模型（如微调、强化学习），使其更符合业务需求。"
+        }
+      ],
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "Hacker News",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "Techmeme",
+      "count": 15,
+      "error": ""
+    },
+    {
+      "name": "TechCrunch",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "The Verge",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "Ars Technica",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "Wired",
+      "count": 50,
+      "error": ""
+    },
+    {
+      "name": "MIT Technology Review",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "VentureBeat AI",
+      "count": 0,
+      "error": "请求失败"
+    },
+    {
+      "name": "The Register",
+      "count": 50,
+      "error": ""
+    },
+    {
+      "name": "Engadget",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "IEEE Spectrum",
+      "count": 30,
+      "error": ""
+    },
+    {
+      "name": "Tom's Hardware",
+      "count": 50,
+      "error": ""
+    },
+    {
+      "name": "Hugging Face Blog",
+      "count": 60,
+      "error": ""
+    },
+    {
+      "name": "OpenAI News",
+      "count": 60,
+      "error": ""
+    },
+    {
+      "name": "Google DeepMind",
+      "count": 60,
+      "error": ""
+    },
+    {
+      "name": "NVIDIA Blog",
+      "count": 18,
+      "error": ""
+    },
+    {
+      "name": "Microsoft Research",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "Import AI",
+      "count": 0,
+      "error": "请求失败"
+    },
+    {
+      "name": "Simon Willison",
+      "count": 30,
+      "error": ""
+    },
+    {
+      "name": "SemiAnalysis",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "arXiv cs.AI",
+      "count": 25,
+      "error": ""
+    },
+    {
+      "name": "arXiv cs.LG",
+      "count": 25,
+      "error": ""
+    },
+    {
+      "name": "Reddit r/MachineLearning",
+      "count": 0,
+      "error": "请求失败"
+    },
+    {
+      "name": "Reddit r/LocalLLaMA",
+      "count": 0,
+      "error": "请求失败"
+    },
+    {
+      "name": "GitHub Trending",
+      "count": 16,
+      "error": ""
+    },
+    {
+      "name": "Google Research",
+      "count": 60,
+      "error": ""
+    },
+    {
+      "name": "Apple ML Research",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "AWS Machine Learning",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "PyTorch Blog",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "BAIR",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "CNBC Technology",
+      "count": 30,
+      "error": ""
+    },
+    {
+      "name": "Crunchbase News",
+      "count": 0,
+      "error": "请求失败"
+    },
+    {
+      "name": "Platformer",
+      "count": 15,
+      "error": ""
+    },
+    {
+      "name": "Sifted",
+      "count": 24,
+      "error": ""
+    },
+    {
+      "name": "Data Center Dynamics",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "EE Times",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "GitHub Blog",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "Lobsters",
+      "count": 25,
+      "error": ""
+    },
+    {
+      "name": "The New Stack",
+      "count": 0,
+      "error": "请求失败"
+    },
+    {
+      "name": "InfoQ 英文",
+      "count": 15,
+      "error": ""
+    },
+    {
+      "name": "TLDR AI",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "arXiv cs.CL",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "arXiv cs.CV",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "雷峰网",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "量子位",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "钛媒体",
+      "count": 16,
+      "error": ""
+    },
+    {
+      "name": "IT之家",
+      "count": 60,
+      "error": ""
+    },
+    {
+      "name": "新浪科技",
+      "count": 15,
+      "error": ""
+    },
+    {
+      "name": "Solidot",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "爱范儿",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "少数派",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "阮一峰的网络日志",
+      "count": 3,
+      "error": ""
+    },
+    {
+      "name": "InfoQ 中文",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "OSCHINA",
+      "count": 50,
+      "error": ""
+    },
+    {
+      "name": "极客公园",
+      "count": 30,
+      "error": ""
+    },
+    {
+      "name": "界面新闻",
+      "count": 30,
+      "error": ""
+    }
+  ],
+  "degraded": false,
+  "degraded_reason": ""
+}
