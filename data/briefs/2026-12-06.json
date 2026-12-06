@@ -1,0 +1,435 @@
+{
+  "date": "2026-12-06",
+  "generated_at": "11:41",
+  "cards": [
+    {
+      "title": "Anthropic 与 OpenAI 称未发布模型发现加密算法漏洞",
+      "what": "Anthropic 和 OpenAI 于当地时间 12 月 5 日联合发布声明，称研究人员在测试尚未发布的模型时，分别发现一些用于保护互联网安全的加密算法存在漏洞。这些漏洞存在于底层数学算法中且一直存在，但不影响 NIST 的后量子计算标准，也不对公众构成直接威胁。两家公司已将问题报告美国政府并合作讨论公开范围。",
+      "background": "美国政府在 12 月 2 日的公告中提到了这些发现，两家公司随后发表联合声明，强烈支持加快转向后量子密码学。声明还称这些弱点与 Anthropic 近期关于格密码学的研究无关，并强调必须谨慎且迅速地采取行动。",
+      "why": "这是两家主要 AI 公司首次联合披露未发布模型在密码分析上的发现，且与美国政府公告相呼应。它把「AI 模型能否自主发现底层数学漏洞」从假设推到公开事件，同时推动后量子密码迁移的时间表讨论。",
+      "next": "两家公司称计划在 2027 年上半年完成系统迁移，部分关键系统会提前。若美国政府持续施压，其他科技公司可能跟进披露类似测试与迁移计划；但漏洞细节和方法不公开，外界难以独立验证其严重程度。",
+      "confidence": "中",
+      "importance": 5,
+      "terms": [
+        {
+          "term": "后量子密码学",
+          "gloss": "基于不同数学原理、旨在抵抗量子计算机攻击的新一代公钥密码体系，NIST 已提出相关标准。"
+        },
+        {
+          "term": "格密码学",
+          "gloss": "基于格理论的下一代公钥密码学，是后量子密码的主要候选方向之一。"
+        }
+      ],
+      "sources": [
+        {
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/037/562.htm"
+        }
+      ]
+    },
+    {
+      "title": "Bruce Schneier 称 ECC P-256 存在弱点，Chrome 将停止信任其证书",
+      "what": "加密专家 Bruce Schneier 称从可靠来源确认，椭圆曲线加密标准 ECC P-256 的安全性低于预期，比预计更容易破解。Google Chrome 宣布自 2027 年 3 月 15 日起不再信任使用 ECC P-256 签名的证书，已通知相关 CA 机构，并建议服务器密钥从 ECDSA P-256 迁移，鼓励采用混合式 ML-KEM 密钥协商机制 X25519MLKEM768。Mozilla 也计划弃用 P-256，但未设强制期限。",
+      "background": "P-256 是广泛部署的椭圆曲线签名与密钥交换标准，大量 TLS 证书依赖它。Schneier 的博客链接指向 NSA 推动向后量子密码迁移，暗示此次弱点披露与后量子威胁评估有关。Chrome 给出明确弃用日期，Mozilla 仍在权衡过渡方案，两家浏览器厂商节奏不一致。",
+      "why": "若 P-256 弱点被证实，影响面覆盖证书链、服务器密钥和依赖 ECDSA 的协议栈，属于基础设施级迁移。Chrome 的硬性截止日期会迫使 CA 和站点运营者提前排查证书链，后量子混合密钥交换的采用节奏也可能因此加快。",
+      "next": "接下来取决于弱点细节是否公开以及是否可被实际利用。若细节披露，预计更多 CA 和浏览器跟进设定弃用时间表；Mozilla 可能在传统强算法与后量子方案之间做出选择。前提是 Schneier 的来源可靠且 Google 不撤回时间表。",
+      "confidence": "中",
+      "importance": 5,
+      "terms": [
+        {
+          "term": "X25519MLKEM768",
+          "gloss": "一种混合密钥协商机制，把传统椭圆曲线 X25519 与后量子 KEM 算法 ML-KEM-768 组合使用，即使其中一种被攻破仍能保持会话密钥安全。"
+        },
+        {
+          "term": "ECDSA P-256",
+          "gloss": "基于 NIST P-256 椭圆曲线的数字签名算法，广泛用于 TLS 证书签名和服务器密钥交换，是此次迁移建议中要替换的对象。"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Solidot",
+          "url": "https://www.solidot.org/story?sid=86085"
+        }
+      ]
+    },
+    {
+      "title": "台积电亚利桑那 Fab 5 动工，特朗普称将产全球首颗 1.4 纳米芯片",
+      "what": "当地时间 12 月 4 日，台积电亚利桑那州园区举行活动，特朗普出席并称当天动工的 Fab 5 将生产全球首款 1.4 纳米芯片。台积电 CEO 魏哲家宣布对美投资再追加 1000 亿美元，总额升至 2650 亿美元。台积电官方规划 1.4 纳米（A14）2028 年量产，亚利桑那目标本十年末实现 2 纳米量产。",
+      "background": "台积电对美投资承诺从拜登时期的 650 亿美元升至 2025 年 3 月的 1650 亿美元，此次再加 1000 亿。亚利桑那已有较大布局，而得州 265 亿美元 2 纳米厂项目因税收减免被选中，是否计入新增计划尚不明确。特朗普政府持续以关税与补贴推动先进制程本土化。",
+      "why": "若 1.4 纳米真在美量产，最先进制程首次落地美国，改变此前先进节点集中在台湾的格局。但特朗普的说法与台积电官方 2028 年量产规划之间仍有时间差，且追加投资是否对应新增产能尚不清楚，需区分政治表态与公司规划。",
+      "next": "按台积电规划，A14 预计 2028 年量产，亚利桑那 2 纳米本十年末量产；前提是建厂与设备导入按期推进。得州 265 亿美元项目是否纳入新增 1000 亿美元，以及追加投资的具体厂区分配，可能后续披露。若政治表态与公司规划继续脱节，外界对「全球首颗」归属的质疑会持续。",
+      "confidence": "中",
+      "importance": 4,
+      "terms": [
+        {
+          "term": "A14",
+          "gloss": "台积电 1.4 纳米工艺节点的官方代号，A 指 Angstrom 级命名体系。据台积电规划，相比 N2 系列性能提升 10%–15% 或功耗降低 25%–30%。"
+        }
+      ],
+      "sources": [
+        {
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/037/605.htm"
+        }
+      ]
+    },
+    {
+      "title": "AWS re:Invent 2026：围绕 Agent 重构全栈云服务",
+      "what": "在 2026 年 re:Invent 上，亚马逊云科技宣布从开发工具、数据库、分析引擎、推理芯片到安全治理的全栈更新，核心思路是让云服务以 Agent 而非人类开发者为主语。发布包括 Kiro Crew 智能体协作工具、Project C2 代码审查系统、Strands harness 开发框架、Aurora 数据库分支、IAM for agents 等。",
+      "background": "2006 年 AWS 推出 S3 和 EC2，把存储与计算变成 API 可调用的基础设施，开启云服务时代。20 年后，Agent 开始大量生成代码、访问数据、执行任务，原有围绕人类开发者设计的工具链和权限体系出现瓶颈，AWS 因此重新审视整个技术栈。",
+      "why": "Agent 使用数据的方式与人类不同：可能同时发起数十条查询、频繁创建和删除资源，传统数据库和权限模型难以应对。AWS 此次把 Agent 身份、任务成本、代码验证作为一等公民，可能影响企业构建和运行 Agent 应用的基础设施选型。",
+      "next": "如果 Agent 生成代码的比例继续上升，代码审查、任务级成本优化和 Agent 身份管理可能成为云厂商竞争的新焦点。但 AWS 公布的性能数据多来自官方测试，第三方独立验证尚未出现，实际落地效果有待观察。",
+      "confidence": "中",
+      "importance": 4,
+      "terms": [],
+      "sources": [
+        {
+          "name": "极客公园",
+          "url": "http://www.geekpark.net/news/374937"
+        }
+      ]
+    },
+    {
+      "title": "面壁智能开源15B端侧模型，达奥数金牌水平",
+      "what": "面壁智能发布端侧模型 MiniCPM5-15B-A2.5B，总参数15B、每Token激活2.5B，采用稀疏混合专家架构。据量子位报道，该模型在CMO获123分（满分126），在IMO获32分（金牌线29分），在IMO-ProofBench上得64.1分，同表其余模型最高35.8分。模型权重已开源，可在手机和PC本地运行。",
+      "background": "面壁智能今年5月开源MiniCPM5-1B，9月推出能调用工具的MiniCPM5-2B，并开源强化学习框架Meshy与训练策略JustRL-II。此次将参数规模推到15B，目标是在端侧设备上实现此前需要更大模型才能达到的数学推理能力。",
+      "why": "若报道数据可复现，意味着金牌级数学证明能力可以跑在手机和普通PC上，且断网可用。对开发者而言，本地Agent能读文件、改代码、跑测试，不必上传数据；端侧模型的能力上限被重新标定。",
+      "next": "接下来取决于第三方能否在更多设备上复现其数学与Agent任务表现，以及4-bit量化后实际内存占用和生成速度是否适合日常使用。若复现顺利，其他厂商可能跟进小参数高推理的端侧路线；若复现困难，则需审视评测条件差异。",
+      "confidence": "中",
+      "importance": 4,
+      "terms": [
+        {
+          "term": "稀疏混合专家",
+          "gloss": "一种模型架构：把参数分成多个「专家」组，每次计算只激活其中少数几个，从而在总参数量较大时保持较低的计算量。"
+        }
+      ],
+      "sources": [
+        {
+          "name": "量子位",
+          "url": "https://www.qbitai.com/2026/12/515458.html"
+        }
+      ]
+    },
+    {
+      "title": "Baseten 完成 30 亿美元 G 轮融资",
+      "what": "据 Data Center Dynamics 报道，AI 工作负载平台 Baseten 完成 30 亿美元 G 轮融资，资金将用于扩展其推理平台和算力基础设施。报道提到，这轮融资紧随该公司近期一笔 15 亿美元的融资。报道未披露本轮估值、投资方和具体时间表。",
+      "background": "Baseten 定位为 AI 工作负载平台，本轮资金明确指向推理平台与算力部署。同一来源页面还列出田纳西河谷管理局将 SpaceXSI 的 1.2GW Colossus 2 数据中心接入电网的条目，显示推理侧算力扩张正在同步推进；但该条目与 Baseten 融资无直接关联。",
+      "why": "推理是模型落地的主要成本项，资金集中投向推理平台和算力，说明市场关注点正从训练转向服务成本与部署效率。若这类融资持续，推理基础设施的竞争会更多体现在单位算力成本和供给能力上。",
+      "next": "接下来值得观察的是本轮投资方构成、估值，以及资金是否真正转化为可用的推理算力。前提是该公司披露更多细节；目前仅有单一来源，具体条款仍不明确。",
+      "confidence": "中",
+      "importance": 3,
+      "terms": [
+        {
+          "term": "推理平台",
+          "gloss": "运行已训练好的模型、对外提供预测或生成服务的软件与调度系统，关注吞吐、延迟和单位请求成本。"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Data Center Dynamics",
+          "url": "https://www.datacenterdynamics.com/en/news/ai-workload-platform-baseten-secures-3bn-in-series-g-funding-round-following-recent-15bn-raise/"
+        }
+      ]
+    },
+    {
+      "title": "豆包工作AI同事向所有飞书企业客户开放",
+      "what": "12月3日，豆包工作在飞书上将「AI同事」功能正式开放给所有飞书企业客户。该功能9月15日小范围发布时名为「豆包工作伙伴」，过去两个多月已有千余家企业试用，并入职元气森林、韵达、名创优品、博世中国等企业。AI同事拥有独立工牌、部门和直属上级，入职需企业管理员审批。",
+      "background": "此前企业给员工配备个人AI工具（如Codex、Workbuddy）后，个体效率提升但团队整体产出未同步变快，时间仍消耗在跨群沟通、对口径和交接上。Anthropic推出团队智能体Claude Tag、微软加码企业共用Agent之后，国内出现首个拥有独立身份的团队智能体。",
+      "why": "个人助理类Agent只服务单个员工、只掌握其上下文；AI同事作为公共角色进入通讯录和群聊，能跨群获取信息并协调交接。这为Agent进入企业核心流程提供了一种路径：用组织身份和权限体系解决「放权」与「担责」问题，而非改造业务系统。",
+      "next": "若更多企业按部门配置多个分工明确的AI同事，业务负责人将需要同时管理人机分工与权限边界。跨公司协作场景（如主机厂与智驾伙伴）可能成为下一批落地场景，但前提是企业愿意把核心系统权限按原有体系开放给Agent。",
+      "confidence": "中",
+      "importance": 3,
+      "terms": [],
+      "sources": [
+        {
+          "name": "极客公园",
+          "url": "http://www.geekpark.net/news/374935"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "Hacker News",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "Techmeme",
+      "count": 15,
+      "error": ""
+    },
+    {
+      "name": "TechCrunch",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "The Verge",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "Ars Technica",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "Wired",
+      "count": 50,
+      "error": ""
+    },
+    {
+      "name": "MIT Technology Review",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "VentureBeat AI",
+      "count": 0,
+      "error": "请求失败"
+    },
+    {
+      "name": "The Register",
+      "count": 50,
+      "error": ""
+    },
+    {
+      "name": "Engadget",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "IEEE Spectrum",
+      "count": 30,
+      "error": ""
+    },
+    {
+      "name": "Tom's Hardware",
+      "count": 50,
+      "error": ""
+    },
+    {
+      "name": "Hugging Face Blog",
+      "count": 60,
+      "error": ""
+    },
+    {
+      "name": "OpenAI News",
+      "count": 60,
+      "error": ""
+    },
+    {
+      "name": "Google DeepMind",
+      "count": 60,
+      "error": ""
+    },
+    {
+      "name": "NVIDIA Blog",
+      "count": 18,
+      "error": ""
+    },
+    {
+      "name": "Microsoft Research",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "Import AI",
+      "count": 0,
+      "error": "请求失败"
+    },
+    {
+      "name": "Simon Willison",
+      "count": 30,
+      "error": ""
+    },
+    {
+      "name": "SemiAnalysis",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "arXiv cs.AI",
+      "count": 25,
+      "error": ""
+    },
+    {
+      "name": "arXiv cs.LG",
+      "count": 25,
+      "error": ""
+    },
+    {
+      "name": "Reddit r/MachineLearning",
+      "count": 0,
+      "error": "请求失败"
+    },
+    {
+      "name": "Reddit r/LocalLLaMA",
+      "count": 0,
+      "error": "请求失败"
+    },
+    {
+      "name": "GitHub Trending",
+      "count": 16,
+      "error": ""
+    },
+    {
+      "name": "Google Research",
+      "count": 60,
+      "error": ""
+    },
+    {
+      "name": "Apple ML Research",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "AWS Machine Learning",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "PyTorch Blog",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "BAIR",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "CNBC Technology",
+      "count": 30,
+      "error": ""
+    },
+    {
+      "name": "Crunchbase News",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "Platformer",
+      "count": 15,
+      "error": ""
+    },
+    {
+      "name": "Sifted",
+      "count": 24,
+      "error": ""
+    },
+    {
+      "name": "Data Center Dynamics",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "EE Times",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "GitHub Blog",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "Lobsters",
+      "count": 25,
+      "error": ""
+    },
+    {
+      "name": "The New Stack",
+      "count": 0,
+      "error": "请求失败"
+    },
+    {
+      "name": "InfoQ 英文",
+      "count": 15,
+      "error": ""
+    },
+    {
+      "name": "TLDR AI",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "arXiv cs.CL",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "arXiv cs.CV",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "雷峰网",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "量子位",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "钛媒体",
+      "count": 19,
+      "error": ""
+    },
+    {
+      "name": "IT之家",
+      "count": 60,
+      "error": ""
+    },
+    {
+      "name": "新浪科技",
+      "count": 15,
+      "error": ""
+    },
+    {
+      "name": "Solidot",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "爱范儿",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "少数派",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "阮一峰的网络日志",
+      "count": 3,
+      "error": ""
+    },
+    {
+      "name": "InfoQ 中文",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "OSCHINA",
+      "count": 50,
+      "error": ""
+    },
+    {
+      "name": "极客公园",
+      "count": 30,
+      "error": ""
+    },
+    {
+      "name": "界面新闻",
+      "count": 30,
+      "error": ""
+    }
+  ],
+  "degraded": false,
+  "degraded_reason": ""
+}
