@@ -1,0 +1,419 @@
+{
+  "date": "2026-12-07",
+  "generated_at": "11:59",
+  "cards": [
+    {
+      "title": "OpenAI 与 Anthropic 加速迁移抗量子加密标准",
+      "what": "OpenAI 和 Anthropic 在联合声明中表示，将把自身系统迁移到先进加密标准的时间表从数年之后提前到 2027 年上半年，关键系统会更早完成。两家公司称，研究人员在测试未发布模型时分别发现了部分互联网加密的弱点，但认为这些弱点对公众没有即时威胁，并已向美国政府报告。",
+      "background": "此前，美国国家安全局警告企业需紧急升级数字系统以应对 AI 带来的加密风险；亚马逊、苹果、谷歌、微软等八家公司联合呼吁采用 NIST 后量子加密标准。Anthropic 本周还称其模型在格基加密相关的数学问题上取得进展，但两家公司强调最新发现的弱点与那项工作无关。",
+      "why": "AI 模型被用于发现加密弱点，意味着攻击面可能从理论推演转向自动化搜索，这直接压缩了后量子迁移的窗口期。两家头部实验室同步提前时间表并限制研究公开，说明它们认为风险已足以改变工程优先级，而非仅停留在政策倡导层面。",
+      "next": "如果更多实验室复现类似发现，NIST PQC 标准的采用节奏可能进一步加快，企业采购加密迁移服务的需求也会上升。但两家公司未公开方法或发现时间线，外界难以独立评估风险等级；后续需观察美国政府是否发布更具体的迁移指引，以及是否有其他机构披露同类结果。",
+      "confidence": "中",
+      "importance": 5,
+      "terms": [
+        {
+          "term": "后量子加密标准",
+          "gloss": "由美国 NIST 制定的新一代加密算法标准，基于与现有公钥体系不同的数学难题，旨在抵御未来量子计算机对 RSA、ECC 等现行算法的破解。"
+        },
+        {
+          "term": "格基加密",
+          "gloss": "一类基于格数学难题（如最短向量问题）的公钥加密方案，被认为是后量子时代候选算法的重要方向；若其数学基础被攻破，相关标准的安全性将受质疑。"
+        }
+      ],
+      "sources": [
+        {
+          "name": "CNBC Technology",
+          "url": "https://www.cnbc.com/2026/12/06/openai-anthropic-accelerating-efforts-to-prevent-cryptography-attacks.html"
+        }
+      ]
+    },
+    {
+      "title": "DeepMind 开源 Formal Papers，AI 形式化验证 2.4 万篇论文",
+      "what": "据报道，谷歌 DeepMind 将 1500 年至 2026 年的约 2.4 万篇数学与计算机科学论文用 Lean 4 进行形式化验证，Lean 形式化、文档及逐篇说明均由 AI 系统自主生成，成果于 12 月 2 日至 4 日上传至 GitHub 的 43 个仓库。其中 1,109 篇被标注为「关键结论证伪」，即定理表述与原论文存在偏差。",
+      "background": "Lean 4 是微软研究院 2021 年推出的编程语言兼交互式定理证明器，可把数学定理转成代码编译，以严格验证正确性。DeepMind 通过在 lakefile.toml 中编写代码，把未证明的 sorry 占位符转为编译报错，以此检测关键结论是否被证伪。此前谷歌已尝试用 Gemini 4 智能体结合 Lean 优化经典量子算法。",
+      "why": "这是首次大规模用 AI 对横跨五百年的数学文献做机器形式化验证，并公开逐篇可查验报告。1,109 篇被标为证伪，说明部分已发表定理的表述与原意存在偏差；但 DeepMind 在 README 中声明，通过检测只保证证明项合法，不保证定理陈述完全忠于原论文。",
+      "next": "若社区逐篇复核这些报告，可能推动一批论文修正定理表述或补充证明。但 DeepMind 将著名定理直接声明为公理并打上 @[megatheorem] 标签、未尝试证伪，若上游出错，下游引用论文会被连带证伪；这一依赖链的可靠性取决于后续是否有人补验这些公理。",
+      "confidence": "中",
+      "importance": 5,
+      "terms": [
+        {
+          "term": "Lean 4",
+          "gloss": "微软研究院 2021 年推出的编程语言兼交互式定理证明器，数学家可把定理转成代码编译，以严格验证其正确性。"
+        },
+        {
+          "term": "sorry",
+          "gloss": "Lean 中表示「此处尚未证明」的占位符；DeepMind 把它转为编译报错，用来检测关键结论是否被证伪。"
+        }
+      ],
+      "sources": [
+        {
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/037/898.htm"
+        }
+      ]
+    },
+    {
+      "title": "摩尔线程交付2万卡GPU集群用于大模型训练",
+      "what": "摩尔线程宣布其MTT S5000累计2万卡订单已全部交付，对应智算集群成功点亮，将用于大模型训练与推理。该公司称这是其单体智算集群最大规模批量交付。同期，字节跳动朱文佳表示，去年开源的Seed-OSS系列模型预训练已在国产卡上完成。",
+      "background": "国产GPU长期面临生态与规模化部署难题，大模型训练对算力集群的稳定性和互联能力要求极高。字节跳动此前已在国产卡上完成预训练，说明部分国产芯片已进入实际训练环节，而非仅用于推理。",
+      "why": "2万卡单体集群点亮是国产GPU从单卡可用走向大规模集群可用的一个节点，若训练任务能稳定跑通，将降低对进口算力的依赖。但集群点亮不等于训练效率达标，实际吞吐和故障率仍待验证。",
+      "next": "若该集群在真实大模型训练中表现稳定，国产GPU采购可能从推理侧向训练侧延伸；若训练效率或稳定性不及预期，规模化交付的意义将更多停留在产能层面。前提是后续有公开的训练任务运行数据。",
+      "confidence": "中",
+      "importance": 4,
+      "terms": [
+        {
+          "term": "Seed-OSS",
+          "gloss": "字节跳动开源的一系列大语言模型，其预训练阶段在国产GPU上完成，用于验证国产算力支撑大规模训练的能力。"
+        }
+      ],
+      "sources": [
+        {
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/037/806.htm"
+        }
+      ]
+    },
+    {
+      "title": "MSRA开源极简Agent框架Freehand，一个bash跑赢官方Harness",
+      "what": "微软亚洲研究院联合西安交通大学、浙江大学、复旦大学推出开源Agent框架Freehand，仅保留约200词提示词、一个可自设超时的bash工具、模型可自行编辑的本地记忆文件和每轮一行资源仪表盘。在5大基准、3个前沿模型上，平均得分比官方Harness高5.1%，单任务平均成本从7.34降至3.73，降幅49.2%。项目已以MIT协议在GitHub开源并上线PyPI。",
+      "background": "研究团队审计了Codex CLI、Claude Code、Gemini CLI等主流框架，发现它们在模型看到任务前就预设了数千词系统提示词、数十个专用工具和硬性上下文截断阈值。团队认为这些人工先验对早期弱模型有帮助，但对前沿模型构成限制并浪费静态Token，因此尝试做减法。",
+      "why": "该结果挑战了当前Agent框架普遍做加法的设计惯性，用消融实验表明性能提升来自卸掉写死的工作流提示词与繁复专用接口。同时成本减半对大规模部署有直接意义，也为极简接口下的模型后训练提供了新方向。",
+      "next": "团队表示将进一步探究预设规则从「拐杖」变为「牢笼」的能力边界，并探索面向极简接口的模型后训练及多智能体协作。若后续研究能定位该边界，Agent框架设计可能分化为前沿模型用极简接口、中低档模型保留脚手架的两条路线。",
+      "confidence": "中",
+      "importance": 4,
+      "terms": [
+        {
+          "term": "Harness",
+          "gloss": "指包裹大模型的运行框架，负责系统提示词、工具接口、上下文管理和执行循环，决定模型如何被驱动完成任务。"
+        }
+      ],
+      "sources": [
+        {
+          "name": "量子位",
+          "url": "https://www.qbitai.com/2026/12/515599.html"
+        }
+      ]
+    },
+    {
+      "title": "YouTube 将 AI 生成音乐移出订阅分成",
+      "what": "YouTube 宣布在其平台上将完全由 AI 生成的音乐排除在订阅收入分成之外，同时推出针对歌唱声音的 AI  likeness 检测工具，供艺术家选择标记并申请移除对其歌声的模仿。环球音乐集团首席数字官 Michael Nash 在博客中确认了这一举措。此前 Tidal、Deezer 已将大部分完全 AI 生成的音乐移出分成池。",
+      "background": "此举发生在行业、艺术家和听众对 AI 音乐的反弹持续升温之际。Tidal 最初只是取消 AI 音乐的分成，几个月后转为全面禁止；Deezer 也采取了类似移除动作。YouTube 此前已对视频提供 likeness 检测，现在将覆盖范围扩展到歌唱声音。",
+      "why": "这是主流视频平台首次明确将「完全 AI 生成」与订阅分成脱钩，为 AI 音乐划出商业化边界。同时，声音 likeness 检测从视频扩展到歌声，意味着平台开始用技术手段处理 AI 模仿歌手音色的问题，可能影响 AI 翻唱和声音克隆类内容的生存空间。",
+      "next": "如果 YouTube 的执行细则清晰，其他流媒体可能跟进收紧 AI 音乐的分成或上架规则；但「完全 AI 生成」的判定标准和申诉机制尚未公布，实际执行效果取决于检测工具的准确率。Tidal 从取消分成到全面禁止的路径，也可能在 YouTube 身上重演。",
+      "confidence": "中",
+      "importance": 4,
+      "terms": [],
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music"
+        }
+      ]
+    },
+    {
+      "title": "Linux 5.x 系列内核终止支持",
+      "what": "稳定版内核维护者 Greg Kroah-Hartman 宣布释出 Linux 5.x 系列长期支持内核的最后两个版本 5.15.227 和 5.10.276，两者均于 2026 年 12 月 1 日发布后停止更新。Linux 5.x 系列于 2019 年 3 月释出，其最后两个 LTS 版本 5.10 和 5.15 分别于 2020 年 12 月和 2021 年 10 月发布。",
+      "background": "Linux 5.10 LTS 和 5.15 LTS 是 5.x 系列中仅存的两个仍在维护的长期支持版本，维护周期已到期。目前仍在维护的四个 LTS 版本均属于 Linux 6.x 系列：6.1、6.6、6.12 和 6.18。Linux 7.x 系列即将迎来第一个 LTS 版本。",
+      "why": "5.10 和 5.15 被广泛用于嵌入式设备、企业服务器和长期不升级的基础设施，停止更新意味着这些系统将不再获得安全补丁和缺陷修复，依赖它们的用户需要规划迁移到 6.x LTS 版本。",
+      "next": "如果用户仍停留在 5.10 或 5.15，接下来可能需要评估升级到 6.1、6.6、6.12 或 6.18 LTS 的兼容性成本；Linux 7.x 首个 LTS 版本发布后，也可能成为新的长期选择。具体迁移节奏取决于各发行版和厂商的支持策略。",
+      "confidence": "高",
+      "importance": 3,
+      "terms": [
+        {
+          "term": "LTS",
+          "gloss": "Long Term Support，长期支持版本。内核社区会为这类版本持续提供数年的缺陷修复和安全补丁，适合生产环境长期使用。"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Solidot",
+          "url": "https://www.solidot.org/story?sid=86089"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "Hacker News",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "Techmeme",
+      "count": 15,
+      "error": ""
+    },
+    {
+      "name": "TechCrunch",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "The Verge",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "Ars Technica",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "Wired",
+      "count": 50,
+      "error": ""
+    },
+    {
+      "name": "MIT Technology Review",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "VentureBeat AI",
+      "count": 0,
+      "error": "请求失败"
+    },
+    {
+      "name": "The Register",
+      "count": 50,
+      "error": ""
+    },
+    {
+      "name": "Engadget",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "IEEE Spectrum",
+      "count": 30,
+      "error": ""
+    },
+    {
+      "name": "Tom's Hardware",
+      "count": 50,
+      "error": ""
+    },
+    {
+      "name": "Hugging Face Blog",
+      "count": 60,
+      "error": ""
+    },
+    {
+      "name": "OpenAI News",
+      "count": 60,
+      "error": ""
+    },
+    {
+      "name": "Google DeepMind",
+      "count": 60,
+      "error": ""
+    },
+    {
+      "name": "NVIDIA Blog",
+      "count": 18,
+      "error": ""
+    },
+    {
+      "name": "Microsoft Research",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "Import AI",
+      "count": 0,
+      "error": "请求失败"
+    },
+    {
+      "name": "Simon Willison",
+      "count": 30,
+      "error": ""
+    },
+    {
+      "name": "SemiAnalysis",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "arXiv cs.AI",
+      "count": 25,
+      "error": ""
+    },
+    {
+      "name": "arXiv cs.LG",
+      "count": 25,
+      "error": ""
+    },
+    {
+      "name": "Reddit r/MachineLearning",
+      "count": 0,
+      "error": "请求失败"
+    },
+    {
+      "name": "Reddit r/LocalLLaMA",
+      "count": 0,
+      "error": "请求失败"
+    },
+    {
+      "name": "GitHub Trending",
+      "count": 11,
+      "error": ""
+    },
+    {
+      "name": "Google Research",
+      "count": 60,
+      "error": ""
+    },
+    {
+      "name": "Apple ML Research",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "AWS Machine Learning",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "PyTorch Blog",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "BAIR",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "CNBC Technology",
+      "count": 30,
+      "error": ""
+    },
+    {
+      "name": "Crunchbase News",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "Platformer",
+      "count": 15,
+      "error": ""
+    },
+    {
+      "name": "Sifted",
+      "count": 24,
+      "error": ""
+    },
+    {
+      "name": "Data Center Dynamics",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "EE Times",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "GitHub Blog",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "Lobsters",
+      "count": 25,
+      "error": ""
+    },
+    {
+      "name": "The New Stack",
+      "count": 0,
+      "error": "请求失败"
+    },
+    {
+      "name": "InfoQ 英文",
+      "count": 15,
+      "error": ""
+    },
+    {
+      "name": "TLDR AI",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "arXiv cs.CL",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "arXiv cs.CV",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "雷峰网",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "量子位",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "钛媒体",
+      "count": 17,
+      "error": ""
+    },
+    {
+      "name": "IT之家",
+      "count": 60,
+      "error": ""
+    },
+    {
+      "name": "新浪科技",
+      "count": 15,
+      "error": ""
+    },
+    {
+      "name": "Solidot",
+      "count": 19,
+      "error": ""
+    },
+    {
+      "name": "爱范儿",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "少数派",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "阮一峰的网络日志",
+      "count": 3,
+      "error": ""
+    },
+    {
+      "name": "InfoQ 中文",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "OSCHINA",
+      "count": 50,
+      "error": ""
+    },
+    {
+      "name": "极客公园",
+      "count": 0,
+      "error": "请求失败"
+    },
+    {
+      "name": "界面新闻",
+      "count": 30,
+      "error": ""
+    }
+  ],
+  "degraded": false,
+  "degraded_reason": ""
+}
