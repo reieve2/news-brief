@@ -1,0 +1,448 @@
+{
+  "date": "2026-12-08",
+  "generated_at": "16:00",
+  "cards": [
+    {
+      "title": "Google 展示 Agent 团队完成分子解析、代码重写与数学证明",
+      "what": "Google Research 展示 Antigravity /teamwork 成果：30 个 Agent 从核磁共振谱识别分子结构，Top-1 exact match 达 95%；另一支 Agent 团队将 Google 自家 AV1 解码器约 17 万行 C++ 重写为 Rust，初期慢 4 倍，最终比原版 C++ 和手工汇编快 20%–30%。研究团队还借助 Gemini 4 Carbon 上的实验性 Agent harness 证明三维 Hadwiger 覆盖猜想，并转为 Lean 4 形式化证明。",
+      "background": "据雷峰网报道，这些成果来自 Google 对多 Agent 协作框架的探索。框架把协作抽象为 Pattern（Long Proof、Distributed Coding、Iterative Coding），由 Orchestrator 拆分里程碑，Explorers 只读研究、Workers 实现、Critic 查错、Challenger 找反例、Auditor 核对记录，Agent 间交接结构化项目状态而非聊天历史。",
+      "why": "重点不在单个 Agent 变强，而在研究过程被工程化：角色、状态、验收规则被显式写出，早期错误不易带入最终结果。数学成果还配了 Lean 4 可复核推导，为模型探索能力提供独立验证环节，这对长链条、需反复推翻假设的研究型任务有直接参考价值。",
+      "next": "论文未公开足够执行细节，报道也指出该数学成果未被官方明确标记为标准 /teamwork 运行，因此难以判断 Agent 自主程度。若结构化状态交接与形式化验收能被复现，可能推广到更多长周期科研与工程迁移任务；但四维推广和 7 副本覆盖仍是开放问题，短期更可能先在代码迁移和形式化辅助上落地。",
+      "confidence": "中",
+      "importance": 5,
+      "terms": [
+        {
+          "term": "Lean 4",
+          "gloss": "一种交互式定理证明器兼编程语言，把数学证明写成代码，由内核逐步检查每步推导是否合法，从而排除遗漏边界情况或误用定理。"
+        },
+        {
+          "term": "harness",
+          "gloss": "围绕模型搭建的执行外壳，负责给 Agent 分配工具、组织多轮调用并收集结果；这里指 Gemini 4 Carbon 上的实验性运行框架。"
+        }
+      ],
+      "sources": [
+        {
+          "name": "雷峰网",
+          "url": "https://www.leiphone.com/category/ai/OmD8dLuGMtNKB82R.html"
+        }
+      ]
+    },
+    {
+      "title": "MiniMax开源MFlashKV，KV Cache存储成本降约99.4%",
+      "what": "MiniMax开源M4背后的基础设施组件MFlashKV，将长上下文推理的KV Cache从HBM大规模转移到SSD。据量子位报道，在M4真实回放测试中，768并发会话下单Token输出耗时中位数14.2ms，与全HBM方案持平；1152并发下总吞吐达47.6K tok/s，反超本地DRAM方案。该组件已完成对华为昇腾950DT的适配。",
+      "background": "Agent长线任务会在数小时内积累大量对话历史，KV Cache随之膨胀，而HBM每GB成本约220美元、SSD约1.25美元，差距悬殊。稀疏注意力机制下KV Cache存在冷热分化，大部分历史数据在单步解码中并不被访问，为把冷数据移出HBM提供了前提。MiniMax称过去一年自建约80%基础设施，按模型、算力、存储整体设计。",
+      "why": "若该设计被更多模型采用，算力运营商可通过给现有GPU集群加装SSD来支撑更多长线Agent会话，而不必采购高价HBM。报道也指出，99.4%仅指同等容量下SSD相对HBM的介质成本，模型权重与热点缓存仍需HBM，并非推理系统总成本降幅。",
+      "next": "接下来要看开源社区与其他模型厂商是否跟进类似的模型-存储协同设计，以及该方案在非MiniMax模型上的适配成本。前提是MFlashKV的预取机制依赖对注意力索引器的重训，若无法低成本迁移，其影响可能局限于MiniMax自身模型与昇腾等已适配硬件。",
+      "confidence": "中",
+      "importance": 5,
+      "terms": [
+        {
+          "term": "KV Cache",
+          "gloss": "大模型推理时缓存的历史上下文中间计算结果，避免生成每个新Token时重算全部前文，通常存放在高速显存中。"
+        }
+      ],
+      "sources": [
+        {
+          "name": "量子位",
+          "url": "https://www.qbitai.com/2026/12/515883.html"
+        }
+      ]
+    },
+    {
+      "title": "雷鸟创新完成数亿元C轮融资，出货量破百万",
+      "what": "消费级 AR 品牌雷鸟创新宣布完成数亿元 C 轮融资，由德礼高、广发信德、香江智景等机构共同投资，TCL 等既有股东超额追投。据 Omdia 数据，截至 2026 年第三季度，其智能眼镜出货量突破 100 万台，成为继 Meta 之后全球第二家、中国首家达成该里程碑的品牌。",
+      "background": "2024 年 Ray-Ban Meta 出货破百万，验证了无屏拍摄眼镜的规模化潜力。雷鸟此次破百万，说明带显示能力的 AR 眼镜同样具备商业化基础。同时，传统眼镜集团正加速与科技公司合作，德礼高此次投资延续了 Meta 与依视路陆逊梯卡、谷歌与 Gentle Monster 的合作路径。",
+      "why": "百万台出货意味着 AR 眼镜从尝鲜品类跨入大众消费门槛，供应链和渠道能力得到验证。传统眼镜资本进入，说明行业竞争正从单一硬件参数转向设计、品牌与全球分销的综合能力，这对判断下一代个人 AI 入口的归属有参考价值。",
+      "next": "雷鸟称将于 12 月 11 日发布第四代全彩 MicroLED 光引擎，体积 0.15 cm³，并首发于 iO+。若该技术如期量产且良率可控，全彩 AR 眼镜的价格与重量可能进一步下探；但材料未披露具体售价与产能，实际市场表现仍待观察。",
+      "confidence": "中",
+      "importance": 4,
+      "terms": [
+        {
+          "term": "MicroLED",
+          "gloss": "一种以微米级 LED 作为像素发光单元的显示技术，亮度高、功耗低、体积小，适合 AR 眼镜等微型显示场景，但量产难度和成本较高。"
+        }
+      ],
+      "sources": [
+        {
+          "name": "雷峰网",
+          "url": "https://www.leiphone.com/category/weiwu/yrMhEwjMVE9taYIz.html"
+        }
+      ]
+    },
+    {
+      "title": "Solidigm 取消纽约州 450 亿美元存储芯片厂计划",
+      "what": "据 Data Center Dynamics 报道，Solidigm 取消了原计划在纽约州 Marcy 建设的 450 亿美元存储芯片工厂。报道称，这一决定源于其母公司 SK Hynix 未能为中国相关业务取得设备出口许可。该消息发布于 2026 年 12 月 7 日。",
+      "background": "该工厂原本是纽约州北部一项大型芯片制造投资。报道将取消归因于 SK Hynix 拿不到设备出口许可，说明出口管制已影响到存储芯片厂商的扩产决策。目前只有单一来源，SK Hynix 与 Solidigm 均未在材料中公开回应。",
+      "why": "450 亿美元级别的存储芯片产能计划被取消，意味着出口管制正从限制单台设备销售，延伸到影响整座工厂的选址与投资。对关注存储供给和供应链布局的从业者来说，这是一个需要跟踪的产能退出信号。",
+      "next": "如果报道属实，SK Hynix 可能把扩产重心转向出口许可更易获批的地区，纽约州当地则面临招商落空。后续需观察 SK Hynix 或 Solidigm 是否正式确认，以及是否公布替代方案；在官方表态前，取消原因仍属媒体报道。",
+      "confidence": "低",
+      "importance": 4,
+      "terms": [],
+      "sources": [
+        {
+          "name": "Data Center Dynamics",
+          "url": "https://www.datacenterdynamics.com/en/news/solidigm-cancels-planned-45bn-memory-chip-fab-in-marcy-new-york/"
+        }
+      ]
+    },
+    {
+      "title": "Nvidia 与中方非公开协议助 DeepSeek 绕开带宽限制",
+      "what": "TechCrunch 报道，Nvidia 2019 年为收购 Mellanox 与中国反垄断监管机构达成非公开协议，承诺不将 Mellanox 关键网络技术迁至美国。DeepSeek 称其 2024 年训练 V3 模型时使用了受该协议保护的技术：用八块 400G InfiniBand CX7 网卡弥补 H800 芯片 GPU 间带宽不足。CBS News 最先报道这一关联。Nvidia 未回应置评请求。",
+      "background": "美国自 2023 年起限制 H800 等芯片对华出口，但 InfiniBand 网络设备不在管制范围内。DeepSeek V3 以不到 600 万美元训练成本达到前沿水平，其技术报告明确描述了用 InfiniBand 补带宽的做法。该协议此前未公开，黄仁勋称其为「非公开协议」而非秘密。",
+      "why": "这说明出口管制存在结构性漏洞：限制芯片本身，却未覆盖让多卡集群高效协同的网络互连技术。对从业者而言，DeepSeek 的工程路径表明，在单卡算力受限时，网络拓扑和互连带宽可以成为替代杠杆，这会改变对「算力差距」的评估方式。",
+      "next": "美国国会可能推动将 InfiniBand 等高速互连设备纳入出口管制，并审查 Nvidia 是否违反协议或出口法规。若管制扩展至网络层，中国实验室靠互连补算力的路径将收窄，但前提是监管能覆盖非美国原产的设备与转口渠道。",
+      "confidence": "中",
+      "importance": 4,
+      "terms": [
+        {
+          "term": "InfiniBand",
+          "gloss": "一种用于连接服务器和存储的高速网络标准，主打低延迟和高带宽，常用于 GPU 集群的节点间通信。在大模型训练中，它决定多卡之间交换梯度数据的效率。"
+        },
+        {
+          "term": "H800",
+          "gloss": "Nvidia 为中国市场推出的 H100 降规版，削减了 GPU 间通信带宽以符合美国出口限制。DeepSeek V3 即用该芯片训练。"
+        }
+      ],
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/"
+        }
+      ]
+    },
+    {
+      "title": "Cohere 发布 Transcribe 2 及 4.5 亿参数 Nano 版",
+      "what": "Cohere 发布转录模型 Transcribe 2，词错误率低于前代，新增词级时间戳和自动语言检测，并提供 verbatim 与 clean 两种模式。同时推出 450 万参数的 Nano 版，可在消费级设备运行。Cohere 称 Transcribe 2 是 HuggingFace OpenASR 榜单排名最高的开源模型，并优于 ElevenLabs Scribe v3 等闭源模型。",
+      "background": "Cohere 今年 3 月发布首个转录模型，支持 14 种语言，7 月推出阿拉伯语版本。开源语音识别模型近期密集更新：Nvidia 10 月发布 Nemotron Transcribe 3.5，Google 11 月将 Gemma 系列加入端侧应用，Underdog 等初创公司也在发布开源 TTS 模型。",
+      "why": "开源转录模型性能逼近闭源产品，开发者在集成语音识别时有了更多选择，可自主控制成本、性能以及用户音频数据的处理方式。Nano 版让消费级设备本地运行转录成为可能，减少对云端 API 的依赖。",
+      "next": "若 Cohere 公布的榜单排名和对比结果经第三方复现，开源转录模型的竞争重心可能转向端侧部署和噪声环境鲁棒性。但 Cohere 的对比数据均为自述，实际表现有待独立评测验证。",
+      "confidence": "中",
+      "importance": 3,
+      "terms": [
+        {
+          "term": "词错误率",
+          "gloss": "语音识别中衡量转写文本与正确文本差异的指标，按替换、删除、插入错误数除以总词数计算，越低越好。"
+        },
+        {
+          "term": "OpenASR",
+          "gloss": "HuggingFace 上针对开源语音识别模型的公开排行榜，用统一数据集和指标对模型排名。"
+        }
+      ],
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/"
+        }
+      ]
+    },
+    {
+      "title": "蚂蚁链开源零知识证明虚拟机 zkDTVM",
+      "what": "12 月 6 日，蚂蚁数科旗下蚂蚁链宣布开源自研零知识证明虚拟机 zkDTVM。该虚拟机基于纯哈希算法构建，不依赖椭圆曲线等代数结构。据蚂蚁方面称，在以太坊基金会发起的 EthProofs 基准评测中，其区块证明时间达到 3.7 秒，此前纪录为 4.2 秒；它也是首个在单张消费级显卡 RTX 5090 上达到以太坊实时证明标准的 zkVM。",
+      "background": "材料将这次开源放在 AI 与量子计算冲击现有密码体系的背景下：Anthropic 近期公布借助 Claude 发现的量子算法研究成果，引发对 RSA、椭圆曲线等主流算法安全基础的担忧。纯哈希密码学因不依赖特定代数结构而受到关注，zkDTVM 被定位为这一方向的工程化尝试。",
+      "why": "零知识证明虚拟机是区块链交易记账、数字身份验证等场景的可信计算基础设施，性能长期受证明耗时和硬件成本制约。若单张消费级显卡即可实时证明，验证方只需保存 32 字节验证密钥，参与门槛会明显下降；纯哈希路线还减少了安全假设，便于审计。",
+      "next": "接下来要看开源后社区能否复现 EthProofs 的 3.7 秒结果，以及在 RTX 5090 之外硬件上的表现。若第三方复现一致，可能推动更多 zkVM 转向纯哈希路线；但材料仅来自蚂蚁方面供稿，实际采用情况仍待观察。",
+      "confidence": "中",
+      "importance": 3,
+      "terms": [
+        {
+          "term": "zkVM",
+          "gloss": "零知识证明虚拟机的缩写，一种在隐藏输入数据的前提下执行程序并生成可验证证明的计算环境，常用于区块链中让节点在不重算全部交易的情况下确认状态正确。"
+        },
+        {
+          "term": "EthProofs",
+          "gloss": "以太坊基金会发起的公开基准评测项目，在统一硬件和测试规则下比较不同 zkVM 的证明性能，结果可复现，供行业参考。"
+        }
+      ],
+      "sources": [
+        {
+          "name": "量子位",
+          "url": "https://www.qbitai.com/2026/12/515845.html"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "Hacker News",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "Techmeme",
+      "count": 15,
+      "error": ""
+    },
+    {
+      "name": "TechCrunch",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "The Verge",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "Ars Technica",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "Wired",
+      "count": 50,
+      "error": ""
+    },
+    {
+      "name": "MIT Technology Review",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "VentureBeat AI",
+      "count": 0,
+      "error": "请求失败"
+    },
+    {
+      "name": "The Register",
+      "count": 50,
+      "error": ""
+    },
+    {
+      "name": "Engadget",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "IEEE Spectrum",
+      "count": 30,
+      "error": ""
+    },
+    {
+      "name": "Tom's Hardware",
+      "count": 50,
+      "error": ""
+    },
+    {
+      "name": "Hugging Face Blog",
+      "count": 60,
+      "error": ""
+    },
+    {
+      "name": "OpenAI News",
+      "count": 60,
+      "error": ""
+    },
+    {
+      "name": "Google DeepMind",
+      "count": 60,
+      "error": ""
+    },
+    {
+      "name": "NVIDIA Blog",
+      "count": 18,
+      "error": ""
+    },
+    {
+      "name": "Microsoft Research",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "Import AI",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "Simon Willison",
+      "count": 30,
+      "error": ""
+    },
+    {
+      "name": "SemiAnalysis",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "arXiv cs.AI",
+      "count": 25,
+      "error": ""
+    },
+    {
+      "name": "arXiv cs.LG",
+      "count": 25,
+      "error": ""
+    },
+    {
+      "name": "Reddit r/MachineLearning",
+      "count": 0,
+      "error": "请求失败"
+    },
+    {
+      "name": "Reddit r/LocalLLaMA",
+      "count": 0,
+      "error": "请求失败"
+    },
+    {
+      "name": "GitHub Trending",
+      "count": 12,
+      "error": ""
+    },
+    {
+      "name": "Google Research",
+      "count": 60,
+      "error": ""
+    },
+    {
+      "name": "Apple ML Research",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "AWS Machine Learning",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "PyTorch Blog",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "BAIR",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "CNBC Technology",
+      "count": 30,
+      "error": ""
+    },
+    {
+      "name": "Crunchbase News",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "Platformer",
+      "count": 15,
+      "error": ""
+    },
+    {
+      "name": "Sifted",
+      "count": 24,
+      "error": ""
+    },
+    {
+      "name": "Data Center Dynamics",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "EE Times",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "GitHub Blog",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "Lobsters",
+      "count": 25,
+      "error": ""
+    },
+    {
+      "name": "The New Stack",
+      "count": 0,
+      "error": "请求失败"
+    },
+    {
+      "name": "InfoQ 英文",
+      "count": 15,
+      "error": ""
+    },
+    {
+      "name": "TLDR AI",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "arXiv cs.CL",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "arXiv cs.CV",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "雷峰网",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "量子位",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "钛媒体",
+      "count": 18,
+      "error": ""
+    },
+    {
+      "name": "IT之家",
+      "count": 60,
+      "error": ""
+    },
+    {
+      "name": "新浪科技",
+      "count": 15,
+      "error": ""
+    },
+    {
+      "name": "Solidot",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "爱范儿",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "少数派",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "阮一峰的网络日志",
+      "count": 3,
+      "error": ""
+    },
+    {
+      "name": "InfoQ 中文",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "OSCHINA",
+      "count": 50,
+      "error": ""
+    },
+    {
+      "name": "极客公园",
+      "count": 0,
+      "error": "请求失败"
+    },
+    {
+      "name": "界面新闻",
+      "count": 30,
+      "error": ""
+    }
+  ],
+  "degraded": false,
+  "degraded_reason": ""
+}
