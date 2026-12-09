@@ -1,0 +1,457 @@
+{
+  "date": "2026-12-09",
+  "generated_at": "15:28",
+  "cards": [
+    {
+      "title": "亚马逊发布开放权重模型 Amazon Ergo，1.1T 总参数、55B 激活",
+      "what": "亚马逊发布开放权重模型 Amazon Ergo，总参数 1.1 万亿，每 Token 仅激活 550 亿参数，上下文窗口 100 万 Token，标准服务生成速度超每秒 400 Token。据雷峰网报道，其 Bedrock 输入定价为每百万 Token 1 美元、输出 3 美元，面向软件工程与 Agent 工作流。",
+      "background": "Coding Agent 需反复读取代码仓库、调用工具并生成 Token，任务链越长成本越高。Ergo 把模型容量与单次计算量分开设计：稀疏 MoE 保留大容量专家知识，混合注意力压缩长上下文显存，低精度权重与融合内核降低数据搬运，以支撑长流程任务的持续运行。",
+      "why": "若定价与吞吐属实，旗舰级编码能力的使用门槛将明显下降，长期运行的 Agent 工作流账单更可控。开放权重也降低开发者自托管与定制门槛，可能推动更多 Coding Agent 和企业自动化负载进入 AWS，并加剧与闭源旗舰模型的价格竞争。",
+      "next": "接下来需观察 Ergo 在真实 Agent 任务中的成本是否接近标价，以及第三方复现的编码基准结果。若开放权重被广泛部署，可能促使其他厂商跟进降价或推出同类稀疏架构；但材料中部分基准对比仅来自单一来源，实际能力边界仍待验证。",
+      "confidence": "中",
+      "importance": 5,
+      "terms": [
+        {
+          "term": "MoE",
+          "gloss": "混合专家架构：每层包含多个专家网络，路由器按 Token 内容只激活其中少数专家参与计算，从而在扩大总参数量的同时控制单次前向计算量。"
+        }
+      ],
+      "sources": [
+        {
+          "name": "雷峰网",
+          "url": "https://www.leiphone.com/category/ai/xwnutxlAVxbyZynd.html"
+        }
+      ]
+    },
+    {
+      "title": "昆仑万维发布全音频一体化模型 SkyAudio",
+      "what": "12月9日，昆仑万维 Skywork AI 发布 SkyAudio，将语音、音乐、音效与环境声的理解、生成、编辑放进同一模型，覆盖 74 种音频编辑功能，支持 400 多种语言和 26 种中文方言。团队称在 Seed-TTS 中英双语评测上平均错误率 0.56%，在 MMAE 音频编辑基准上 IFR 50.61%、CR 84.56%、EMR 10.40%，并开源评测基准 SkyAudio-EditBench。",
+      "background": "此前音频创作需在配音、音效、配乐多个工具间切换，改一句台词常要重录整段。SkyAudio 试图用一句指令完成选择性修改，只动被点名的部分。技术报告显示其采用连续音频 tokenizer 与基于 Transfusion 的 Mixture-of-Transformers 骨干，让文字与音频路径通过联合注意力交互，三类任务共用同一套音频表示。",
+      "why": "把理解、生成、编辑统一到一个模型，意味着音频编辑从「重录整段」转向「按指令局部修改」，难点在于改得对还要留得住。团队同时开源 SkyAudio-EditBench，覆盖 74 项任务、2,220 个样例，为社区提供统一评测资源，可能推动音频编辑模型在指令遵循与内容一致性上的可比性。",
+      "next": "若 SkyAudio-EditBench 被社区采纳，音频编辑模型的评测口径可能趋于统一。团队已开放 API 内测并开源项目，后续需观察第三方复现其评测结果的情况；材料中评测数据均来自团队自报，与独立验证之间可能存在差距。",
+      "confidence": "中",
+      "importance": 5,
+      "terms": [
+        {
+          "term": "Mixture-of-Transformers",
+          "gloss": "一种多模态骨干架构，让文字和音频等不同模态各自走独立的 Transformer 路径，再通过联合注意力交互，避免单一网络同时处理所有模态。"
+        },
+        {
+          "term": "tokenizer",
+          "gloss": "把原始音频或文本切分成离散 token 的模块，模型在这些 token 上做理解和生成；连续音频 tokenizer 保留连续表示以兼顾语义与声学细节。"
+        }
+      ],
+      "sources": [
+        {
+          "name": "雷峰网",
+          "url": "https://www.leiphone.com/category/ai/ZenOBwv8HI83sy4x.html"
+        }
+      ]
+    },
+    {
+      "title": "Google 发布 Nano Banana 3，支持图层编辑",
+      "what": "Google 于周二发布图像生成模型 Nano Banana 3，可将图片拆分为多个图层，并支持通过点击、涂鸦或提示词选中并编辑图中任意对象。该模型能添加透明背景、导出 SVG 文件、动态调整阴影，并支持多轮编辑。所有生成图像均嵌入 Synth ID 水印。模型已上线 Gemini 应用、Google 搜索、Google Antigravity 和 Gemini Notebook，并通过 Gemini API 及 Adobe、Figma 等第三方工具提供。",
+      "background": "Google 于 2025 年 8 月发布第一代 Nano Banana，今年早些时候发布第二代，此次第三代直接对标专业图像编辑市场。Google 称用户已用 Nano Banana 系列生成超过 500 亿张图像，此次升级意在将生成模型从「出图」推向「可编辑的工作流」。",
+      "why": "图层拆分和 SVG 导出让生成模型能嵌入专业设计流程，而不只是产出成品图。对 Adobe、Figma 等工具的原生支持，意味着 Google 在把图像模型变成设计基础设施，与现有编辑软件的关系从替代转向嵌入。",
+      "next": "若图层编辑精度达到 Google 所称水平，设计工具可能加速把生成模型作为底层能力接入。但多轮编辑的一致性和 SVG 导出的实际可用性仍需第三方验证；Synth ID 水印在导出编辑后是否保留，也将影响其专业场景接受度。",
+      "confidence": "中",
+      "importance": 4,
+      "terms": [
+        {
+          "term": "Synth ID",
+          "gloss": "Google 开发的数字水印技术，在 AI 生成的图像中嵌入不可见标识，用于后续识别内容由 AI 生成。"
+        },
+        {
+          "term": "SVG",
+          "gloss": "可缩放矢量图形格式，用文本描述图形而非像素，适合编辑文字和图形样式，放大不失真。"
+        }
+      ],
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/"
+        }
+      ]
+    },
+    {
+      "title": "字节调整组织架构，CEO 梁汝波兼任大模型部门负责人",
+      "what": "12 月 8 日，字节跳动宣布新一轮组织架构调整。信息平台业务将抖音、TikTok、今日头条、番茄小说、红果短剧的产品战略、研发及算法团队整合，分别由支颖、梁宇明、刘作涛负责。AI 业务方面，CEO 梁汝波兼任 Seed Model 部门负责人，吴永辉、项亮、时光、朱文佳向其汇报；「创造力服务平台」负责人谭待也改为向梁汝波汇报。",
+      "background": "梁汝波在全员邮件中称，职能化是公司成立初期确立的组织模式，过去因业务扩张和外部挑战，部分业务线采用偏事业部制运营；随着新一代技术浪潮到来，需要重新加强产品与技术职能化。他把豆包、即梦、MaaS 等新兴业务的底层逻辑描述为用更大规模、更高效率的计算换取更强智能。",
+      "why": "CEO 直接兼任大模型部门负责人，意味着大模型在字节内部被提到最高决策层级，研发资源与跨业务协调的优先级上升。信息平台的产品、研发、算法被拆成三条职能线统一管理，也说明字节在把推荐时代积累的工程与算法组织方式，复用到 AI 业务上。",
+      "next": "若这一职能化结构按邮件所述推进，字节后续可能进一步整合豆包、即梦与 MaaS 的研发资源，并加快 AI to B 业务的对外商业化节奏。不过调整刚宣布，各团队实际汇报关系和人员去向仍需观察，效果取决于新负责人能否在业务线独立性不减的前提下协调资源。",
+      "confidence": "中",
+      "importance": 4,
+      "terms": [
+        {
+          "term": "Seed Model",
+          "gloss": "字节跳动内部的大模型研发部门名称，梁汝波此次兼任该部门负责人，原向其汇报的多位技术负责人继续留任。"
+        },
+        {
+          "term": "MaaS",
+          "gloss": "Model as a Service，模型即服务，指把大模型能力以 API 或平台形式对外提供、按调用计费的业务形态。"
+        }
+      ],
+      "sources": [
+        {
+          "name": "极客公园",
+          "url": "http://www.geekpark.net/news/375087"
+        }
+      ]
+    },
+    {
+      "title": "Niantic Spatial 发布 Vega 世界模型，可快速构建真实世界 3D 地图",
+      "what": "Niantic Spatial 发布 AI 模型 Vega，能将照片、无人机视频和传感器数据转化为持续更新的 3D 神经地图。该公司称，用一分钟 360 度视频重建场景的速度约为其上一代系统的 25 倍，一个周末即可构建旧金山地图；在已建地图内，根据照片定位的误差平均在 17 厘米以内。Vega 已通过 API 向早期客户开放，明年 1 月扩大推送。",
+      "background": "现有前沿模型基于文字和图像训练，对物理世界的表征往往不是最新；基于视频预测下一帧的生成式「世界模型」能构建空间表征，但易产生幻觉，而机器人导航需要精确位置而非「可能在哪」。Niantic Spatial 从 Niantic 分拆而来，其数据积累部分源自 Pokémon Go 玩家自愿贡献的环境扫描。",
+      "why": "对工业巡检和机器人导航而言，幻觉不可接受。Vega 用真实传感器数据构建可文本检索的地图，用户输入「灭火器」即可定位未标注物体。在 Flexion 的试点中，基于该数据训练的导航模型成功率为 98%，合成数据训练为 94%，指向缩小仿真到现实的差距。",
+      "next": "若 1 月扩大开放后精度和更新速度经第三方验证，Vega 可能成为机器人训练与工业数字孪生的基础数据层。但材料仅来自单一来源，且试点规模未披露；其宣称的 25 倍提速和 17 厘米精度能否在更多场景复现，将决定采用速度。",
+      "confidence": "中",
+      "importance": 4,
+      "terms": [
+        {
+          "term": "神经地图",
+          "gloss": "用神经网络编码的空间表征，把物体位置、类别及环境随时间的变化整合在一起，可被其他 AI 读取和检索，而非传统像素或点云地图。"
+        }
+      ],
+      "sources": [
+        {
+          "name": "MIT Technology Review",
+          "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/"
+        }
+      ]
+    },
+    {
+      "title": "美检方起诉三人，指其向 Megaspeed 转售 Nvidia GPU",
+      "what": "纽约联邦检察官公布起诉书，指控 Shao、Liaw、Chang 三人违反《出口管制改革法》、合谋走私及欺骗美国政府。起诉书称三人购买约 25 亿美元含 B200、H200 的服务器设备，意图转售给 Megaspeed 供中国使用。Nvidia 称正配合政府调查。",
+      "background": "Nvidia 于 2025 年 2 月将 Megaspeed 列入供应商暂停名单，据称该计划在此后持续。2025 年 10 月《纽约时报》调查 Megaspeed 及其供应商后，Nvidia CEO 黄仁勋和总法律顾问称才意识到问题严重性。起诉书称 Liaw 曾把该报道转给 Shao，Shao 回复哭泣表情。",
+      "why": "这是该丑闻迄今最激进的刑事指控，但起诉书只指控中间人，未指控 Nvidia 或 Megaspeed 员工，显示执法聚焦转运环节。案件可能加剧对 Nvidia 与 Megaspeed 高管 Alice Huang 关系的审查，黄仁勋本周四将接受众议院情报委员会机密简报。",
+      "next": "若起诉书证据被法院采纳，可能推动对中转贸易商更严格的出口合规审查；黄仁勋国会简报后，立法者可能要求 Nvidia 披露更多与 Megaspeed 的交易细节。但案件仍在审理初期，是否牵出公司层面责任尚不确定。",
+      "confidence": "中",
+      "importance": 4,
+      "terms": [
+        {
+          "term": "B200",
+          "gloss": "Nvidia 的 Blackwell 架构数据中心 GPU，用于 AI 训练和推理。"
+        },
+        {
+          "term": "H200",
+          "gloss": "Nvidia Hopper 架构的高端数据中心 GPU，H100 的升级版，内存更大。"
+        }
+      ],
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/"
+        }
+      ]
+    },
+    {
+      "title": "三星145亿美元收购Modexus扩展AI冷却业务",
+      "what": "三星电子周三宣布，将以约145亿美元收购美国冷却系统制造商Modexus Solutions 100%股权，交易已获双方董事会一致批准，预计2027年中完成，尚需股东和监管批准。这是三星史上最大收购，超过2017年80亿美元收购Harman。消息公布后，Modexus美股盘后涨超23%，三星电子股价跌2.5%。",
+      "background": "AI数据中心建设加速，冷却系统需求激增。研究机构Dell'Oro Group称，全球数据中心热管理市场第二季度同比增长超40%，并预测到2030年仅液冷市场就将接近300亿美元。三星去年已收购德国FläktGroup，此次再买Modexus，意在存储芯片之外扩大AI基础设施布局。",
+      "why": "三星借此获得Modexus的风冷与液冷技术，以及北美主要超大规模云厂商和数据中心运营商客户群。但eToro分析师Zavier Wong指出，收购溢价较高，且标的销售额增长快而利润未同步跟上；三星存储芯片与冷却业务还面临同一底层风险。",
+      "next": "若股东和监管批准顺利，交易预计2027年中完成，Modexus将作为独立子公司运营。三星能否借冷却业务对冲存储芯片周期，取决于AI数据中心资本开支是否持续，以及整合后利润能否改善——前提是当前需求增速不发生逆转。",
+      "confidence": "高",
+      "importance": 3,
+      "terms": [
+        {
+          "term": "液冷",
+          "gloss": "用液体而非空气带走服务器热量的冷却方式，散热效率更高，常用于高功率密度的AI数据中心。"
+        },
+        {
+          "term": "超大规模云厂商",
+          "gloss": "指运营大规模数据中心、提供云服务的头部科技公司，是数据中心冷却设备的主要采购方。"
+        }
+      ],
+      "sources": [
+        {
+          "name": "CNBC Technology",
+          "url": "https://www.cnbc.com/2026/12/09/samsung-modexus-data-center-ai-cooling-.html"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "Hacker News",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "Techmeme",
+      "count": 15,
+      "error": ""
+    },
+    {
+      "name": "TechCrunch",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "The Verge",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "Ars Technica",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "Wired",
+      "count": 50,
+      "error": ""
+    },
+    {
+      "name": "MIT Technology Review",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "VentureBeat AI",
+      "count": 0,
+      "error": "请求失败"
+    },
+    {
+      "name": "The Register",
+      "count": 50,
+      "error": ""
+    },
+    {
+      "name": "Engadget",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "IEEE Spectrum",
+      "count": 30,
+      "error": ""
+    },
+    {
+      "name": "Tom's Hardware",
+      "count": 50,
+      "error": ""
+    },
+    {
+      "name": "Hugging Face Blog",
+      "count": 60,
+      "error": ""
+    },
+    {
+      "name": "OpenAI News",
+      "count": 60,
+      "error": ""
+    },
+    {
+      "name": "Google DeepMind",
+      "count": 60,
+      "error": ""
+    },
+    {
+      "name": "NVIDIA Blog",
+      "count": 18,
+      "error": ""
+    },
+    {
+      "name": "Microsoft Research",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "Import AI",
+      "count": 0,
+      "error": "请求失败"
+    },
+    {
+      "name": "Simon Willison",
+      "count": 30,
+      "error": ""
+    },
+    {
+      "name": "SemiAnalysis",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "arXiv cs.AI",
+      "count": 25,
+      "error": ""
+    },
+    {
+      "name": "arXiv cs.LG",
+      "count": 25,
+      "error": ""
+    },
+    {
+      "name": "Reddit r/MachineLearning",
+      "count": 0,
+      "error": "请求失败"
+    },
+    {
+      "name": "Reddit r/LocalLLaMA",
+      "count": 0,
+      "error": "请求失败"
+    },
+    {
+      "name": "GitHub Trending",
+      "count": 21,
+      "error": ""
+    },
+    {
+      "name": "Google Research",
+      "count": 60,
+      "error": ""
+    },
+    {
+      "name": "Apple ML Research",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "AWS Machine Learning",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "PyTorch Blog",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "BAIR",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "CNBC Technology",
+      "count": 30,
+      "error": ""
+    },
+    {
+      "name": "Crunchbase News",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "Platformer",
+      "count": 15,
+      "error": ""
+    },
+    {
+      "name": "Sifted",
+      "count": 24,
+      "error": ""
+    },
+    {
+      "name": "Data Center Dynamics",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "EE Times",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "GitHub Blog",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "Lobsters",
+      "count": 25,
+      "error": ""
+    },
+    {
+      "name": "The New Stack",
+      "count": 0,
+      "error": "请求失败"
+    },
+    {
+      "name": "InfoQ 英文",
+      "count": 15,
+      "error": ""
+    },
+    {
+      "name": "TLDR AI",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "arXiv cs.CL",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "arXiv cs.CV",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "雷峰网",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "量子位",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "钛媒体",
+      "count": 18,
+      "error": ""
+    },
+    {
+      "name": "IT之家",
+      "count": 60,
+      "error": ""
+    },
+    {
+      "name": "新浪科技",
+      "count": 15,
+      "error": ""
+    },
+    {
+      "name": "Solidot",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "爱范儿",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "少数派",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "阮一峰的网络日志",
+      "count": 3,
+      "error": ""
+    },
+    {
+      "name": "InfoQ 中文",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "OSCHINA",
+      "count": 50,
+      "error": ""
+    },
+    {
+      "name": "极客公园",
+      "count": 30,
+      "error": ""
+    },
+    {
+      "name": "界面新闻",
+      "count": 30,
+      "error": ""
+    }
+  ],
+  "degraded": false,
+  "degraded_reason": ""
+}
