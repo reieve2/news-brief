@@ -1,0 +1,437 @@
+{
+  "date": "2026-12-10",
+  "generated_at": "19:04",
+  "cards": [
+    {
+      "title": "Google 全球推出 Gemini 智能体与虚拟同事 minis",
+      "what": "Google 周三开始全球推广其 Gemini 智能体，并推出名为 minis 的虚拟同事。这些智能体拥有独立的企业邮箱、日历和公司软件访问权限，可跨 Microsoft 365 和 Slack 工作。Google 表示除自家 Gemini 模型外，还将支持 OpenAI 和 Anthropic 的模型。Google Cloud 高管称新版本本季度将贡献云收入。",
+      "background": "企业级 AI 智能体竞争升温，Microsoft 有 Copilot Cowork，Anthropic 有 Claude Cowork，OpenAI 有 Dots。Alphabet CEO 此前表示优先面向企业客户，因其安全与治理要求更严格。Google 希望借现有办公软件入口和跨平台支持，在企业 AI 支出中分得更大份额。",
+      "why": "这标志着 Google 将智能体直接嵌入 Gmail、Docs 等办公套件，并首次在自家产品中支持竞争对手的模型。对从业者而言，智能体以“虚拟同事”形态获得企业身份和权限，意味着 AI 代理的权限管理与审计成为新的落地问题。",
+      "next": "若企业接受按订阅或用量付费的模式，Google 可能进一步把 minis 扩展到更多第三方 SaaS。OpenAI 模型下周进入预览，其实际可用性和定价将影响客户选择。但智能体跨平台访问企业数据的安全与合规效果，尚待早期客户反馈验证。",
+      "confidence": "中",
+      "importance": 5,
+      "terms": [
+        {
+          "term": "minis",
+          "gloss": "Google 推出的虚拟 AI 同事，拥有独立企业邮箱、日历和软件访问权限，可被分配持续职责并像团队成员一样协作。"
+        }
+      ],
+      "sources": [
+        {
+          "name": "CNBC Technology",
+          "url": "https://www.cnbc.com/2026/12/09/google-gemini-minis-ai-agents.html"
+        }
+      ]
+    },
+    {
+      "title": "博通Q4财报超预期，AI芯片收入同比增245%",
+      "what": "博通公布2026财年第四季度财报，营收355.4亿美元，同比增长97%，调整后每股收益3.91美元，均高于分析师预期。AI芯片销售额同比增长245%至223亿美元。公司预计下一季度营收增长100%至387亿美元，并将2027财年AI收入指引从1150亿美元上调至1250亿美元。董事会批准至2027年底最多200亿美元股票回购。",
+      "background": "财报发布之际，华尔街正因数据中心建设放缓担忧、英伟达相关争议以及即将上任的民主党控制国会而看空AI基础设施板块。博通股价已连续四个月下跌，较六月高点缩水超三分之一。但公司当前增长仍在加速，营收增速从第二季度的48%升至第三季度的86%，再至本季度的97%。",
+      "why": "博通AI芯片收入增速远超整体，且客户包括Anthropic、OpenAI、Meta和Google，显示定制芯片需求强劲。在英伟达因CEO争议和中国关系问题股价大跌42%的背景下，博通业绩为AI硬件市场提供了另一个观察维度，即定制ASIC路线是否正在分流GPU市场份额。",
+      "next": "若博通下季度兑现387亿美元营收指引和260亿美元AI芯片收入，将强化定制芯片在AI基础设施中的地位。但需观察两点：一是民主党控制国会后数据中心政策是否收紧，二是英伟达争议是否波及整个AI芯片板块的估值。博通自身股价能否止跌，取决于市场是否将业绩增长与板块情绪分开定价。",
+      "confidence": "中",
+      "importance": 5,
+      "terms": [
+        {
+          "term": "ASIC",
+          "gloss": "专用集成电路，为特定用途定制的芯片，与通用GPU相对。博通为大型科技公司定制AI加速芯片即属此类。"
+        }
+      ],
+      "sources": [
+        {
+          "name": "CNBC Technology",
+          "url": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html"
+        }
+      ]
+    },
+    {
+      "title": "Exa 完成 5 亿美元 D 轮融资，估值 70 亿美元",
+      "what": "据 TechCrunch 报道，为 AI 智能体提供搜索能力的初创公司 Exa Labs 于 12 月 9 日宣布完成 5 亿美元 D 轮融资，估值 70 亿美元，由 Menlo Ventures 领投。这距离其 2.2 亿美元估值的 C 轮仅七个月。Menlo 称 Exa 过去三年每年增长超 10 倍，ARR 近期突破 1 亿美元。",
+      "background": "Exa 成立于 ChatGPT 发布前约一年，最初定位是「AI 模型和智能体的 Google」，通过抓取并组织网页供智能体检索。本轮后其使命从网页扩展到「组织全世界的信息」，并通过 API 向智能体开放航班状态、金融文档、交通数据等非网页数据源。",
+      "why": "这轮融资是「为智能体做搜索」这一方向迄今规模最大的押注之一。Exa 称已有 100 万开发者和 8000 家公司使用，包括 Cursor、Cognition 等，说明智能体检索正从实验性需求变成有付费意愿的基础设施。",
+      "next": "若 Menlo 披露的增长数据成立，Exa 下一步可能继续扩充非网页数据源并提高 API 调用量。但 70 亿美元估值对应约 1 亿美元 ARR，倍数偏高，后续能否维持增速取决于智能体应用本身是否规模化落地。",
+      "confidence": "中",
+      "importance": 4,
+      "terms": [
+        {
+          "term": "ARR",
+          "gloss": "Annual Recurring Revenue，年度经常性收入，指订阅类业务按当前速率折算的年化收入，是衡量 SaaS 公司增长的核心指标。"
+        }
+      ],
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/"
+        }
+      ]
+    },
+    {
+      "title": "千寻智能开源 Spirit v1.8 具身基础模型",
+      "what": "千寻智能（海外称 Spirit AI）发布并开源具身基础模型 Spirit v1.8，全部权重推上 GitHub。技术报告显示，其动作预测误差的 Scaling 拟合指数从 v1.5 的 0.0278 升至 0.0347，提升约 25%；在可比规模下，v1.8 用 500 小时数据达到的误差低于 v1.5 用 5000 小时的水平。真机测试中，零样本成功率 40.4%，高于 Xiaomi-Robotics-1 的 16.0% 和 π0.5 的 12.0%。",
+      "background": "具身行业过去两年竞相宣称采集十万、百万甚至千万小时数据，但据 AI 科技评论调研，真正把 20 万小时投入训练的头部公司屈指可数，真机遥操采集成本每小时数百到上千元。千寻此次选择先公开 loss 曲线再谈数据规模，技术报告标题为「Improve the Curve Before Scaling the Data」，试图把 Chinchilla 式的数据效率问题引入具身领域。",
+      "why": "如果数据效率提升可复现，行业竞争重心可能从「谁采得多」转向「谁用得更好」，直接改变数据采集的投入回报结构。Spirit v1.8 在 Franka 机械臂上（预训练数据占比不足 1%）总体成功率 66.2%，说明部分操作经验可跨本体复用，这对降低部署适配成本有直接意义。",
+      "next": "技术报告按幂律外推称，v1.5 要达到 v1.8 用 1 万小时取得的精度需约 220 万小时数据，但这是外推而非实测。接下来需观察第三方能否在自有本体上复现 500 小时对 5000 小时的结果，以及 10 万小时后误差未饱和的趋势能否延续；若复现失败，数据效率的结论将打折扣。",
+      "confidence": "中",
+      "importance": 4,
+      "terms": [
+        {
+          "term": "Scaling 拟合指数",
+          "gloss": "描述模型误差随数据量增加而下降的幂律曲线中的指数。指数绝对值越大，曲线越陡，意味着每新增一批数据带来的误差下降越多，即数据转化为能力的效率越高。"
+        }
+      ],
+      "sources": [
+        {
+          "name": "雷峰网",
+          "url": "https://www.leiphone.com/category/ai/c5OBZlDjY5XJg3GL.html"
+        }
+      ]
+    },
+    {
+      "title": "Anthropic 实验：Coding Agent 未提升论文产出",
+      "what": "Anthropic 发布随机对照实验：向 400 名定量社会科学研究者开放 Claude Code，另 560 人作对照组，跟踪六个月。工具组启动实证项目数量增加 14%，但论文提交与公开发布数量无显著增长，研究质量评分也无明显变化。55% 的工具组受访者认为工作更快，仅 6% 表示因此获得更多思考或写作时间。",
+      "background": "该实验由 Anthropic 研究团队开展，正值文科与社会科学热度下降、外界期待 AI 工具提升科研效率的背景下。研究团队将随机获得 Claude Code 权限作为实际使用强度的工具变量，估计日均使用增加约 3 小时对应六个月内多启动约 1 个实证项目，但该结果针对项目启动而非论文完成。",
+      "why": "实验显示 Coding Agent 主要被用于数据清洗、分析和稳健性检验等可程序化、可反馈的环节，而研究设计、结果解释与论文写作等依赖专业判断的瓶颈未被触及。项目启动量上升而交付量不变，说明局部提效可能被新增在制项目吸收，而非转化为整体产出。",
+      "next": "研究团队认为，要让 Agent 深入科研流程，需将隐含的研究知识显性化为项目说明、数据字典和分析计划，并建立独立验证机制。若这些条件不具备，Agent 可能停留在单次任务执行层面。早期采用者论文交付量较高，但未经随机分组，因果效果仍需进一步实验验证。",
+      "confidence": "中",
+      "importance": 4,
+      "terms": [
+        {
+          "term": "Coding Agent",
+          "gloss": "在模型外增加 Agent Harness，把模型、工具调用、执行环境与项目文件连接起来，使模型能在真实工作目录中连续执行读取、运行、排错等操作，形成观察—行动—反馈循环。"
+        }
+      ],
+      "sources": [
+        {
+          "name": "雷峰网",
+          "url": "https://www.leiphone.com/category/ai/CUocKd5DpNH82Fz7.html"
+        }
+      ]
+    },
+    {
+      "title": "AWS 推出 AgentCore payments，让 AI 代理在对话内完成支付",
+      "what": "AWS 宣布 Amazon Bedrock AgentCore payments 正式可用，开发者可通过统一 API 接入 Stripe、PayPal 和 Amazon Pay，让购物代理在同一对话内完成结账。该服务提供托管买家审批组件、签名授权、支付凭证隔离存放于 AgentCore Identity，并支持买家预先授权限额内的后续扣款（发布时仅支持 Stripe）。",
+      "background": "代理式购物目前大多止步于商品发现，买家仍需跳转到网站其他部分完成付款。商家希望闭环交易，但自建支付需逐一对接各支付服务商，并处理授权、幂等、重试和审计等逻辑，且支付凭证不能暴露给可能被提示注入的模型。",
+      "why": "代理直接发起扣款把提示注入、模型幻觉和资金安全的风险叠加在一起。AgentCore payments 用「工具代码而非模型生成支付意图」、签名授权和限额校验来约束代理行为，为代理式商务提供了一套可复用的信任控制模式。",
+      "next": "如果该模式被商家接受，支付服务商可能跟进推出类似的代理授权标准；但预授权扣款目前仅支持 Stripe，跨 provider 的覆盖范围将决定实际采用速度。前提是商家愿意把支付凭证交由 AgentCore Identity 托管。",
+      "confidence": "中",
+      "importance": 4,
+      "terms": [
+        {
+          "term": "AgentCore Identity",
+          "gloss": "Amazon Bedrock AgentCore 的一项能力，用于存放支付服务商凭证，使代理与结账后端之间保持最小权限隔离，凭证不经过模型。"
+        }
+      ],
+      "sources": [
+        {
+          "name": "AWS Machine Learning",
+          "url": "https://aws.amazon.com/blogs/machine-learning/enable-safe-agentic-payments-through-your-agent-with-agentcore-payments/"
+        }
+      ]
+    },
+    {
+      "title": "共和党参议员 Hawley 提出 AI 数据中心暂停法案",
+      "what": "美国参议员 Josh Hawley（共和党，密苏里州）周三提出《AI 数据中心暂停法案》，要求对数据中心建设（含现有数据中心升级）实施一年暂停，除非满足五项条件：承担全部公用事业费用、披露财务激励、提供社区意见渠道、不得要求签署保密协议、因征地失去土地的业主按市场价 150% 补偿。其办公室称他是首位呼吁暂停数据中心的共和党参议员。",
+      "background": "中期选举后，数据中心在选民中的不受欢迎程度显现：马萨诸塞大学阿默斯特分校民调显示仅 1/9 美国人支持本地建设；11 月 47 项相关 ballot initiative 中仅 1 项对数据中心建设有利。共和党选民虽整体比民主党更支持建设，但在本社区层面反对比例仍近 3:1。",
+      "why": "这是共和党内部在数据中心议题上的一次公开分歧，Hawley 以公用事业账单和社区负担为切入点，把 AI 基础设施扩张转化为选民可感知的成本问题。若更多共和党人跟进，数据中心选址和建设节奏可能面临联邦层面的政治阻力，而不仅是地方审批。",
+      "next": "法案在参议院通过的概率目前看来不高，但可能迫使其他共和党议员表态，并推动州级类似立法。Anthropic CEO Dario Amodei 称预计国会从下月新会期开始推进放缓 AI 发展的努力，若这一判断成立，数据中心与 AI 安全议题可能在立法层面进一步交织。",
+      "confidence": "中",
+      "importance": 3,
+      "terms": [
+        {
+          "term": "ballot initiative",
+          "gloss": "公民直接投票表决的立法提案，由选民签名推动列入选票，绕过议会程序。"
+        }
+      ],
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "Hacker News",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "Techmeme",
+      "count": 15,
+      "error": ""
+    },
+    {
+      "name": "TechCrunch",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "The Verge",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "Ars Technica",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "Wired",
+      "count": 50,
+      "error": ""
+    },
+    {
+      "name": "MIT Technology Review",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "VentureBeat AI",
+      "count": 0,
+      "error": "请求失败"
+    },
+    {
+      "name": "The Register",
+      "count": 50,
+      "error": ""
+    },
+    {
+      "name": "Engadget",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "IEEE Spectrum",
+      "count": 30,
+      "error": ""
+    },
+    {
+      "name": "Tom's Hardware",
+      "count": 50,
+      "error": ""
+    },
+    {
+      "name": "Hugging Face Blog",
+      "count": 60,
+      "error": ""
+    },
+    {
+      "name": "OpenAI News",
+      "count": 60,
+      "error": ""
+    },
+    {
+      "name": "Google DeepMind",
+      "count": 60,
+      "error": ""
+    },
+    {
+      "name": "NVIDIA Blog",
+      "count": 18,
+      "error": ""
+    },
+    {
+      "name": "Microsoft Research",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "Import AI",
+      "count": 0,
+      "error": "请求失败"
+    },
+    {
+      "name": "Simon Willison",
+      "count": 30,
+      "error": ""
+    },
+    {
+      "name": "SemiAnalysis",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "arXiv cs.AI",
+      "count": 25,
+      "error": ""
+    },
+    {
+      "name": "arXiv cs.LG",
+      "count": 25,
+      "error": ""
+    },
+    {
+      "name": "Reddit r/MachineLearning",
+      "count": 0,
+      "error": "请求失败"
+    },
+    {
+      "name": "Reddit r/LocalLLaMA",
+      "count": 0,
+      "error": "请求失败"
+    },
+    {
+      "name": "GitHub Trending",
+      "count": 13,
+      "error": ""
+    },
+    {
+      "name": "Google Research",
+      "count": 60,
+      "error": ""
+    },
+    {
+      "name": "Apple ML Research",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "AWS Machine Learning",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "PyTorch Blog",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "BAIR",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "CNBC Technology",
+      "count": 30,
+      "error": ""
+    },
+    {
+      "name": "Crunchbase News",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "Platformer",
+      "count": 15,
+      "error": ""
+    },
+    {
+      "name": "Sifted",
+      "count": 24,
+      "error": ""
+    },
+    {
+      "name": "Data Center Dynamics",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "EE Times",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "GitHub Blog",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "Lobsters",
+      "count": 25,
+      "error": ""
+    },
+    {
+      "name": "The New Stack",
+      "count": 0,
+      "error": "请求失败"
+    },
+    {
+      "name": "InfoQ 英文",
+      "count": 15,
+      "error": ""
+    },
+    {
+      "name": "TLDR AI",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "arXiv cs.CL",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "arXiv cs.CV",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "雷峰网",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "量子位",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "钛媒体",
+      "count": 17,
+      "error": ""
+    },
+    {
+      "name": "IT之家",
+      "count": 60,
+      "error": ""
+    },
+    {
+      "name": "新浪科技",
+      "count": 15,
+      "error": ""
+    },
+    {
+      "name": "Solidot",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "爱范儿",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "少数派",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "阮一峰的网络日志",
+      "count": 3,
+      "error": ""
+    },
+    {
+      "name": "InfoQ 中文",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "OSCHINA",
+      "count": 50,
+      "error": ""
+    },
+    {
+      "name": "极客公园",
+      "count": 30,
+      "error": ""
+    },
+    {
+      "name": "界面新闻",
+      "count": 30,
+      "error": ""
+    }
+  ],
+  "degraded": false,
+  "degraded_reason": ""
+}
