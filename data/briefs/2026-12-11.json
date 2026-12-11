@@ -1,0 +1,448 @@
+{
+  "date": "2026-12-11",
+  "generated_at": "19:54",
+  "cards": [
+    {
+      "title": "美国拟立法限制中国企业远程使用美国境内AI芯片",
+      "what": "据报道，美国众议院和参议院12月8日各自公布国防授权法案（NDAA）版本，两版均含限制中国企业远程访问甲骨文、微软等美国云服务商部署在境外数据中心的先进AI芯片的条款。一名众议院工作人员称，适用范围将延伸至美国境内服务器。两院仍在协商最终文本。",
+      "background": "此前限制主要针对芯片出口，而云服务让境外算力可被远程租用，形成规避路径。两院把相同条款分别塞进必须通过的NDAA，说明立法者希望借年度国防法案加速落地，但最终措辞仍取决于协商结果。",
+      "why": "若条款生效，中国企业通过美国云租用先进算力的通道会被进一步压缩，训练与推理的算力成本可能上升；对美国云厂商而言，则意味着部分海外客户收入受限，合规审查范围扩大到服务器物理位置。",
+      "next": "关键看两院协商后的最终文本是否保留境内服务器这一扩展，以及执行细则如何界定远程访问。若按现有版本落地，依赖美国云算力的中国团队可能转向国产芯片或第三地部署，但这一转移速度取决于国产算力供给。",
+      "confidence": "中",
+      "importance": 5,
+      "terms": [
+        {
+          "term": "NDAA",
+          "gloss": "美国国防授权法案，每年必须通过的综合性国防预算立法，常被附加其他政策条款，因此成为推动争议性立法的载体。"
+        }
+      ],
+      "sources": [
+        {
+          "name": "雷峰网",
+          "url": "https://www.leiphone.com/category/zaobao/NeeT49BTw9rrasEc.html"
+        }
+      ]
+    },
+    {
+      "title": "DeepMind 发布 AlphaFold Kinome，用结构图谱跨六物种绘制细胞信号通路",
+      "what": "Google DeepMind 在博客中介绍 AlphaFold Kinome，称其利用蛋白质三维结构来绘制细胞如何传递信号，覆盖六个物种。该工作被描述为绘制「细胞内部线路」。博客正文片段极短，未给出方法细节、数据规模或结果指标。",
+      "background": "AlphaFold 此前主要用于从氨基酸序列预测单个蛋白质结构；把结构预测用于系统层面的信号网络，是该方法向通路与相互作用研究延伸的一步。DeepMind 选择在博客而非论文中首发，具体技术细节可能尚未公开。",
+      "why": "激酶是细胞信号传导的核心组件，也是药物研发中数量最多的靶点类别之一。若能以结构为基础跨物种比较信号连接方式，可能帮助识别保守通路与物种差异，为靶点选择提供结构层面的依据。",
+      "next": "接下来要看是否发布预印本或论文、公开数据与预测结果，以及外部团队能否复现。若只有博客而无同行评议材料，其覆盖范围与实际精度仍需验证；前提是 DeepMind 后续披露方法与评测。",
+      "confidence": "低",
+      "importance": 5,
+      "terms": [
+        {
+          "term": "AlphaFold Kinome",
+          "gloss": "DeepMind 将 AlphaFold 结构预测用于激酶组（kinome，即一个物种全部激酶）层面的信号网络图谱项目，名称中的 Kinome 指激酶组。"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Google DeepMind",
+          "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/"
+        }
+      ]
+    },
+    {
+      "title": "OpenAI 发布 CryoAnalysisBench，GPT-6.2 Astra 可自主解析冷冻电镜数据",
+      "what": "OpenAI 与 Ligo Biosciences 合作构建 CryoAnalysisBench，包含 100 个冷冻电镜任务，覆盖密度图重建、原子模型构建和局部分辨率提升。OpenAI 称 GPT-6.2 Astra 在部分较简单分子结构上达到专家水平，且不依赖 RELION、Coot 等专用软件，而是自行编写代码完成运动校正、颗粒挑选与分类、密度和原子模型精修。",
+      "background": "冷冻电镜是解析生物大分子结构的主要手段，但从原始显微电影到原子模型通常需要数周计算和专家判断。OpenAI 将生命科学突破视为 AGI 的重要影响方向，此前已通过基准测试评估模型在科研任务中的实际效用。此次与 Ligo Biosciences 合作，是把评估范围扩展到端到端的冷冻电镜分析流程。",
+      "why": "如果 AI 能直接对原始冷冻电镜数据做推理并自行编写处理代码，就可能把结构解析从数周压缩到数小时，加速药物发现前期的结构生物学工作。同时，该基准为衡量前沿模型在真实科研流程中的能力提供了可复现的评测框架，而不只是实验室演示。",
+      "next": "OpenAI 称相关结果为预印本，后续需经同行评议和独立复现。若更多实验室在 CryoAnalysisBench 上验证类似表现，AI 代理可能先承担颗粒挑选、分类等耗时步骤，专家则聚焦于结果审核与疑难结构；但材料未说明该基准是否覆盖高分辨率或柔性复合物等困难场景。",
+      "confidence": "中",
+      "importance": 4,
+      "terms": [
+        {
+          "term": "RELION",
+          "gloss": "冷冻电镜数据处理中广泛使用的开源软件包，用于颗粒挑选、二维/三维分类、精修和密度图重建。"
+        },
+        {
+          "term": "Coot",
+          "gloss": "用于构建和修正原子模型的交互式软件，常与冷冻电镜密度图配合使用。"
+        }
+      ],
+      "sources": [
+        {
+          "name": "OpenAI News",
+          "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai"
+        }
+      ]
+    },
+    {
+      "title": "智源与北大发布扩散语言流式视频模型 StreamDLM",
+      "what": "北京智源人工智能研究院联合北京大学发布 StreamDLM（4B/8B），称其为业内首个基于扩散语言的流式视频理解模型。模型在统一骨干网络内解耦观测历史与回答历史，通过预回答门控、块级上下文管理、共享上下文打包三项机制实现主动响应、实时打断与长程记忆。原生 BF16 单卡实测中，4B 首字延迟 97.5 ms、吞吐 194.4 tokens/s、峰值显存 19.0 GB。",
+      "background": "过去一年主流流式视频模型多沿用自回归串行解码，靠外挂事件检测器、抽帧或量化剪枝压低延迟，但回复越长等待越久，响应速度、准确率与单卡显存难以兼得。扩散语言模型支持单步并行生成，此前多停留在离线文本或静态图像场景，直接用于实时视频会碰到时机泄露、动态画面与并行生成冲突、长会话训练冗余三类障碍。",
+      "why": "实时视觉交互是具身机器人、AI 眼镜等物理 AI 场景的关键能力。StreamDLM 把并行生成的扩散语言模型引入持续视频流，在主动响应基准 StreamingBench-PO 上，8B 版本比此前最强的 11B 流式模型高 16.4 个百分点；4B 版本在多项指标上超过多数 7B–11B 自回归模型，说明并行块扩散在参数利用率上有优势。",
+      "next": "团队称 FlagOS 已完成该模型在 9 款芯片上的首轮适配，昇腾 910B/910C 的 FlagOS 版本首块响应时间与解码吞吐均优于 A800 原生版本。若这些单卡数据能在多路并发和真实端侧负载下复现，扩散语言路线可能吸引更多流式视频团队跟进；但上述对比均来自发布方自测，尚待第三方独立复现。",
+      "confidence": "中",
+      "importance": 4,
+      "terms": [
+        {
+          "term": "扩散语言模型",
+          "gloss": "用扩散去噪过程生成文本的模型：从噪声出发多步细化，块扩散可一次并行预测多个 token，而非像自回归模型那样逐字生成，因此在生成速度上有天然优势。"
+        },
+        {
+          "term": "预回答门控",
+          "gloss": "StreamDLM 把「此刻是否开口」的控制决策从回答正文的去噪块中剥离出来，做成一个独立轻量前置步骤，避免训练时控制位偷看答案词，也避免模型退化为永不开口。"
+        }
+      ],
+      "sources": [
+        {
+          "name": "雷峰网",
+          "url": "https://www.leiphone.com/category/industrynews/KQJfVNKO4tbigD84.html"
+        }
+      ]
+    },
+    {
+      "title": "Meta 与 NVIDIA 用 TorchTitan 将预训练负载提速 4 倍",
+      "what": "Meta 的 PyTorch 团队与 NVIDIA 在早期访问的 Vera Rubin NVL72 系统上，用开源训练平台 TorchTitan 将 Muse Spark Open 预训练负载的每 GPU 吞吐量提升至初始 GB300 NVL72 基线的 4 倍（MXFP8 精度；BF16 约 3 倍）。相关改进已上游至 PyTorch 和 TorchTitan，基准配方也将很快开源。",
+      "background": "该负载基于 Muse Spark Open 预训练任务，模型权重和训练代码均公开。Vera Rubin NVL72 是面向 MoE 训练的机架级系统，Meta 正在部署早期访问系统。双方工程师针对该负载联合优化 TorchTitan，以利用新硬件架构。",
+      "why": "结果来自硬件与软件协同设计：TorchTitan 在 GB300 上优化贡献 2 倍，Vera Rubin 硬件再贡献 2 倍。改进已上游至 PyTorch，任何硬件上的用户都能受益；基准配方开源让结果可复现、可扩展。",
+      "next": "若基准配方按计划上游至 TorchTitan，开发者可复现并在此基础上继续优化。这些是早期结果，官方称持续软件优化会进一步提升性能；跨机架扩展依赖 ConnectX-9 SuperNIC 与 InfiniBand/以太网方案的实际表现。",
+      "confidence": "中",
+      "importance": 4,
+      "terms": [
+        {
+          "term": "TorchTitan",
+          "gloss": "Meta 开源、PyTorch 原生的训练平台，用于在 PyTorch 生态内训练大规模模型，支持组合式并行。"
+        },
+        {
+          "term": "MXFP8",
+          "gloss": "一种 8 位浮点低精度格式，用于加速矩阵计算，同时保留 FP32 主权重以维持精度。"
+        }
+      ],
+      "sources": [
+        {
+          "name": "PyTorch Blog",
+          "url": "https://pytorch.org/blog/meta-and-nvidia-accelerate-a-muse-spark-open-pretraining-workload-4x-on-vera-rubin-nvl72-with-torchtitan/"
+        }
+      ]
+    },
+    {
+      "title": "Exa 完成 5 亿美元 D 轮，估值 70 亿美元",
+      "what": "AI 搜索基础设施公司 Exa 于当地时间 12 月 9 日宣布完成 5 亿美元 D 轮融资，投后估值 70 亿美元，由 Menlo Ventures 领投。该公司已砍掉面向普通用户的搜索首页，专注为 AI Agent 提供检索 API，官方称年经常性收入（ARR）已突破 1 亿美元，覆盖超 100 万名开发者和 8000 家企业客户。",
+      "background": "Exa 前身 Metaphor 于 2021 年成立，最初做面向人的语义搜索，产品遇冷后发现后台调用者几乎全是 AI 开发者，于是转向 Agent 检索。此后估值快速抬升：2025 年 9 月 B 轮估值 7 亿美元，今年 5 月 C 轮 22 亿美元，7 个月翻三倍多。这轮融资发生在 AI Agent 调用量上升、开发者对干净实时网页数据需求变强的节点上。",
+      "why": "1 亿美元 ARR 对应 70 亿美元估值，市销率约 70 倍；同赛道 Tavily 今年 2 月被 Nebius 收购时成交价仅 2.75 亿美元。这笔交易等于资本在押注「机器查询量将指数级超过人类查询」，以及独立检索层能占据垄断位置。对开发者而言，检索 API 的定价与中立性会直接影响 Agent 应用的成本结构。",
+      "next": "Exa 称这笔钱将投向「Beyond the Web」，即航班、金融文档、公共交通、卫星图像等网页之外的数据源，这意味着它要从轻资产软件公司转为需支付授权费的数据采购商。若 Google 的 Gemini Grounding API、OpenAI 与 Anthropic 的原生联网检索继续降价或打包进推理费，独立检索 API 的毛利空间可能被压缩；前提是巨头整合速度如目前趋势延续。",
+      "confidence": "中",
+      "importance": 4,
+      "terms": [
+        {
+          "term": "ARR",
+          "gloss": "Annual Recurring Revenue，年经常性收入，指订阅类业务按当前速率折算的一年重复收入，用于衡量 SaaS 公司的增长质量。"
+        },
+        {
+          "term": "市销率",
+          "gloss": "市值（或估值）与年营收的比值，即 PS。用于给尚未盈利但增长快的公司定价，倍数越高说明市场对未来增长的预期越激进。"
+        }
+      ],
+      "sources": [
+        {
+          "name": "极客公园",
+          "url": "http://www.geekpark.net/news/375233"
+        }
+      ]
+    },
+    {
+      "title": "破晓智能与哈工大开源触觉灵巧操作模型 TouchWAM",
+      "what": "破晓智能与哈工大（深圳）杨朔团队联合发布并全栈开源触觉灵巧操作模型 TouchWAM，基于 8,048 小时跨本体数据预训练。官方称其在 HandsOn、Bench2Dex、UniVTAC、DexJoCo 四项仿真基准登顶，双臂 22 自由度真机十项任务平均成功率 60.1%，并开源权重、数据与训练推理基础设施。",
+      "background": "机器人灵巧操作长期难以像大语言模型那样随数据量平滑提升，跨硬件数据的方向定义、坐标系和触觉信号格式不一致，导致异构数据难以直接合并训练。团队审计发现主流灵巧手关节正负方向定义存在大量冲突，实测触觉数据仅 529 小时，因此先做统一表征再谈规模。",
+      "why": "这项工作把重点放在数据对齐与触觉表征统一，而非单纯堆参数：统一触觉编码器把不同传感器信号映射到同一隐空间，并用视觉估计为人类视频补触觉标签，使带触觉监督数据从 529 小时增至 5,029 小时。若可复现，跨硬件复用经验是灵巧操作提升数据效率的一条现实路径。",
+      "next": "团队称下一步将把双手操作中验证的统一表征与「预测-反应」闭环延伸到全身移动操作。前提是这套方法在更多本体和真实场景中仍成立；目前榜单成绩与真机数据均来自团队自述，第三方复现结果将决定其可信度。",
+      "confidence": "中",
+      "importance": 3,
+      "terms": [],
+      "sources": [
+        {
+          "name": "量子位",
+          "url": "https://www.qbitai.com/2026/12/516393.html"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "Hacker News",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "Techmeme",
+      "count": 15,
+      "error": ""
+    },
+    {
+      "name": "TechCrunch",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "The Verge",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "Ars Technica",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "Wired",
+      "count": 50,
+      "error": ""
+    },
+    {
+      "name": "MIT Technology Review",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "VentureBeat AI",
+      "count": 0,
+      "error": "请求失败"
+    },
+    {
+      "name": "The Register",
+      "count": 50,
+      "error": ""
+    },
+    {
+      "name": "Engadget",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "IEEE Spectrum",
+      "count": 30,
+      "error": ""
+    },
+    {
+      "name": "Tom's Hardware",
+      "count": 50,
+      "error": ""
+    },
+    {
+      "name": "Hugging Face Blog",
+      "count": 60,
+      "error": ""
+    },
+    {
+      "name": "OpenAI News",
+      "count": 60,
+      "error": ""
+    },
+    {
+      "name": "Google DeepMind",
+      "count": 60,
+      "error": ""
+    },
+    {
+      "name": "NVIDIA Blog",
+      "count": 18,
+      "error": ""
+    },
+    {
+      "name": "Microsoft Research",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "Import AI",
+      "count": 0,
+      "error": "请求失败"
+    },
+    {
+      "name": "Simon Willison",
+      "count": 30,
+      "error": ""
+    },
+    {
+      "name": "SemiAnalysis",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "arXiv cs.AI",
+      "count": 25,
+      "error": ""
+    },
+    {
+      "name": "arXiv cs.LG",
+      "count": 25,
+      "error": ""
+    },
+    {
+      "name": "Reddit r/MachineLearning",
+      "count": 0,
+      "error": "请求失败"
+    },
+    {
+      "name": "Reddit r/LocalLLaMA",
+      "count": 0,
+      "error": "请求失败"
+    },
+    {
+      "name": "GitHub Trending",
+      "count": 12,
+      "error": ""
+    },
+    {
+      "name": "Google Research",
+      "count": 60,
+      "error": ""
+    },
+    {
+      "name": "Apple ML Research",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "AWS Machine Learning",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "PyTorch Blog",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "BAIR",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "CNBC Technology",
+      "count": 30,
+      "error": ""
+    },
+    {
+      "name": "Crunchbase News",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "Platformer",
+      "count": 15,
+      "error": ""
+    },
+    {
+      "name": "Sifted",
+      "count": 24,
+      "error": ""
+    },
+    {
+      "name": "Data Center Dynamics",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "EE Times",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "GitHub Blog",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "Lobsters",
+      "count": 25,
+      "error": ""
+    },
+    {
+      "name": "The New Stack",
+      "count": 0,
+      "error": "请求失败"
+    },
+    {
+      "name": "InfoQ 英文",
+      "count": 15,
+      "error": ""
+    },
+    {
+      "name": "TLDR AI",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "arXiv cs.CL",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "arXiv cs.CV",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "雷峰网",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "量子位",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "钛媒体",
+      "count": 17,
+      "error": ""
+    },
+    {
+      "name": "IT之家",
+      "count": 60,
+      "error": ""
+    },
+    {
+      "name": "新浪科技",
+      "count": 15,
+      "error": ""
+    },
+    {
+      "name": "Solidot",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "爱范儿",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "少数派",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "阮一峰的网络日志",
+      "count": 3,
+      "error": ""
+    },
+    {
+      "name": "InfoQ 中文",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "OSCHINA",
+      "count": 50,
+      "error": ""
+    },
+    {
+      "name": "极客公园",
+      "count": 30,
+      "error": ""
+    },
+    {
+      "name": "界面新闻",
+      "count": 30,
+      "error": ""
+    }
+  ],
+  "degraded": false,
+  "degraded_reason": ""
+}
