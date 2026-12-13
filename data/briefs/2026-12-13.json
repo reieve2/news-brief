@@ -1,0 +1,415 @@
+{
+  "date": "2026-12-13",
+  "generated_at": "17:53",
+  "cards": [
+    {
+      "title": "华为称2026年营收有望超万亿，昇腾发货破百万",
+      "what": "12月12日，华为轮值董事长徐直军在「2026全球核心供应伙伴大会」致辞中称，公司今年经营稳健，规模有望突破历史最高值、超过万亿人民币；2026年昇腾芯片发货量突破百万，超出年初预期，未来5年有望取得10倍增长，芯片将以几乎一年一代算力翻倍的速度演进。",
+      "background": "该致辞由华为「心声社区」公布，澎湃新闻报道。昇腾是华为自研AI芯片产品线，其发货量此前未公开披露过百万级数字；徐直军同时称公司「经受住了最严峻的考验」，这一表述对应华为近年面临的供应链限制。",
+      "why": "昇腾发货量是国产AI算力供给的关键指标，百万级发货与「一年一代算力翻倍」的路线图，意味着华为在算力供给上给出了可验证的节奏承诺，对依赖国产算力的训练与推理部署方有直接参考价值。",
+      "next": "若徐直军所述节奏成立，后续需观察昇腾实际交付量、单卡算力提升幅度与客户部署情况是否匹配；「5年10倍」是公司自身预期而非第三方数据，需待后续财报或出货统计印证。",
+      "confidence": "中",
+      "importance": 5,
+      "terms": [
+        {
+          "term": "昇腾",
+          "gloss": "华为自研的AI芯片产品线，主要用于深度学习训练与推理，配套CANN软件栈，是英伟达GPU之外国内主要的算力选项之一。"
+        }
+      ],
+      "sources": [
+        {
+          "name": "极客公园",
+          "url": "http://www.geekpark.net/news/375295"
+        }
+      ]
+    },
+    {
+      "title": "傅盛称 GPT-6.3 用 20 分钟做出网页版《王者荣耀》",
+      "what": "猎豹移动 CEO 傅盛在个人公众号称，OpenAI 新发布的 GPT-6.3 Astra 用 5 分钟做出网页版《王者荣耀》，含五英雄选择、5V5 人机对战、小地图、摇杆、三技能、防御塔和击杀播报。他称 GPT-6.3 自行调动多个 Agent 并行工作，立绘、地图和图标由模型自带图片能力生成。他随后在微博改口时长为 20 分钟。",
+      "background": "OpenAI 前一日发布旗舰模型 GPT-6.3 Astra，官方称其在编程、视觉设计和专业工作领域拓展能力边界，并更善于协作。傅盛此前用 Fable 5.2 做同类任务耗时一整晚且需多轮修改，此次对比成为其公开评价新模型的依据。",
+      "why": "若傅盛描述属实，这展示了新模型在长任务中自主调度多个 Agent 并行执行、并跨文本与图像生成交付可运行原型的能力，对评估 AI 编程工具的实际生产力和游戏原型开发流程有参考价值。但这是单一用户的个人体验，时长前后不一致，缺乏可复现的评测细节。",
+      "next": "傅盛称将继续完善该 Demo 并认真测试一轮，后续可能公开更多过程记录。若其他开发者复现类似结果，关于模型自主多 Agent 协作能力的讨论会升温；若无法复现，则此次体验可能被归因于特定提示或个例。前提是傅盛披露足够细节供外部验证。",
+      "confidence": "中",
+      "importance": 5,
+      "terms": [
+        {
+          "term": "Agent",
+          "gloss": "指能自主规划步骤、调用工具并执行多步任务的 AI 程序单元；多个 Agent 并行指模型把任务拆给多个这样的单元同时处理。"
+        }
+      ],
+      "sources": [
+        {
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/041/165.htm"
+        }
+      ]
+    },
+    {
+      "title": "OpenAI 据报 11 月营收未达多数目标",
+      "what": "据《华尔街日报》报道，OpenAI 在 2026 年 11 月未达成多数营收目标，增长较夏秋明显放缓。企业产品销售额比公司目标低 42%，消费者订阅也未达标，大广告主支出增长乏力。对企业客户销售环比仅增 1%，消费者业务增 6%。GitHub、Jane Street、OpenRouter 等关键客户支出大幅下降。",
+      "background": "此前《华尔街日报》报道称，OpenAI 截至 11 月底的年化营收约 500 亿美元，增长已停滞两个月。报道将放缓归因于今年早些时候的降价，以及 GPT 6.2 发布反响不佳——CEO Sam Altman 承认「6.2 确实有人们不喜欢的地方」。公司希望刚发布的 6.3 Astra 能扭转局面。",
+      "why": "若报道属实，这将是 OpenAI 高速增长期的一次显著转折。企业销售环比仅 1% 的增长，以及 GitHub、Jane Street 等关键客户支出下降，可能反映企业客户在模型选择上更分散，或对价格更敏感。对依赖持续融资支撑算力投入的商业模式而言，营收增速放缓会直接影响其叙事。",
+      "next": "OpenAI 的短期走势取决于 6.3 Astra 的市场接受度——若企业客户反馈积极，12 月数据可能回升；若继续疲软，降价或捆绑销售的压力会加大。前提是《华尔街日报》披露的 11 月数据准确，且 Astra 发布后没有其他负面因素叠加。目前仅有单一媒体来源，后续需关注 OpenAI 是否回应或其他独立数据印证。",
+      "confidence": "中",
+      "importance": 4,
+      "terms": [
+        {
+          "term": "年化营收",
+          "gloss": "把某个月或某季度的营收按比例折算成一整年的数字，常用于衡量快速增长公司的规模，但不代表实际已实现的全年收入。"
+        }
+      ],
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/"
+        }
+      ]
+    },
+    {
+      "title": "德州 429 个拟建数据中心项目中 67% 未找到客户",
+      "what": "德州电网运营商 ERCOT 表示，在申请电力供应的 429 个拟建数据中心项目中，67% 尚未找到客户。传统上运营商先签约客户再申请接入，但 AI 资本涌入后，投机者把土地和电力资源打包成项目，再向科技公司兜售。此前数据中心运营商 Nscale 因筹资困难，暂停了一处为 Anthropic 提供算力的项目。",
+      "background": "AI 训练与推理需求推高数据中心建设预期，电力接入申请成为稀缺资源。部分项目方在无客户承诺的情况下先占电力容量，形成「先占位、后找买家」的模式。ERCOT 的披露把这种做法的规模量化出来，与 Nscale 暂停项目一起，构成对数据中心项目财务可行性的直接质疑。",
+      "why": "电力接入申请量长期被视为 AI 基建热度的先行指标，若其中多数无客户支撑，这一指标的信号意义会大打折扣。对从业者而言，这意味着未来数据中心的电力排队规模可能被高估，算力供给的落地节奏和租赁价格预期都需要重新校准。",
+      "next": "若融资环境不改善，未签约项目可能陆续退出电网排队，ERCOT 的申请总量或回落。前提是利率与 AI 投资情绪维持当前水平；若科技公司继续签订长期算力合约，部分投机项目仍可能被收购或转手，实际建成量未必同步下降。",
+      "confidence": "中",
+      "importance": 4,
+      "terms": [
+        {
+          "term": "ERCOT",
+          "gloss": "德州电力可靠性委员会，负责运营覆盖德州大部分区域的独立电网，也是该州数据中心电力接入申请的受理方。"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Solidot",
+          "url": "https://www.solidot.org/story?sid=86153"
+        }
+      ]
+    },
+    {
+      "title": "前 OpenAI 与 Anthropic 安全员工加入 Encode 推动立法",
+      "what": "据报道，前 Anthropic 安全员工 Gavin Weinberg 和前 OpenAI 安全员工 Jasmine Wang 本周宣布加入非营利组织 Encode，参与 AI 立法的技术咨询。Encode 曾共同发起加州 SB 53 法案，现正共同发起加州 SB 27 法案，该法案拟允许州政府限制前沿 AI 研发所用算力，并要求开发者在修改模型权重后等待一段时间才能用于推进前沿研发。",
+      "background": "两人称在实验室内部目睹安全承诺与决策脱节、商业压力压过安全，并指 Anthropic 正竞速追求递归自我改进。Weinberg 称 Claude 参与其研发比例从 2 月的约 1% 升至 8 月的约 26%；METR 11 月报告估计 AI 自身可能贡献了 Anthropic 模型近期提速的约 80%，但强调该数字高度不确定。",
+      "why": "这反映部分内部人已不信任实验室自我监管，转而寻求外部法律约束。SB 27 若通过，将首次以算力限制和权重变更后等待期作为减速工具，可能改变前沿模型研发节奏，并引发“安全约束还是主要产出”的路线之争。",
+      "next": "SB 27 仍在审议，等待期长度未定，加州另有 ASSURE 法案要求州指派独立安全评估员入驻。若立法推进，可能迫使实验室公开更多研发细节；但 OpenAI 与 Anthropic 均称已主动设限，法案能否落地取决于行业游说与州议会博弈。",
+      "confidence": "中",
+      "importance": 3,
+      "terms": [
+        {
+          "term": "递归自我改进",
+          "gloss": "指 AI 系统参与改进下一代 AI 自身，形成能力加速循环。SB 27 拟通过限制算力等输入来减缓这一过程。"
+        },
+        {
+          "term": "权重",
+          "gloss": "模型训练后得到的数值参数，决定模型行为。法案拟要求修改权重后等待一段时间才能用于推进前沿研发。"
+        }
+      ],
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/"
+        }
+      ]
+    },
+    {
+      "title": "GTA VI 发售时 CloudFront 流量峰值达 122 Tbps",
+      "what": "AWS 报告称，在《GTA VI》发售期间，CloudFront 承担了 200+ GB 游戏下载的很大一部分，游戏下载与 Twitch、Amazon IVS 视频流量合计峰值达 122 Tbps，下载流量峰值为日常最大值的 4.1 倍。边缘节点缓存命中率 98.4%，ISP 内嵌节点达 99.5%，峰值时错误率正常。",
+      "background": "游戏于 2026 年 11 月 19 日午夜在新西兰奥克兰解锁，随后 18 小时内随午夜线西移，依次在亚洲、中东、欧洲和美洲开放，形成预载、分区域解锁、发售后更新三阶段需求。RIPE NCC 基于 1.5 万多个探针的独立测量也观察到 Akamai、Fastly、Google Cloud 等多家 CDN 参与分发。",
+      "why": "这是互联网史上最大规模下载事件之一，验证了多层缓存层级、边缘鉴权和分块分发在无预热条件下扛住全球峰值的能力。RIPE NCC 同时指出，实际观察到的 ISP 内嵌缓存数量远少于此前对 Apple、Microsoft 多 CDN 的分析，对“大文件下载高度依赖运营商内嵌缓存”的假设提出了反例。",
+      "next": "若此类超大规模发售持续，CDN 厂商可能进一步推广多层缓存与边缘鉴权方案，而非依赖预热。RIPE NCC 与 AWS 对 ISP 内嵌缓存作用的不同观察，可能促使更多独立测量来厘清分发架构。成本方面，按标价估算的每小时数百万美元量级是否会推动分发方自建或议价，取决于后续发售的规模。",
+      "confidence": "高",
+      "importance": 3,
+      "terms": [],
+      "sources": [
+        {
+          "name": "InfoQ 英文",
+          "url": "https://www.infoq.com/news/2026/12/cloudfront-gta-vi-launch/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "Hacker News",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "Techmeme",
+      "count": 15,
+      "error": ""
+    },
+    {
+      "name": "TechCrunch",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "The Verge",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "Ars Technica",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "Wired",
+      "count": 50,
+      "error": ""
+    },
+    {
+      "name": "MIT Technology Review",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "VentureBeat AI",
+      "count": 0,
+      "error": "请求失败"
+    },
+    {
+      "name": "The Register",
+      "count": 50,
+      "error": ""
+    },
+    {
+      "name": "Engadget",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "IEEE Spectrum",
+      "count": 30,
+      "error": ""
+    },
+    {
+      "name": "Tom's Hardware",
+      "count": 50,
+      "error": ""
+    },
+    {
+      "name": "Hugging Face Blog",
+      "count": 60,
+      "error": ""
+    },
+    {
+      "name": "OpenAI News",
+      "count": 60,
+      "error": ""
+    },
+    {
+      "name": "Google DeepMind",
+      "count": 60,
+      "error": ""
+    },
+    {
+      "name": "NVIDIA Blog",
+      "count": 18,
+      "error": ""
+    },
+    {
+      "name": "Microsoft Research",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "Import AI",
+      "count": 0,
+      "error": "请求失败"
+    },
+    {
+      "name": "Simon Willison",
+      "count": 30,
+      "error": ""
+    },
+    {
+      "name": "SemiAnalysis",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "arXiv cs.AI",
+      "count": 25,
+      "error": ""
+    },
+    {
+      "name": "arXiv cs.LG",
+      "count": 25,
+      "error": ""
+    },
+    {
+      "name": "Reddit r/MachineLearning",
+      "count": 0,
+      "error": "请求失败"
+    },
+    {
+      "name": "Reddit r/LocalLLaMA",
+      "count": 0,
+      "error": "请求失败"
+    },
+    {
+      "name": "GitHub Trending",
+      "count": 12,
+      "error": ""
+    },
+    {
+      "name": "Google Research",
+      "count": 60,
+      "error": ""
+    },
+    {
+      "name": "Apple ML Research",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "AWS Machine Learning",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "PyTorch Blog",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "BAIR",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "CNBC Technology",
+      "count": 30,
+      "error": ""
+    },
+    {
+      "name": "Crunchbase News",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "Platformer",
+      "count": 15,
+      "error": ""
+    },
+    {
+      "name": "Sifted",
+      "count": 24,
+      "error": ""
+    },
+    {
+      "name": "Data Center Dynamics",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "EE Times",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "GitHub Blog",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "Lobsters",
+      "count": 25,
+      "error": ""
+    },
+    {
+      "name": "The New Stack",
+      "count": 0,
+      "error": "请求失败"
+    },
+    {
+      "name": "InfoQ 英文",
+      "count": 15,
+      "error": ""
+    },
+    {
+      "name": "TLDR AI",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "arXiv cs.CL",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "arXiv cs.CV",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "雷峰网",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "量子位",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "钛媒体",
+      "count": 17,
+      "error": ""
+    },
+    {
+      "name": "IT之家",
+      "count": 60,
+      "error": ""
+    },
+    {
+      "name": "新浪科技",
+      "count": 15,
+      "error": ""
+    },
+    {
+      "name": "Solidot",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "爱范儿",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "少数派",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "阮一峰的网络日志",
+      "count": 3,
+      "error": ""
+    },
+    {
+      "name": "InfoQ 中文",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "OSCHINA",
+      "count": 50,
+      "error": ""
+    },
+    {
+      "name": "极客公园",
+      "count": 30,
+      "error": ""
+    },
+    {
+      "name": "界面新闻",
+      "count": 30,
+      "error": ""
+    }
+  ],
+  "degraded": false,
+  "degraded_reason": ""
+}
