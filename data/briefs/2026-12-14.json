@@ -1,0 +1,420 @@
+{
+  "date": "2026-12-14",
+  "generated_at": "18:28",
+  "cards": [
+    {
+      "title": "OpenAI内部模型宣称证明π与e代数独立",
+      "what": "据量子位报道，OpenAI内部模型完成一份21页论文，宣称证明π与e代数独立，并称由此证出沙努埃尔猜想。论文还列出四指数猜想、塔斯基指数函数问题可判定性等推论。OpenAI将该成果定性为「来自内部模型的原始研究数据」，而非打磨完毕的学术论文，并称约42%的顶层结论已完成Lean形式化覆盖。",
+      "background": "π与e各自是超越数在19世纪已被证明，但两者是否代数独立悬置百余年；沙努埃尔猜想自20世纪60年代提出后，长期被当作「假设成立」使用。报道称OpenAI模型把此前用于张量复杂度研究的几何框架改造成「算术张量几何」，并称两周多前刚发布相关预印本。",
+      "why": "若成立，影响不止于数论：四指数猜想、π与质数对数的代数独立性、实指数域一阶理论可判定性等长期挂「假设」的结论将转正。更受关注的是方法层面——AI自创跨学科工具，而非在人类定理库中搜索。但报道同时指出核心理论文献仍依赖自然语言手稿，需人类逐行审查。",
+      "next": "关键在同行评审与形式化核验：报道称支撑性的一般张量界、单值性定理等4篇核心文献尚未完全形式化，OpenAI承诺投入500万美元资助外部研讨。若Lean定义被确认与教科书等价且推导无误，相关结论才可能被学界接受；若发现定义偏差或证明缺口，则需退回修补。",
+      "confidence": "中",
+      "importance": 5,
+      "terms": [
+        {
+          "term": "Lean",
+          "gloss": "一种交互式定理证明器与编程语言，可把数学证明写成计算机可检查的代码；形式化覆盖指结论已被翻译成Lean代码并通过编译检查。"
+        },
+        {
+          "term": "沙努埃尔猜想",
+          "gloss": "超越数论中的猜想：若复数z1…zm在有理数上线性无关，则这m个数与它们的指数共2m个数中至少有m个代数独立。它长期被当作假设使用，可推出大量结论。"
+        }
+      ],
+      "sources": [
+        {
+          "name": "量子位",
+          "url": "https://www.qbitai.com/2026/12/516837.html"
+        }
+      ]
+    },
+    {
+      "title": "GPT-6.3 Astra 用代码生成动画视频",
+      "what": "Simon Willison 测试 OpenAI 新模型 GPT-6.3 Astra，发现其视频生成能力突出。Astra 先用图像生成工具产出参考图，再编写约 1600 行 C++ 动画引擎、Python 音频脚本和 JavaScript 字幕，合成 30 秒动画视频。OpenAI 今年已退役视频模型 Sora。",
+      "background": "Astra 正式开放约 48 小时，此前 OpenAI 退役了专用视频生成模型 Sora，视频能力如何延续成为关注点。Willison 的测试显示 Astra 转向用代码组合静态图像与动画逻辑来生成视频，而非端到端视频模型。",
+      "why": "这展示了一种新路径：模型不直接输出视频像素，而是写代码驱动图像和动画引擎，可解释性和可控性更强。对开发者而言，意味着视频生成可能变成可审查、可修改的代码产物，而非黑盒输出。",
+      "next": "若 Astra 的代码生成路径稳定，其他模型厂商可能跟进类似「代码即视频」的架构。但当前仅基于单一来源的个例测试，尚不清楚该方法在通用场景下的可靠性和成本，需更多独立验证。",
+      "confidence": "中",
+      "importance": 4,
+      "terms": [
+        {
+          "term": "C++",
+          "gloss": "一种高性能编程语言，Astra 用它编写自定义动画引擎来逐帧渲染视频。"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Simon Willison",
+          "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/"
+        }
+      ]
+    },
+    {
+      "title": "Arena 周榜：GPT-6.3 Astra 前端登顶，MiniMax M4 首秀第 13",
+      "what": "Arena 平台第 50 周榜单显示，OpenAI 于 12 月 13 日发布的 GPT-6.3 Astra (Max) 首秀以 1951 分登顶前端开发榜，并在智能体榜以 1385.0 净提升度位列第 2。MiniMax 12 月 4 日发布的 M4 前端榜首秀 1733 分排第 13，智能体榜第 19。综合榜前 30 名排名与分数与上周完全一致。",
+      "background": "该榜单基于匿名盲测投票和 ELO 计算，反映用户主观偏好而非绝对能力测试，且新模型需积累投票量才正式入榜。综合榜头部已连续一周零波动，Anthropic 占据第 5~10 名中的 6 席，说明头部模型迭代进入平台期，新发布模型更多在细分维度（前端、智能体）上争夺位置。",
+      "why": "前端开发与智能体是当前模型落地的高权重场景，GPT-6.3 Astra 在两个分榜同时进入前列，显示 OpenAI 在新旗舰上把工程与工具调用能力作为重点。MiniMax M4 首秀即进入前端榜中上游，表明国产模型在特定工程任务上开始缩小与头部的差距，但智能体榜仍处第二梯队。",
+      "next": "若后续投票量继续积累，GPT-6.3 Astra 与 Claude Opus 5.5 在前端榜的误差范围内差距可能重新排序；智能体榜上它与榜首 Claude Fable 5.2 的 46 分差距大于置信区间，短期榜首大概率仍由 Anthropic 守住。前提是 Arena 投票分布不发生突变，且新模型没有重大版本更新。",
+      "confidence": "中",
+      "importance": 4,
+      "terms": [
+        {
+          "term": "ELO",
+          "gloss": "一种基于两两对战胜负更新评分的排名方法，常用于棋类和国际象棋，这里用于根据匿名盲测投票计算模型相对排名。"
+        }
+      ],
+      "sources": [
+        {
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/041/580.htm"
+        }
+      ]
+    },
+    {
+      "title": "豆包工作上线 Seed 2.2 Preview 模型，增加音频输入",
+      "what": "豆包工作宣布上线全新模型 Seed 2.2 Preview。官方称，相比上一代模型，该版本增加音频输入，多模态理解能力进一步增强；在面向专业工作的 Agent 能力上表现突出，游戏开发、Code to Video 和 3D 建模能力进步显著。即日起在豆包工作内使用该模型，按 0.05x 倍率消耗豆包订阅额度。",
+      "background": "豆包工作近期持续扩展其模型能力与用户覆盖，此前已向教师、医护群体赠送会员，并向企业开放“AI 同事”功能。此次上线 Preview 版本并配以限时额度优惠，是在专业工作场景中吸引用户试用新模型能力的常见做法。",
+      "why": "音频输入的加入使模型可处理语音类工作输入，多模态理解范围扩大；官方强调的 Agent 能力与游戏开发、Code to Video、3D 建模等专业场景，指向模型从对话向实际工作流执行延伸。限时 0.05x 额度倍率降低了试用门槛，可能影响用户对模型的实际采用。",
+      "next": "若 Preview 版本在专业工作场景中表现稳定，豆包工作可能将其转为正式版本并调整额度倍率；音频输入与 Agent 能力的实际效果尚待用户反馈验证。目前信息均来自官方单方面表述，缺乏第三方评测，后续走向取决于真实使用数据。",
+      "confidence": "中",
+      "importance": 4,
+      "terms": [
+        {
+          "term": "Code to Video",
+          "gloss": "指通过代码或程序化指令生成视频内容的能力，通常用于自动化视频创作流程。"
+        }
+      ],
+      "sources": [
+        {
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/041/678.htm"
+        }
+      ]
+    },
+    {
+      "title": "豆包手机助手下线系统级GUI Agent服务",
+      "what": "12月14日，豆包手机助手团队公告称因功能调整，当晚22时下线系统级智能体服务，包括GUI Agent功能，涉及努比亚M153工程样机和NaviX Ultra两款机型。NaviX Ultra于9月16日开卖，功能仅维持89天。公告未说明具体原因，已购用户获补偿方案三选一，不含退款。",
+      "background": "2025年12月预览版发布次日，微信即强制下线使用该助手的账号，随后淘宝、银行等应用陆续拦截。今年9月豆包公布规则允许第三方应用声明是否接受AI操作，10月清单显示超150款应用拒绝，包括微信、淘宝、美团。11月工信部通知要求智能体未经声明同意不得强制调用应用。",
+      "why": "GUI Agent靠读屏模拟点击，在应用风控看来与黑灰产外挂难以区分，且绕开广告位和推荐流，直接冲击平台流量变现模式。超级应用缺乏开放动力，责任划分也无行业共识。这暴露了AI Agent跨应用操作在商业和安全上的结构性障碍。",
+      "next": "若行业规则成熟、应用愿意开放标准化接口，类似能力可能以经应用授权的服务形式回归，而非绕开应用读屏点按。但超级应用是否让出接口取决于分账谈判，短期内难有突破。监管细则的落地节奏也将影响各厂商类似功能的上线决策。",
+      "confidence": "高",
+      "importance": 4,
+      "terms": [
+        {
+          "term": "GUI Agent",
+          "gloss": "图形界面智能体，通过识别屏幕画面、模拟点击和滑动来操作应用，而非调用应用提供的接口。"
+        }
+      ],
+      "sources": [
+        {
+          "name": "极客公园",
+          "url": "http://www.geekpark.net/news/375362"
+        }
+      ]
+    },
+    {
+      "title": "Azure Storage 故障致多区域服务中断 11 小时",
+      "what": "微软称，多个区域的 Azure Storage 云储存基础设施发生问题，部分存储资源不可用，用户访问时报错。故障始于 12 月 13 日 17:30 UTC 左右，波及 Azure Backup、Cosmos DB、SQL Database、KeyVault、Virtual Machines、Web Apps 等十余项下游服务，除中国外所有 Azure 区域受影响。12 月 14 日 04:30 UTC 微软宣布修复。",
+      "background": "微软将根源指向最近一处软件或配置变更引入的 Bug，但表述为「可能」，尚未给出最终定论。Azure Storage 是大量 Azure 服务的底层依赖，因此单点故障沿依赖链扩散成跨服务、跨区域事故，这与该平台此前多次大规模宕机的模式一致。",
+      "why": "这次事故说明，主流公有云的存储层仍是单点风险：一次配置变更就能让计算、数据库、密钥管理、消息队列同时不可用。对把关键业务放在单一云上的团队，这是关于爆炸半径和跨云、跨区域容灾预案的现实提醒。",
+      "next": "微软大概率会发布 RCA（根因分析）报告，说明变更内容与为何未被灰度拦截。若确认是配置变更所致，业界可能进一步收紧存储层的变更审批与分批发布流程；但这是基于现有信息的推测，具体改进措施需等官方披露。",
+      "confidence": "中",
+      "importance": 3,
+      "terms": [
+        {
+          "term": "Azure Storage",
+          "gloss": "微软 Azure 的对象、块、文件等存储服务的统称，是许多 Azure 服务持久化数据的底层依赖，因此它出故障会连带拖垮上层服务。"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Solidot",
+          "url": "https://www.solidot.org/story?sid=86157"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "Hacker News",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "Techmeme",
+      "count": 15,
+      "error": ""
+    },
+    {
+      "name": "TechCrunch",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "The Verge",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "Ars Technica",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "Wired",
+      "count": 50,
+      "error": ""
+    },
+    {
+      "name": "MIT Technology Review",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "VentureBeat AI",
+      "count": 0,
+      "error": "请求失败"
+    },
+    {
+      "name": "The Register",
+      "count": 50,
+      "error": ""
+    },
+    {
+      "name": "Engadget",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "IEEE Spectrum",
+      "count": 30,
+      "error": ""
+    },
+    {
+      "name": "Tom's Hardware",
+      "count": 50,
+      "error": ""
+    },
+    {
+      "name": "Hugging Face Blog",
+      "count": 60,
+      "error": ""
+    },
+    {
+      "name": "OpenAI News",
+      "count": 60,
+      "error": ""
+    },
+    {
+      "name": "Google DeepMind",
+      "count": 60,
+      "error": ""
+    },
+    {
+      "name": "NVIDIA Blog",
+      "count": 18,
+      "error": ""
+    },
+    {
+      "name": "Microsoft Research",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "Import AI",
+      "count": 0,
+      "error": "请求失败"
+    },
+    {
+      "name": "Simon Willison",
+      "count": 30,
+      "error": ""
+    },
+    {
+      "name": "SemiAnalysis",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "arXiv cs.AI",
+      "count": 25,
+      "error": ""
+    },
+    {
+      "name": "arXiv cs.LG",
+      "count": 25,
+      "error": ""
+    },
+    {
+      "name": "Reddit r/MachineLearning",
+      "count": 0,
+      "error": "请求失败"
+    },
+    {
+      "name": "Reddit r/LocalLLaMA",
+      "count": 0,
+      "error": "请求失败"
+    },
+    {
+      "name": "GitHub Trending",
+      "count": 12,
+      "error": ""
+    },
+    {
+      "name": "Google Research",
+      "count": 60,
+      "error": ""
+    },
+    {
+      "name": "Apple ML Research",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "AWS Machine Learning",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "PyTorch Blog",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "BAIR",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "CNBC Technology",
+      "count": 30,
+      "error": ""
+    },
+    {
+      "name": "Crunchbase News",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "Platformer",
+      "count": 15,
+      "error": ""
+    },
+    {
+      "name": "Sifted",
+      "count": 24,
+      "error": ""
+    },
+    {
+      "name": "Data Center Dynamics",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "EE Times",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "GitHub Blog",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "Lobsters",
+      "count": 25,
+      "error": ""
+    },
+    {
+      "name": "The New Stack",
+      "count": 0,
+      "error": "请求失败"
+    },
+    {
+      "name": "InfoQ 英文",
+      "count": 15,
+      "error": ""
+    },
+    {
+      "name": "TLDR AI",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "arXiv cs.CL",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "arXiv cs.CV",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "雷峰网",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "量子位",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "钛媒体",
+      "count": 17,
+      "error": ""
+    },
+    {
+      "name": "IT之家",
+      "count": 60,
+      "error": ""
+    },
+    {
+      "name": "新浪科技",
+      "count": 15,
+      "error": ""
+    },
+    {
+      "name": "Solidot",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "爱范儿",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "少数派",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "阮一峰的网络日志",
+      "count": 3,
+      "error": ""
+    },
+    {
+      "name": "InfoQ 中文",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "OSCHINA",
+      "count": 50,
+      "error": ""
+    },
+    {
+      "name": "极客公园",
+      "count": 30,
+      "error": ""
+    },
+    {
+      "name": "界面新闻",
+      "count": 30,
+      "error": ""
+    }
+  ],
+  "degraded": false,
+  "degraded_reason": ""
+}
