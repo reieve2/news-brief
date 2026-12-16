@@ -1,0 +1,448 @@
+{
+  "date": "2026-12-16",
+  "generated_at": "18:05",
+  "cards": [
+    {
+      "title": "DeepSeek 发布轻量模型 V4.1-Flash-1214，支持后台操作电脑",
+      "what": "12 月 14 日晚，DeepSeek 更新轻量级模型 DeepSeek-V4.1-Flash-1214，API 名称仍为 deepseek-flash，价格未变，权重以 MIT 协议在 Hugging Face 和 ModelScope 开源。官方称该模型通过英伟达 GPU 与华为昇腾 950DT 联合训练，新增后台自动操作电脑、多路并行工具调用能力。Terminal Bench 4.1 得分从旧版 39.2 升至 61.1。",
+      "background": "此前各家 Flash 级模型主打便宜和快，主要覆盖问答与简单代码。DeepSeek 这次把后台桌面操作、并行工具调用和国产算力卡联合训练放进小尺寸模型，同时公开内部评测集，显示其正强化算子编写等底层工程能力。",
+      "why": "轻量模型具备后台操作电脑和并行工具调用能力，意味着高阶智能体能力可能以更低价格进入生产环境。国产算力卡参与主力开源模型正式训练，对异构算力联合训练的工程门槛是一次公开验证。",
+      "next": "若联合训练与自我改进持续，更大参数版本的 V4.1 可能进一步推高能力边界；但后台操作电脑仍受系统版本、锁屏和权限弹窗限制，提示词注入风险也待观察。以上基于官方演示与极客公园实测，尚缺第三方复现。",
+      "confidence": "中",
+      "importance": 5,
+      "terms": [
+        {
+          "term": "异构算力联合训练",
+          "gloss": "在同一训练任务中混用不同厂商的加速卡（此处为英伟达 GPU 与华为昇腾 950DT），需要重新处理通信拓扑、内存调度、精度对齐和故障恢复。"
+        }
+      ],
+      "sources": [
+        {
+          "name": "极客公园",
+          "url": "http://www.geekpark.net/news/375479"
+        }
+      ]
+    },
+    {
+      "title": "Nvidia 发布首个开放权重决策模型",
+      "what": "Nvidia 周二发布 Nemotron 3.5 Decision，一个开放权重、可定制的 80 亿参数决策模型，可从 Hugging Face 获取，并针对自家硬件调优。该模型用于评估决策概率等简单重复任务，可将低概率决策转交更大模型或人工。Nvidia 称 CrowdStrike、SAP、ServiceNow 等公司已在使用。",
+      "background": "决策模型今年因 TypeSafe AI 于 9 月发布的 Jev 而走红，被视为 LLM 在简单重复任务上的高速廉价替代。截至 11 月，这类模型约占 Vercel AI 网关全部模型请求的四分之一。Amazon、Microsoft、Google、Cloudflare、Perplexity 均已推出同类产品。",
+      "why": "Nvidia 是 AI 硬件龙头，其开放权重模型对需要自托管、可后训练的开发者有吸引力。开放权重加可定制，意味着企业能在自有数据上微调，并与 Nvidia 硬件形成绑定，可能影响决策模型这一新品类的主导权。",
+      "next": "若开放权重版本在速度与准确率上达到 Nvidia 宣称的水平，更多企业可能把简单决策从大模型迁到小模型以降低成本。但 Jev 已占据网关请求的主要份额，Nvidia 能否撼动其位置，取决于后续基准测试与社区采用情况。",
+      "confidence": "中",
+      "importance": 5,
+      "terms": [
+        {
+          "term": "开放权重",
+          "gloss": "模型参数公开可下载、可自行部署和修改的发布方式，区别于只能通过 API 调用的闭源模型。"
+        },
+        {
+          "term": "后训练",
+          "gloss": "在预训练模型基础上用自有数据继续训练，以提升特定任务的速度或准确率。"
+        }
+      ],
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/"
+        }
+      ]
+    },
+    {
+      "title": "英伟达据报暂停对华部分AI芯片出货",
+      "what": "据路透社援引匿名消息源报道，英伟达暂停向中国出货四款AI芯片，包括L20、RTX Pro 5000和RTX Pro 6000D，并取消12月小批量交付RTX Pro 5500的计划，部分原因是其算力超出美国出口管制限制。这些芯片在现行出口管制下技术上仍可销售。英伟达未立即回应置评请求。",
+      "background": "此前英伟达CEO黄仁勋因被指将更强芯片转道输华而面临多项调查，两周前他还在为对华销售策略辩护。上月美国推出新一轮出口管制，限制中国企业借海外数据中心使用先进AI芯片，英伟达随后也暂停了对马来西亚、泰国、新加坡、印尼等东南亚国家的出货。",
+      "why": "这是英伟达对华策略的明显转向：从争取放宽管制、扩大销售，转为主动收缩。若报道属实，字节跳动、阿里巴巴、腾讯此前为RTX Pro 5500准备的逾350亿美元采购将落空，也显示企业在地缘政治压力下优先规避监管风险。",
+      "next": "若调查持续，英伟达可能进一步收紧对华出货，或转向更符合管制门槛的降规产品；但消息源匿名、公司未确认，暂停是临时还是长期仍不明朗。后续可关注美国调查进展及英伟达财报中对华收入的表述。",
+      "confidence": "中",
+      "importance": 5,
+      "terms": [
+        {
+          "term": "出口管制",
+          "gloss": "一国政府限制特定技术、产品或软件向特定国家或实体出口的法规，美国对华AI芯片管制是其中一例。"
+        }
+      ],
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/"
+        }
+      ]
+    },
+    {
+      "title": "Google DeepMind 发布 Lyria 4 音乐生成模型",
+      "what": "Google DeepMind 发布 Lyria 4，定位为可协作的音乐生成模型。它先生成带时间戳的歌曲结构计划，再生成音频，支持以用户录音为锚点、局部改写段落、替换音轨、跨语言翻译歌词，输出 48kHz、最长五分钟。已在 Google Flow Music、Gemini API、AI Studio 和 Gemini 应用向符合条件的 Ultra 订阅者推出。",
+      "background": "早期 AI 音乐模型多为「输入提示词、生成片段、不满意重来」的一次性流程，难以融入真实创作中的反复修改。Lyria 4 把编辑能力做进模型本身，并配合 Google Flow Music 这类工作室环境，瞄准音乐人从灵感到成品的协作场景。",
+      "why": "它把音乐生成从「一次性出片」推进到「可局部编辑的协作流程」，时间戳结构计划和音轨级编辑是其中的关键。对从业者而言，这意味着生成模型开始承担 DAW 式工作流中的编辑角色，而不只是内容生成器。",
+      "next": "若时间戳结构计划和音轨编辑在真实制作中稳定可用，可能推动更多音乐生成产品转向可编辑的工作流。但当前仅面向部分订阅者，且功能可用性仍在扩展，实际效果需看音乐人反馈。",
+      "confidence": "中",
+      "importance": 4,
+      "terms": [
+        {
+          "term": "DAW",
+          "gloss": "数字音频工作站（Digital Audio Workstation），音乐制作人用来录音、编曲、混音的专业软件，如 Logic Pro、Ableton Live。"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Google DeepMind",
+          "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/"
+        },
+        {
+          "name": "Hacker News",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/"
+        }
+      ]
+    },
+    {
+      "title": "美团AI浏览器Tabbit 2.0上线，启用中文名页问",
+      "what": "美团上线AI浏览器Tabbit 2.0并启用中文名“页问”。新版本将AI执行环境从云端延伸至本机，推出“本地任务模式”和“妙用”应用搭建功能，用户可在电脑上处理大文件、用一句话生成桌面小应用；同步上线定制首页、多账户数据隔离与全功能Linux客户端。本地任务模式选用Codex CLI作为底层执行引擎。",
+      "background": "页问1.0于今年6月发布，团队称保持每周迭代，累计新增173项功能、接入34款主流模型，Chromium内核升级至v158。云端工具处理大文件需先上传再排队，受带宽限制且存在本地资料外传顾虑，这是2.0转向本机执行的直接动因。",
+      "why": "AI浏览器竞争正从“能回答”转向“帮完成”。把执行环境放到本机，可绕开上传带宽与数据外传顾虑，并复用已登录网页状态；系统级沙箱将文件修改限制在授权文件夹内，是这类本地代理能否被信任的关键设计。",
+      "next": "本地任务模式将先向专业版会员开放，再逐步覆盖标准版，手机端2.0也将在近期上线。若该模式验证可行，其他AI浏览器可能跟进本机执行路线；但沙箱权限边界与本地模型接入的实际体验，仍待用户侧检验。",
+      "confidence": "中",
+      "importance": 4,
+      "terms": [
+        {
+          "term": "Codex CLI",
+          "gloss": "命令行形态的AI编程代理工具，可在终端中读取文件、执行命令并完成多步任务；页问将其作为本地任务模式的底层执行引擎。"
+        },
+        {
+          "term": "系统级沙箱",
+          "gloss": "由操作系统层面限制程序可访问范围的隔离机制；此处用于把AI对文件的修改限定在用户授权的文件夹内。"
+        }
+      ],
+      "sources": [
+        {
+          "name": "雷峰网",
+          "url": "https://www.leiphone.com/category/industrynews/EwpDnOIcoez0YJwt.html"
+        }
+      ]
+    },
+    {
+      "title": "OpenAI 在 macOS 上线 Skydive 桌面操控功能",
+      "what": "当地时间 12 月 14 日，OpenAI 在 macOS 版 ChatGPT 桌面端上线 Skydive：按 Control+Space 呼出，用语音下达需求，鼠标指针随即自动点击菜单、切换软件。它仍跑在 GPT-6.1 Terra 上，OpenAI 称默认模式响应速度比此前同款模型快 17 倍，极速模式快 26 倍。",
+      "background": "旧版 Computer Use 采用截屏—模型输出一步操作—再截屏的离散循环，单次反应要等四秒多。Skydive 改为向模型持续传输桌面实时视频流，语音也作为连续音频 Token 流输入，让模型在操作过程中持续感知画面变化。",
+      "why": "在 OSWorld 2.1 桌面软件测试中，Skydive 准确度与此前同模型大致相当，但单任务平均耗时从约 11 分钟降到约 2 分钟。速度跨过临界点后，交互从「发命令等结果」变成「边干边看、随时纠偏」，靠熟悉菜单和快捷键建立的操作熟练度壁垒被重新定价。",
+      "next": "首发仅支持 macOS，Windows 版本 OpenAI 只写了「soon」。额度与日常对话、Codex 共享，Pro 100 每周约只能用 5 小时，极速模式更短。若算力成本下降、权限与安全机制补齐，桌面操控可能从尝鲜走向日常工作流。",
+      "confidence": "中",
+      "importance": 4,
+      "terms": [
+        {
+          "term": "OSWorld 2.1",
+          "gloss": "一个评测 AI 智能体在真实桌面软件中完成任务的基准测试，衡量任务完成准确度与耗时。"
+        },
+        {
+          "term": "Token 流",
+          "gloss": "模型按连续序列逐段接收的输入单元；这里指语音被切成连续音频 Token 实时送入模型，而非等整段说完再处理。"
+        }
+      ],
+      "sources": [
+        {
+          "name": "极客公园",
+          "url": "http://www.geekpark.net/news/375486"
+        }
+      ]
+    },
+    {
+      "title": "Anthropic 为 TeraWulf 肯塔基园区贷款补贴利息",
+      "what": "据 Data Center Dynamics 报道，Anthropic 将为 TeraWulf 一笔 52.5 亿美元贷款提供利息补贴，用于肯塔基州 AI 园区建设。报道称该贷款利率超过 8.6%，Anthropic 将承担超出部分的利息。",
+      "background": "AI 公司自建算力园区的融资成本正在上升。TeraWulf 以数据中心资产为抵押借款，Anthropic 作为主要租户或客户为债务增信，这种结构在近期 AI 基础设施交易中越来越常见。",
+      "why": "利率超过 8.6% 意味着 AI 算力扩张的资本成本明显高于前几年。由模型公司直接为基础设施债务兜底，说明算力供给的竞争已从采购 GPU 延伸到锁定电力和土地。",
+      "next": "若该模式被更多模型公司采用，AI 园区的融资将更多依赖客户信用而非资产本身。前提是 Anthropic 的长期租约足够稳定，否则利息补贴会转化为其资产负债表上的隐性负债。",
+      "confidence": "中",
+      "importance": 4,
+      "terms": [],
+      "sources": [
+        {
+          "name": "Data Center Dynamics",
+          "url": "https://www.datacenterdynamics.com/en/news/anthropic-to-subsidize-interest-on-525bn-terawulf-loan-for-kentucky-ai-campus/"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "Hacker News",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "Techmeme",
+      "count": 15,
+      "error": ""
+    },
+    {
+      "name": "TechCrunch",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "The Verge",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "Ars Technica",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "Wired",
+      "count": 50,
+      "error": ""
+    },
+    {
+      "name": "MIT Technology Review",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "VentureBeat AI",
+      "count": 0,
+      "error": "请求失败"
+    },
+    {
+      "name": "The Register",
+      "count": 50,
+      "error": ""
+    },
+    {
+      "name": "Engadget",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "IEEE Spectrum",
+      "count": 30,
+      "error": ""
+    },
+    {
+      "name": "Tom's Hardware",
+      "count": 50,
+      "error": ""
+    },
+    {
+      "name": "Hugging Face Blog",
+      "count": 60,
+      "error": ""
+    },
+    {
+      "name": "OpenAI News",
+      "count": 60,
+      "error": ""
+    },
+    {
+      "name": "Google DeepMind",
+      "count": 60,
+      "error": ""
+    },
+    {
+      "name": "NVIDIA Blog",
+      "count": 18,
+      "error": ""
+    },
+    {
+      "name": "Microsoft Research",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "Import AI",
+      "count": 0,
+      "error": "请求失败"
+    },
+    {
+      "name": "Simon Willison",
+      "count": 30,
+      "error": ""
+    },
+    {
+      "name": "SemiAnalysis",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "arXiv cs.AI",
+      "count": 25,
+      "error": ""
+    },
+    {
+      "name": "arXiv cs.LG",
+      "count": 25,
+      "error": ""
+    },
+    {
+      "name": "Reddit r/MachineLearning",
+      "count": 0,
+      "error": "请求失败"
+    },
+    {
+      "name": "Reddit r/LocalLLaMA",
+      "count": 0,
+      "error": "请求失败"
+    },
+    {
+      "name": "GitHub Trending",
+      "count": 11,
+      "error": ""
+    },
+    {
+      "name": "Google Research",
+      "count": 60,
+      "error": ""
+    },
+    {
+      "name": "Apple ML Research",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "AWS Machine Learning",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "PyTorch Blog",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "BAIR",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "CNBC Technology",
+      "count": 30,
+      "error": ""
+    },
+    {
+      "name": "Crunchbase News",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "Platformer",
+      "count": 15,
+      "error": ""
+    },
+    {
+      "name": "Sifted",
+      "count": 24,
+      "error": ""
+    },
+    {
+      "name": "Data Center Dynamics",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "EE Times",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "GitHub Blog",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "Lobsters",
+      "count": 25,
+      "error": ""
+    },
+    {
+      "name": "The New Stack",
+      "count": 0,
+      "error": "请求失败"
+    },
+    {
+      "name": "InfoQ 英文",
+      "count": 15,
+      "error": ""
+    },
+    {
+      "name": "TLDR AI",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "arXiv cs.CL",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "arXiv cs.CV",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "雷峰网",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "量子位",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "钛媒体",
+      "count": 18,
+      "error": ""
+    },
+    {
+      "name": "IT之家",
+      "count": 60,
+      "error": ""
+    },
+    {
+      "name": "新浪科技",
+      "count": 15,
+      "error": ""
+    },
+    {
+      "name": "Solidot",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "爱范儿",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "少数派",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "阮一峰的网络日志",
+      "count": 3,
+      "error": ""
+    },
+    {
+      "name": "InfoQ 中文",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "OSCHINA",
+      "count": 50,
+      "error": ""
+    },
+    {
+      "name": "极客公园",
+      "count": 30,
+      "error": ""
+    },
+    {
+      "name": "界面新闻",
+      "count": 30,
+      "error": ""
+    }
+  ],
+  "degraded": false,
+  "degraded_reason": ""
+}
