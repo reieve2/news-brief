@@ -1,0 +1,444 @@
+{
+  "date": "2026-12-17",
+  "generated_at": "11:00",
+  "cards": [
+    {
+      "title": "Google DeepMind 发布全双工语音模型 Gemini Live Duplex 1",
+      "what": "Google DeepMind 12 月 16 日发布 Gemini Live 1 与 Gemini Live Duplex 1。后者是该公司首个全双工模型，可同时看、听、说，支持自然打断与主动插话；前者是面向全球规模的生产级实时对话引擎，覆盖 70 多种语言、2000 多种音色。两者已在 Google AI Studio 和 Live Interactions API 开放，Gemini Live 1 同步上线 Gemini 应用。",
+      "background": "现有语音 AI 仍依赖严格轮次切换：用户说完、等待回复，中途插话会打断模型。DeepMind 称两款模型基于 Gemini 4 Live 升级而来，并沿用 Gemini Transcribe 1 引入的新命名体系，把实时对话拆成生产引擎与全双工协作两条线。",
+      "why": "全双工意味着模型能在用户说话时持续聆听并主动插话，而非等轮次结束，这改变了语音代理的交互形态。DeepMind 称 Duplex 1 在 Artificial Analysis Speech-to-Speech Index 上排名第一，Live 1 升至第三，并在 Hume Real World VoiceEQ 榜单领先。",
+      "next": "若全双工交互在真实场景中稳定，语音代理可能从问答式转向持续协作式。但 Duplex 1 主要针对英语优化，多语言表现尚待观察；其基准成绩来自厂商自述，第三方复现与生产环境延迟数据将决定落地速度。",
+      "confidence": "中",
+      "importance": 5,
+      "terms": [
+        {
+          "term": "全双工",
+          "gloss": "通信中双方可同时发送和接收，无需轮流。语音模型里指模型能在用户说话时持续聆听并随时插话，而不是等用户说完再回复。"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Google DeepMind",
+          "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/"
+        }
+      ]
+    },
+    {
+      "title": "Google DeepMind 发布网络安全模型 Gemini Titanium",
+      "what": "Google DeepMind 发布前沿网络安全模型 Gemini Titanium，称其在网络防御任务上达到最先进性能。该模型通过 Fairwind Beacon 层级向经审核的合作伙伴开放，并已开始在 Google 内部团队试点。Chrome 安全团队用其发现 140 个此前未知漏洞；Wiz 在 Red Agent 中测试，15 分钟内完成一次云访问绕过；五名安全研究员在 48 小时测试中报告了 100 多个零日漏洞。",
+      "background": "Google 称 AI 辅助的网络攻击正在激增，攻击者开始用智能体自动化攻击，标准防御已不够。Titanium 被定位为超越通用模型安全边界的专用防御模型，并配套更严格的访问审核与安全控制，以匹配其双用途能力。",
+      "why": "若 Google 公布的数据成立，专用安全模型在漏洞发现、补丁生成和根因分析上已明显超过通用模型，可能改变安全团队的漏洞挖掘与应急响应流程。同时，强双用途能力也带来滥用风险，访问分级成为部署前提。",
+      "next": "Google 可能把 Titanium 逐步接入 Chrome 漏洞修复、Google SecOps 和 Wiz 的生产工作流。能否扩大开放取决于 Fairwind Beacon 的审核与滥用监测效果；若更多独立机构复现其漏洞发现率，专用安全模型或成为防御方标配。",
+      "confidence": "中",
+      "importance": 5,
+      "terms": [
+        {
+          "term": "零日漏洞",
+          "gloss": "尚未被厂商发现或修补、因而没有补丁可用的安全漏洞，攻击者一旦掌握即可在防御方不知情时利用。"
+        },
+        {
+          "term": "Red Agent",
+          "gloss": "Wiz 的 AI 驱动渗透测试工具，在授权环境中模拟攻击者行为，自动寻找可利用的漏洞路径。"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Google DeepMind",
+          "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/"
+        }
+      ]
+    },
+    {
+      "title": "字节发布 Seedance 2.6，大模型业务 ARR 超 500 亿元",
+      "what": "12 月 16 日，火山引擎 Force 原动力大会在上海举办，发布 Seedance 2.6、Seed-World 1.0 Preview、Seed3D 3.0 及 Managed Agents 等产品。火山引擎总裁谭待称，豆包大模型日均 Tokens 调用量达 400 万亿，同比增长 6 倍；截至 11 月底，字节大模型业务 ARR 超 500 亿元。",
+      "background": "字节 CEO 梁汝波称企业服务是核心业务，将长期投入。豆包工作上线 4 个月日活突破 1200 万，与飞书企业客户 ARR 合计超 65 亿元；「AI 同事」已入职 2000 多家企业。此次发布同时面向 Agent 落地，推出全托管平台 Managed Agents、知识引擎 veKnow 与 AI Trust 安全体系。",
+      "why": "ARR 超 500 亿元说明字节大模型已从调用量增长转向规模化收入，企业服务成为其 AI 变现主路径。面向 Agent 的全托管平台与安全体系，意味着竞争焦点从模型能力转向企业部署的工程化与合规能力。",
+      "next": "若日均 Tokens 调用量与 ARR 保持当前增速，字节可能继续把 Agent 平台作为企业侧主要增长点。但 ARR 口径未披露细节，且材料未给出与竞品的对比，实际收入质量仍需后续财报或第三方数据验证。",
+      "confidence": "中",
+      "importance": 5,
+      "terms": [
+        {
+          "term": "ARR",
+          "gloss": "Annual Recurring Revenue，年度经常性收入，把当前订阅或用量收入年化后的指标，常用于衡量 SaaS 与云服务的收入规模。"
+        }
+      ],
+      "sources": [
+        {
+          "name": "极客公园",
+          "url": "http://www.geekpark.net/news/375499"
+        }
+      ]
+    },
+    {
+      "title": "DeepSeek 更新轻量模型，支持昇腾联合训练",
+      "what": "12 月 14 日晚，DeepSeek 更新轻量级开源模型 DeepSeek-V4.1-Flash-1214，API 名称仍为 deepseek-flash，价格未变，权重以 MIT 协议在 Hugging Face 和 ModelScope 开源。官方称该模型通过英伟达 GPU 与华为昇腾 950DT 联合训练，并新增后台自动操作电脑、多路并行工具调用能力。",
+      "background": "此前 Flash 级模型主打便宜和快，只求问答与简单代码可用。DeepSeek 这次把后台自动操作电脑、多路并行工具调用和异构算力联合训练三项工程能力放进小尺寸模型，同时继续压低智能体能力的调用门槛。",
+      "why": "国产卡此前多用于推理部署，进入主力开源模型的正式训练是另一级别的工程挑战。若异构联合训练成立，意味着模型可反过来为昇腾编写高性能算子，缓解国产算力底层软件生态与算子库不成熟的短板。",
+      "next": "若这套联合训练与自我改进继续推进，更大参数版本的 V4.1 可能把能力边界再推一步。但后台自动操作电脑目前仅支持 macOS 14 及以上和 Windows 11 x64，且存在提示词注入风险，能否进入生产环境仍取决于权限与安全机制的完善。",
+      "confidence": "中",
+      "importance": 5,
+      "terms": [
+        {
+          "term": "昇腾 950DT",
+          "gloss": "华为昇腾系列的计算卡，用于 AI 训练与推理。文中指 DeepSeek 将其与英伟达 GPU 混合用于模型训练。"
+        }
+      ],
+      "sources": [
+        {
+          "name": "极客公园",
+          "url": "http://www.geekpark.net/news/375479"
+        }
+      ]
+    },
+    {
+      "title": "SemiAnalysis：OpenAI自研芯片每瓦性能达英伟达17倍",
+      "what": "SemiAnalysis公布OpenAI首款自研推理芯片Jalapeño的AgentX成绩：在Meta的8160亿参数模型Muse Spark Open上，两套系统P90端到端延迟仅差0.03秒，但按每兆瓦供电容量折算，Jalapeño每秒处理2210万Token，英伟达Vera Rubin NVL72为129万，每瓦性能最高达17倍。",
+      "background": "Jalapeño由OpenAI与博通合作，今年6月发布，从设计到流片用时9个月。此前跑分只覆盖单轮问答，未验证Agent连续负载；AgentX是SemiAnalysis专为智能体推理设计的基准测试，数据集来自393段Claude Code会话。",
+      "why": "数据中心供电受限时，每瓦吞吐量直接决定可服务的用户数与收入。该成绩若成立，意味着OpenAI在推理侧有了替代英伟达的筹码，且其聚合式推理部署路线与业界主流的PD分离形成对照。",
+      "next": "OpenAI称Jalapeño将在2026年底前启动部署，第二代已进入深入研发。但这是单一第三方基准、单一模型的结果，且OpenAI明确训练和推理仍将大规模使用英伟达芯片，实际部署规模与成本优势有待观察。",
+      "confidence": "中",
+      "importance": 5,
+      "terms": [
+        {
+          "term": "AgentX",
+          "gloss": "SemiAnalysis为智能体推理设计的基准测试，用合成内容替换真实代码和提示词，保留每轮请求长度、顺序、共享上下文及多子Agent并发节奏，用于衡量长上下文多轮负载下的芯片表现。"
+        },
+        {
+          "term": "PD分离",
+          "gloss": "把大模型推理的预填充（读上下文、吃算力）与解码（生成Token、吃内存带宽）两个阶段交给不同计算集群处理的主流部署方式，代价是集群间需搬运大量KV Cache。"
+        }
+      ],
+      "sources": [
+        {
+          "name": "量子位",
+          "url": "https://www.qbitai.com/2026/12/517511.html"
+        }
+      ]
+    },
+    {
+      "title": "三星将德州投资增至1330亿美元，再建三座晶圆厂",
+      "what": "三星周三宣布，将德州投资从370亿美元提高到1330亿美元，在泰勒市现有两座先进晶圆厂之外再建三座，生产2纳米或更先进制程的芯片。公司称此举旨在服务美国客户、强化美国半导体供应链。泰勒Fab 1已投产，Fab 2在建，目标2030年投产。",
+      "background": "三星五年前宣布泰勒首批两座厂，是其首次在美国本土制造先进制程。当前AI芯片对先进产能需求紧张，台积电产能成为争夺焦点；德州正聚集台积电、德州仪器、Terafab等大型晶圆厂项目，形成先进制程集群。",
+      "why": "三星是全球仅有的三家能制造最先进芯片的公司之一，其德州产能可为英伟达、AMD等提供台积电之外的选项。特斯拉已签下165亿美元长约作为锚定客户，三星还确认将在泰勒生产HBM基础裸片，直接关联当前全球短缺的高带宽内存。",
+      "next": "若建设按计划推进，泰勒园区将逐步形成多厂集群，三星称已锁定可建11座晶圆厂的土地并暗示后续还有公告。但新晶圆厂普遍面临工期与成本风险，实际投产节奏取决于设备、人才与补贴落地情况。",
+      "confidence": "中",
+      "importance": 4,
+      "terms": [
+        {
+          "term": "HBM",
+          "gloss": "高带宽内存，通过堆叠DRAM并配合基础裸片实现高带宽，是AI加速器的关键配套内存，目前全球供应紧张。"
+        },
+        {
+          "term": "基础裸片",
+          "gloss": "base die，HBM堆叠底部的逻辑芯片，负责与GPU等处理器通信，三星此次确认将在泰勒生产。"
+        }
+      ],
+      "sources": [
+        {
+          "name": "CNBC Technology",
+          "url": "https://www.cnbc.com/2026/12/16/samsung-texas-chip-fab-expansion.html"
+        }
+      ]
+    },
+    {
+      "title": "台积电拟在德州 Brazos County 投资 226 亿美元建芯片制造中心",
+      "what": "据 Data Center Dynamics 报道，台积电计划在得克萨斯州 Brazos County 投资 226 亿美元建设芯片制造中心，公司已于上月提交相关申请。报道未披露具体产能、制程节点或开工时间。",
+      "background": "台积电近年持续扩大美国本土产能，得州是其重点布局区域之一。同一报道还提到，Oracle 已于 12 月 15 日提前完成位于得州 Abilene 的 OpenAI Stargate 园区，显示该州正同时聚集芯片制造与 AI 数据中心两类投资。",
+      "why": "226 亿美元是台积电在美国的又一大额承诺，若落地将影响先进制程的全球产能分布。对从业者而言，这意味着美国本土芯片供应与 AI 算力基础设施的物理距离可能进一步缩短。",
+      "next": "后续可关注申请是否获批、具体制程与产能规划，以及当地水电与土地配套。若审批顺利，项目可能进入选址与建设阶段；但报道未给出时间表，进展仍取决于监管与地方条件。",
+      "confidence": "中",
+      "importance": 4,
+      "terms": [],
+      "sources": [
+        {
+          "name": "Data Center Dynamics",
+          "url": "https://www.datacenterdynamics.com/en/news/tsmc-to-invest-226bn-in-chip-manufacturing-hub-in-brazos-county-texas/"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "Hacker News",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "Techmeme",
+      "count": 15,
+      "error": ""
+    },
+    {
+      "name": "TechCrunch",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "The Verge",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "Ars Technica",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "Wired",
+      "count": 50,
+      "error": ""
+    },
+    {
+      "name": "MIT Technology Review",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "VentureBeat AI",
+      "count": 0,
+      "error": "请求失败"
+    },
+    {
+      "name": "The Register",
+      "count": 50,
+      "error": ""
+    },
+    {
+      "name": "Engadget",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "IEEE Spectrum",
+      "count": 30,
+      "error": ""
+    },
+    {
+      "name": "Tom's Hardware",
+      "count": 50,
+      "error": ""
+    },
+    {
+      "name": "Hugging Face Blog",
+      "count": 60,
+      "error": ""
+    },
+    {
+      "name": "OpenAI News",
+      "count": 60,
+      "error": ""
+    },
+    {
+      "name": "Google DeepMind",
+      "count": 60,
+      "error": ""
+    },
+    {
+      "name": "NVIDIA Blog",
+      "count": 18,
+      "error": ""
+    },
+    {
+      "name": "Microsoft Research",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "Import AI",
+      "count": 0,
+      "error": "请求失败"
+    },
+    {
+      "name": "Simon Willison",
+      "count": 30,
+      "error": ""
+    },
+    {
+      "name": "SemiAnalysis",
+      "count": 0,
+      "error": "请求失败"
+    },
+    {
+      "name": "arXiv cs.AI",
+      "count": 25,
+      "error": ""
+    },
+    {
+      "name": "arXiv cs.LG",
+      "count": 25,
+      "error": ""
+    },
+    {
+      "name": "Reddit r/MachineLearning",
+      "count": 0,
+      "error": "请求失败"
+    },
+    {
+      "name": "Reddit r/LocalLLaMA",
+      "count": 0,
+      "error": "请求失败"
+    },
+    {
+      "name": "GitHub Trending",
+      "count": 12,
+      "error": ""
+    },
+    {
+      "name": "Google Research",
+      "count": 60,
+      "error": ""
+    },
+    {
+      "name": "Apple ML Research",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "AWS Machine Learning",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "PyTorch Blog",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "BAIR",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "CNBC Technology",
+      "count": 30,
+      "error": ""
+    },
+    {
+      "name": "Crunchbase News",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "Platformer",
+      "count": 15,
+      "error": ""
+    },
+    {
+      "name": "Sifted",
+      "count": 24,
+      "error": ""
+    },
+    {
+      "name": "Data Center Dynamics",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "EE Times",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "GitHub Blog",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "Lobsters",
+      "count": 25,
+      "error": ""
+    },
+    {
+      "name": "The New Stack",
+      "count": 0,
+      "error": "请求失败"
+    },
+    {
+      "name": "InfoQ 英文",
+      "count": 15,
+      "error": ""
+    },
+    {
+      "name": "TLDR AI",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "arXiv cs.CL",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "arXiv cs.CV",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "雷峰网",
+      "count": 9,
+      "error": ""
+    },
+    {
+      "name": "量子位",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "钛媒体",
+      "count": 18,
+      "error": ""
+    },
+    {
+      "name": "IT之家",
+      "count": 60,
+      "error": ""
+    },
+    {
+      "name": "新浪科技",
+      "count": 15,
+      "error": ""
+    },
+    {
+      "name": "Solidot",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "爱范儿",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "少数派",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "阮一峰的网络日志",
+      "count": 3,
+      "error": ""
+    },
+    {
+      "name": "InfoQ 中文",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "OSCHINA",
+      "count": 50,
+      "error": ""
+    },
+    {
+      "name": "极客公园",
+      "count": 30,
+      "error": ""
+    },
+    {
+      "name": "界面新闻",
+      "count": 30,
+      "error": ""
+    }
+  ],
+  "degraded": false,
+  "degraded_reason": ""
+}
