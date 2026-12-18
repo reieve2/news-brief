@@ -1,0 +1,457 @@
+{
+  "date": "2026-12-18",
+  "generated_at": "09:56",
+  "cards": [
+    {
+      "title": "字节发布 Seedance 2.6，大模型 ARR 超 500 亿元",
+      "what": "12 月 16 日，火山引擎在上海举办 Force 原动力大会，发布 Seedance 2.6、Seed-World 1.0 Preview、Seed3D 3.0 及 Managed Agents 等产品。火山引擎总裁谭待称，豆包大模型日均 Tokens 调用量达 400 万亿，同比增长 6 倍；截至 11 月底，字节大模型业务 ARR 超 500 亿元。",
+      "background": "字节 CEO 梁汝波表示企业服务是核心业务，将长期投入。豆包工作上线 4 个月日活突破 1200 万，与飞书企业客户 ARR 合计超 65 亿元；「AI 同事」已入职 2000 多家企业。此次发布同时上线 AI 版权平台与 AI 影视肖像权保险，并重构 AI 云以服务企业 Agent 规模化部署。",
+      "why": "ARR 超 500 亿元说明字节大模型已从调用量增长转向可计费的企业收入，Agent 落地成为下一阶段重点。同步推出版权平台和肖像权保险，是在视频生成商业化中提前处理版权与肖像风险，可能影响同类产品的合规路径。",
+      "next": "若企业 Agent 部署按火山引擎的规划推进，Managed Agents 与 veKnow 的采用率将决定收入能否延续增长。版权平台和肖像权保险的实际覆盖范围，以及 Seedance 2.6 在影视制作中的接受度，仍需后续观察；材料未给出这些产品的定价与客户数。",
+      "confidence": "中",
+      "importance": 5,
+      "terms": [
+        {
+          "term": "ARR",
+          "gloss": "年度经常性收入，把当前订阅或经常性收入按年化折算的指标，常用于衡量 SaaS 与企业服务业务的规模。"
+        },
+        {
+          "term": "Managed Agents",
+          "gloss": "火山引擎推出的全托管 Agent 平台，由平台负责 Agent 的运行、编排与运维，企业无需自建底层设施。"
+        }
+      ],
+      "sources": [
+        {
+          "name": "极客公园",
+          "url": "http://www.geekpark.net/news/375499"
+        }
+      ]
+    },
+    {
+      "title": "HappyWan上线一周，阿里MaaS ARR突破300亿元",
+      "what": "据雷峰网报道，阿里巴巴MaaS ARR（AI模型与应用服务年化经常性收入）已突破300亿元，提前3个月完成本财年目标。报道称，HappyWan上线后，阿里视频模型单日收入一周内增长250%；该模型单次可生成最长45秒、含对白和配乐的视频，API价格每秒0.3元起，发布当天有40多家AI创作平台接入。",
+      "background": "阿里今年5月首次披露MaaS ARR为80亿元，并提出财年底300亿元目标；8月达到160亿元，12月升至300亿元。报道称，收入主要来自企业付费调用模型API，且以自研模型为主；继Qwen之后，HappyWan被视为新的增长点。",
+      "why": "若报道数据属实，视频生成模型已从技术演示转为可规模化收费的API业务，并开始分流其他头部视频模型的采购预算。ARR提前达标也说明，模型调用收入正成为阿里AI业务的主要收入来源之一。",
+      "next": "接下来要看HappyWan的收入增长能否持续，以及企业客户削减其他视频模型采购是否形成长期趋势。报道提到，真武V900 GPU即将量产，若其按期放量，可能支撑更大规模的训练与推理需求；但上述判断依赖报道数据准确，且客户留存稳定。",
+      "confidence": "中",
+      "importance": 5,
+      "terms": [
+        {
+          "term": "MaaS",
+          "gloss": "Model as a Service，模型即服务，指厂商把自研模型通过API或订阅形式对外提供，按调用量或订阅收费。"
+        },
+        {
+          "term": "ARR",
+          "gloss": "Annual Recurring Revenue，年化经常性收入，把当前订阅或调用收入折算成全年口径，用于衡量经常性收入的规模。"
+        }
+      ],
+      "sources": [
+        {
+          "name": "雷峰网",
+          "url": "https://www.leiphone.com/category/industrynews/gKIBgb1VhqqeBW8c.html"
+        }
+      ]
+    },
+    {
+      "title": "Google DeepMind 发布全双工语音模型 Gemini Live Duplex 1",
+      "what": "Google DeepMind 宣布推出 Gemini Live 1 与 Gemini Live Duplex 1。后者是该公司首个全双工模型，可同时看、听、说，支持自然打断与主动插话；前者是面向全球规模的生产级实时对话模型，覆盖 70 多种语言、2000 多种音色。两者已在 Google AI Studio 上线，Gemini Live 1 同步进入 Gemini 应用移动端。",
+      "background": "现有语音 AI 多依赖严格轮次切换，用户插话会打断模型。DeepMind 称 Duplex 1 让模型与用户共享对话控制权，可在用户说话时给出简短回应并主动插话。两模型基于 Gemini 4 Live 升级，并采用 Gemini Transcribe 1 引入的新命名体系。",
+      "why": "全双工把语音交互从「一问一答」推向实时协作，对语音代理、实时翻译和边看边聊场景影响直接。DeepMind 称 Duplex 1 在 Artificial Analysis Speech-to-Speech Index 上排名第一，Live 1 升至第三，并在 Full-Duplex-Bench v1.5 领先。",
+      "next": "若全双工在真实网络与嘈杂环境下稳定，语音代理的交互设计可能从轮次切换转向共享对话控制权。DeepMind 称 Duplex 1 主要针对英语优化，其他语言支持范围尚不明确；隐式上下文缓存能否降低长会话成本，也需实际使用验证。",
+      "confidence": "中",
+      "importance": 5,
+      "terms": [
+        {
+          "term": "全双工",
+          "gloss": "通信中双方可同时发送和接收，无需轮流等待。语音模型采用全双工后，可在用户说话时继续输出，并支持打断与插话。"
+        },
+        {
+          "term": "隐式上下文缓存",
+          "gloss": "模型自动复用此前对话中已计算的上下文表示，避免重复计算。DeepMind 称两模型支持该能力，缓存输入 token 可享 95% 折扣。"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Google DeepMind",
+          "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/"
+        }
+      ]
+    },
+    {
+      "title": "Mistral 发布两款开源权重模型，对标中国竞品",
+      "what": "法国 AI 公司 Mistral 周四发布 Mistral Nano 和 Mistral Flash 5 两款开源权重模型。据其科学副总裁 Pierre Stock 称，Flash 5 性能与 DeepSeek 本周发布的 V4.1 Flash 相当，但不及 Moonshot 的 Kimi K3.1；Nano 参数量仅为标准前沿模型的十分之一，性能据称与 Anthropic 的 Claude Haiku 5.5 持平。两款模型均与 Nvidia 合作从零预训练。",
+      "background": "Mistral 上一次发布旗舰模型 Flash 4 仅四个月前，此次快速迭代意在争夺开源权重模型的主导权。中国厂商近期密集发布开源模型，DeepSeek 本周刚推出新版本，Kimi 等模型在参数规模上仍领先。Mistral 本周还宣布 2.29 亿欧元债务融资，用于扩建法国数据中心。",
+      "why": "开源权重模型的竞争焦点正从单纯性能转向效率与部署成本。Flash 5 参数为 422B，据称比 Kimi 小七倍；Nano 可在单张 H100 上运行，降低了中小实验室和学术机构的使用门槛。Stock 还强调模型训练数据来源与可追溯性，试图把「开源不等于安全」作为对欧洲客户的卖点。",
+      "next": "若 Artificial Analysis 的评测结果得到独立复现，Mistral 可能吸引更多需要本地部署的欧洲企业客户。但 Kimi K3.1 仍被其承认更强，且中国厂商迭代速度很快，这一差距能否维持取决于 Mistral 2027 年的算力扩张计划能否落地。",
+      "confidence": "中",
+      "importance": 4,
+      "terms": [
+        {
+          "term": "开源权重",
+          "gloss": "指模型参数权重公开可下载，但训练数据、代码和训练流程未必公开，与完全开源的模型有区别。"
+        }
+      ],
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/"
+        }
+      ]
+    },
+    {
+      "title": "三星将德州投资增至1330亿美元，再建三座晶圆厂",
+      "what": "三星周三宣布，将德州投资从370亿美元提高至最高1330亿美元，在泰勒市现有两座先进晶圆厂之外再建三座，生产2纳米及更先进节点芯片。公司称此举旨在服务美国客户、强化美国半导体供应链。泰勒第一座厂已投产，第二座在建，目标2030年投产。",
+      "background": "三星五年前宣布泰勒首批两座厂，是其首次在美国本土制造先进芯片。德州正成为美国先进晶圆厂集中地：台积电在邻近的布拉索斯县建厂，德州仪器扩建，特斯拉的 Terafab 也在施工。三星称已在德州取得可建11座晶圆厂的土地。",
+      "why": "全球仅三家公司能制造最先进芯片，三星德州产能可为英伟达、AMD 等提供台积电之外的替代来源。特斯拉是已公开的锚定客户，合同金额165亿美元、期限至2033年；三星同时确认将在泰勒生产 HBM 的基础裸片，而 HBM 正面临全球短缺。",
+      "next": "若后续订单与补贴到位，三星可能按已取得的土地继续追加公告；但材料提到其德州计划此前也遭遇过项目层面的阻力，实际节奏取决于客户承诺与建设进度。韩国媒体报道的 AMD、英伟达客户身份尚未获官方确认。",
+      "confidence": "中",
+      "importance": 4,
+      "terms": [
+        {
+          "term": "HBM",
+          "gloss": "高带宽内存，通过堆叠多层 DRAM 并用硅通孔互连，为 AI 加速器提供高带宽、低功耗的显存；其基础裸片（base die）是堆叠底部的逻辑芯片。"
+        }
+      ],
+      "sources": [
+        {
+          "name": "CNBC Technology",
+          "url": "https://www.cnbc.com/2026/12/16/samsung-texas-chip-fab-expansion.html"
+        }
+      ]
+    },
+    {
+      "title": "欧盟以成瘾性设计罚 TikTok 20 亿美元",
+      "what": "欧盟委员会周四对 TikTok 处以 19.1 亿欧元（约 20.4 亿美元）罚款，称其无限滚动、自动播放和高度个性化推荐等设计「强化了过度和强迫性使用」，违反《数字服务法》。这是该法下迄今最高罚单，此前最高为 7 月对 AliExpress 的 5.5 亿欧元。TikTok 表示强烈反对并将向欧盟法院上诉。",
+      "background": "欧盟 2024 年 2 月对 TikTok 启动更广泛调查，2026 年 11 月 6 日初步认定其推荐系统持续推送个性化视频（包括涉及心理健康和身体形象的内容）构成违规。TikTok 在欧盟有超过 1.89 亿用户，欧盟委员会称其设计对包括未成年人在内的所有用户构成健康风险。",
+      "why": "这是《数字服务法》下金额最高的处罚，首次把「成瘾性设计」本身而非具体内容列为违规对象。若成立，将迫使平台改造推荐与交互机制，并为欧盟后续针对其他社交平台的同类执法提供先例。",
+      "next": "TikTok 须在 2027 年 5 月底前提交整改行动计划，逾期可能面临周期性罚款；同时其上诉将进入欧盟法院。若上诉失败，平台可能需调整无限滚动、自动播放等默认设置，其他平台也可能被要求效仿。",
+      "confidence": "高",
+      "importance": 4,
+      "terms": [
+        {
+          "term": "《数字服务法》",
+          "gloss": "欧盟 2022 年通过的平台监管法规，要求大型在线平台评估并降低系统性风险，包括对用户身心健康的负面影响，违规可被处以最高全球年营收 6% 的罚款。"
+        }
+      ],
+      "sources": [
+        {
+          "name": "CNBC Technology",
+          "url": "https://www.cnbc.com/2026/12/17/tiktok-eu-fine-addictive-design.html"
+        },
+        {
+          "name": "Engadget",
+          "url": "https://www.engadget.com/2349011/tiktok-fined-2-billion-by-the-eu-for-its-addictive-design/"
+        }
+      ]
+    },
+    {
+      "title": "美商务部长称将要求芯片厂商植入定位自毁软件",
+      "what": "美国商务部长 Lutnick 在参议院银行委员会听证会上称，商务部正在制定规则，要求芯片厂商在受出口管制的芯片软件中加入类似 GPS 的定位机制，一旦芯片进入中国即自动停用。他点名 Nvidia 应提供这类技术，并称规则预计一个月内出台。",
+      "background": "此前 Nvidia 最强大的受管制 AI 芯片被曝流入中国，商务部称执法资源有限，难以逐一追查走私。Nvidia 已要求非美国 neocloud 提供商部署 Fleet Intelligence 软件，用于追踪硬件位置，但依赖政府审计，力度弱于自动停用。",
+      "why": "若规则落地，出口管制将从依赖海关与审计转为芯片内置的自动执行，厂商需承担定位与远程停用的技术责任。误判导致芯片停用的成本很高，海外客户也可能因此质疑美国芯片的可控性。",
+      "next": "按 Lutnick 的说法，规则可能在一个月内公布，但具体技术标准与误报处理方式尚不明确。若强制推行，芯片厂商可能要求明确责任边界，海外客户也可能加速寻找替代方案。",
+      "confidence": "中",
+      "importance": 4,
+      "terms": [
+        {
+          "term": "neocloud",
+          "gloss": "专门提供 GPU 算力租赁的新型云服务商，规模通常小于传统云厂商，主要面向 AI 训练与推理需求。"
+        },
+        {
+          "term": "Fleet Intelligence",
+          "gloss": "Nvidia 于 2025 年推出的软件工具，可供云服务商追踪其 Nvidia 硬件的位置与状态，用于政府审计场景。"
+        }
+      ],
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "Hacker News",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "Techmeme",
+      "count": 15,
+      "error": ""
+    },
+    {
+      "name": "TechCrunch",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "The Verge",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "Ars Technica",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "Wired",
+      "count": 50,
+      "error": ""
+    },
+    {
+      "name": "MIT Technology Review",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "VentureBeat AI",
+      "count": 0,
+      "error": "请求失败"
+    },
+    {
+      "name": "The Register",
+      "count": 0,
+      "error": "解析失败: <unknown>:8:22: not well-formed (invalid token)"
+    },
+    {
+      "name": "Engadget",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "IEEE Spectrum",
+      "count": 30,
+      "error": ""
+    },
+    {
+      "name": "Tom's Hardware",
+      "count": 50,
+      "error": ""
+    },
+    {
+      "name": "Hugging Face Blog",
+      "count": 60,
+      "error": ""
+    },
+    {
+      "name": "OpenAI News",
+      "count": 60,
+      "error": ""
+    },
+    {
+      "name": "Google DeepMind",
+      "count": 60,
+      "error": ""
+    },
+    {
+      "name": "NVIDIA Blog",
+      "count": 18,
+      "error": ""
+    },
+    {
+      "name": "Microsoft Research",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "Import AI",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "Simon Willison",
+      "count": 30,
+      "error": ""
+    },
+    {
+      "name": "SemiAnalysis",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "arXiv cs.AI",
+      "count": 25,
+      "error": ""
+    },
+    {
+      "name": "arXiv cs.LG",
+      "count": 25,
+      "error": ""
+    },
+    {
+      "name": "Reddit r/MachineLearning",
+      "count": 0,
+      "error": "请求失败"
+    },
+    {
+      "name": "Reddit r/LocalLLaMA",
+      "count": 0,
+      "error": "请求失败"
+    },
+    {
+      "name": "GitHub Trending",
+      "count": 12,
+      "error": ""
+    },
+    {
+      "name": "Google Research",
+      "count": 60,
+      "error": ""
+    },
+    {
+      "name": "Apple ML Research",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "AWS Machine Learning",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "PyTorch Blog",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "BAIR",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "CNBC Technology",
+      "count": 30,
+      "error": ""
+    },
+    {
+      "name": "Crunchbase News",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "Platformer",
+      "count": 15,
+      "error": ""
+    },
+    {
+      "name": "Sifted",
+      "count": 24,
+      "error": ""
+    },
+    {
+      "name": "Data Center Dynamics",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "EE Times",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "GitHub Blog",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "Lobsters",
+      "count": 25,
+      "error": ""
+    },
+    {
+      "name": "The New Stack",
+      "count": 0,
+      "error": "请求失败"
+    },
+    {
+      "name": "InfoQ 英文",
+      "count": 15,
+      "error": ""
+    },
+    {
+      "name": "TLDR AI",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "arXiv cs.CL",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "arXiv cs.CV",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "雷峰网",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "量子位",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "钛媒体",
+      "count": 19,
+      "error": ""
+    },
+    {
+      "name": "IT之家",
+      "count": 60,
+      "error": ""
+    },
+    {
+      "name": "新浪科技",
+      "count": 15,
+      "error": ""
+    },
+    {
+      "name": "Solidot",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "爱范儿",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "少数派",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "阮一峰的网络日志",
+      "count": 3,
+      "error": ""
+    },
+    {
+      "name": "InfoQ 中文",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "OSCHINA",
+      "count": 50,
+      "error": ""
+    },
+    {
+      "name": "极客公园",
+      "count": 30,
+      "error": ""
+    },
+    {
+      "name": "界面新闻",
+      "count": 30,
+      "error": ""
+    }
+  ],
+  "degraded": false,
+  "degraded_reason": ""
+}
