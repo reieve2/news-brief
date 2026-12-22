@@ -1,0 +1,426 @@
+{
+  "date": "2026-12-22",
+  "generated_at": "11:41",
+  "cards": [
+    {
+      "title": "OpenAI 推出 Voyager，向部分机构开放 GPT-Ada",
+      "what": "OpenAI 周一宣布 Voyager 计划，向部分公司和研究者开放未广泛提供的先进 AI 能力。新模型 GPT-Ada 通过该计划提供，OpenAI 称其在内部已具变革性，并披露在芯片设计、机器人、软件工程、动画与游戏设计上的早期成果。AMD、Epic Games、Shopify、Higgsfield AI、Diode Computers 等已先行测试。",
+      "background": "OpenAI 正与 Anthropic 争夺企业市场，并筹备据称 2027 年进行的 IPO。Anthropic 上周五宣布将阻止下一代 Opus 模型用于预训练研究，引发 Musk、Delangue 等人批评，认为会加剧能力集中。Voyager 的推出与这一争议同期发生。",
+      "why": "OpenAI 称 GPT-Ada 能力「需要特别谨慎」，因此限制发布范围，并称会从计划中学习以尽快安全地推进公开模型。若芯片设计与内核优化确有进展，可能加速后续 AI 系统开发；机器人等物理世界应用则对安全与可靠性提出更高要求。",
+      "next": "OpenAI 表示将随时间与伙伴引入新能力、完善防护并评估风险，且计划把「部分」能力带入公开产品。若企业反馈积极，Voyager 可能成为其企业市场与 IPO 叙事的一部分；但 GPT-Ada 的具体能力与安全测试细节尚未公开，效果仍待观察。",
+      "confidence": "中",
+      "importance": 5,
+      "terms": [],
+      "sources": [
+        {
+          "name": "CNBC Technology",
+          "url": "https://www.cnbc.com/2026/12/21/openai-launches-voyager-program-select-companies-researchers.html"
+        }
+      ]
+    },
+    {
+      "title": "Anthropic 发布 Sonnet 与 Opus 5.6，新增 3D 建模能力",
+      "what": "Anthropic 将 Sonnet 和 Opus 更新至 5.6 版本，距 5.5 发布约三个月。两款模型在编码、法律等任务上的基准测试成绩明显高于前代，并针对网络安全、生物学、密码学研究和大模型预训练相关任务加强了防护措施。价格保持不变。新版本还引入名为“3D build”的 artifact，可生成可编辑、可分享或导出到独立 CAD 程序的 3D 模型。",
+      "background": "5.5 版本于 9 月发布，此次更新延续了约三个月的迭代节奏。Anthropic 称新模型聚焦编码和法律等业务技能。3D build 并非全新能力，而是为过去容易出问题的请求建立了正式框架；Unity Technologies 用预发布版 Opus 5.6 构建了其蒙特利尔办公室的实时模型。",
+      "why": "若 3D build 在实测中可靠，Claude 可能切入 3D 打印、施工规划等场景，对 Autodesk 等 CAD 软件公司的 SaaS 产品构成潜在压力。但报道也指出，新系统与专业软件的实际对比仍待观察。",
+      "next": "接下来要看 3D build 在真实 CAD 工作流中的精度和可编辑性，以及 Anthropic 是否公布更多基准测试细节。若表现稳定，CAD 厂商可能加速集成 AI 生成能力；若不稳定，影响将限于轻量建模和 3D 打印。",
+      "confidence": "中",
+      "importance": 5,
+      "terms": [
+        {
+          "term": "artifact",
+          "gloss": "Claude 中可独立生成、编辑和分享的输出物，类似电子表格或幻灯片，3D build 是新增的一类。"
+        }
+      ],
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/"
+        }
+      ]
+    },
+    {
+      "title": "AWS 发布第五代 EFAv5 网络适配器",
+      "what": "AWS 宣布推出第五代 Elastic Fabric Adapter（EFAv5），基于 AWS Nitro System 构建，可在 Amazon EC2 P7n UltraServers（搭载 NVIDIA Vera Rubin NVL72）以及 Trn3SR、Trn4、C9gn 实例上使用。AWS 称，与 EFAv4 相比，EFAv5 的消息速率最高提升 10 倍、吞吐量提升 4 倍，延迟也有阶跃式改善。",
+      "background": "EFA 于 2016 年开始工程化，2018 年 re:Invent 预览，2019 年在 C5n 和 P3dn 实例上正式推出，最初面向天气模拟等 HPC 负载。AWS 表示，如今运行在 EFA 上的负载已扩展到前沿模型训练，以及越来越多的大规模分布式推理和存储。",
+      "why": "EFA 是 AWS 为云端紧耦合 HPC 与 AI 负载提供的专用网络方案，目标是同时满足多租户安全、弹性、互操作性、可靠性和高性能。EFAv5 的性能提升直接影响大规模训练与分布式推理的通信瓶颈，也显示 AWS 通过 Nitro 的可编程性持续迭代网络栈。",
+      "next": "AWS 称 EFAv5 已随 P7n UltraServers 等实例提供。若这些实例按计划放量，预计会有更多训练与推理负载迁移到新网络代际；但实际收益取决于客户应用和通信库能否适配，AWS 未给出独立性能数据。",
+      "confidence": "中",
+      "importance": 5,
+      "terms": [
+        {
+          "term": "Elastic Fabric Adapter",
+          "gloss": "AWS 的弹性网络适配器，为云端 HPC 和 AI 负载提供低延迟、高消息速率的网络接口，绕过操作系统内核处理数据包。"
+        },
+        {
+          "term": "Nitro System",
+          "gloss": "AWS 的底层虚拟化与硬件卸载平台，把网络、存储和安全功能交给专用硬件和软件处理，并提供可编程的数据路径。"
+        }
+      ],
+      "sources": [
+        {
+          "name": "AWS Machine Learning",
+          "url": "https://aws.amazon.com/blogs/machine-learning/introducing-efav5-nearly-a-decade-of-engineering-in-the-making/"
+        }
+      ]
+    },
+    {
+      "title": "智源发布OC2.5，昇腾910C适配首日上线",
+      "what": "北京智源人工智能研究院发布全原子生物分子生成模型 OpenComplex 2.5（OC2.5），众智FlagOS社区同步发布昇腾适配代码与推理镜像，实现发布首日即在国产算力上训练与推理。据雷峰网报道，在昇腾910C上，整机批量处理吞吐最高达H100的1.27倍，单台服务器可完成4K长序列端到端推理。",
+      "background": "OC2.5是智源开源药物设计引擎OCDDE v0.1的核心采样模型，用于成药口袋发现、候选靶点排序和结合姿态验证。全原子生成模型需对同一分子大量重复采样，序列变长后计算量与显存需求快速增长，因此团队选择在昇腾910C上做算子与并行优化，以摆脱对单一算力生态的依赖。",
+      "why": "这是国产算力首次在发布首日就支持前沿科学模型，说明FlagOS这类统一软件栈已能承接全原子生成模型的特殊负载。对AI制药团队而言，多一种可用的算力选择，意味着长序列采样和批量筛选的成本与供应链风险都有下降空间。",
+      "next": "若FlagOS的适配路径可复制到其他科学模型，国产芯片在AI制药场景的份额可能继续上升。但本次对比基于单机8卡、特定序列长度分布，短序列上昇腾仍落后，且吞吐优势依赖软件栈优化，能否在更大规模训练中保持尚待验证。",
+      "confidence": "中",
+      "importance": 4,
+      "terms": [],
+      "sources": [
+        {
+          "name": "雷峰网",
+          "url": "https://www.leiphone.com/category/industrynews/zqFnmBzePmOVp0mE.html"
+        }
+      ]
+    },
+    {
+      "title": "美众议院通过AI芯片出口管制法案",
+      "what": "美国众议院周一以331比0通过一揽子AI芯片出口管制法案，送交总统特朗普签署；参议院周日已一致通过。法案整合了AI Overwatch Act、MATCH Act和Chip Security Act三项内容，此前曾纳入国防授权法案，因谈判破裂被拆出单独表决。",
+      "background": "法案推进在英伟达CEO黄仁勋与新加坡公司Megaspeed前高管Alice Huang的绯闻曝光后获得新动力，该公司正因涉嫌向中国转运芯片被调查。黄仁勋本月两次闭门作证，参议院银行委员会上周也就出口管制执法迟缓质询商务部长卢特尼克。",
+      "why": "法案将特朗普对华等对手国家的最强AI芯片出口禁令写入法律，并赋予国会审查和否决具体出口许可的权力，同时要求芯片具备检测非法转运的安全机制。这意味着出口管制从行政令转为立法约束，政策可逆性下降。",
+      "next": "若特朗普签署，管制将正式生效，但具体执行力度取决于商务部如何落实许可审查和转运检测要求。参议院银行委员会已就执法迟缓施压，后续可能推动更严格的执行监督；法案对盟友的快速通道条款能否落地，取决于国务院和商务部的配套规则。",
+      "confidence": "中",
+      "importance": 4,
+      "terms": [],
+      "sources": [
+        {
+          "name": "CNBC Technology",
+          "url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html"
+        }
+      ]
+    },
+    {
+      "title": "Earendil 发布开源 agentic 操作系统 Pi Roam",
+      "what": "Earendil 发布 Pi Roam，一个允许多名用户构建、共享和运行 AI agent 的开源平台，并宣布由 USV、Accel 和 Balderton 领投的 2500 万美元种子轮。该公司称，其 Pi Durable 版本每周下载量达 240 万次。Pi Roam 让长时运行的 agent 可被远程、协作地访问。",
+      "background": "Pi 是 Mario Zechner 打造的开源 harness，2026 年 4 月随他并入 Earendil。OpenClaw 即基于 Pi 构建，Databricks 夏季研究称 Pi 是多种模型下最有效的 harness 之一。10 月推出的 Pi Durable 面向长时运行 agent，Pi Roam 是其下一步。",
+      "why": "harness 是人调用模型的接口，企业希望不被单一模型或厂商锁定。报道称，同一模型下 Claude Code 完成相同编码任务的成本是 Pi 的两倍，成功率无统计显著差异。开源 harness 因此成为企业保留模型选择权的路径。",
+      "next": "Earendil 计划以付费推理服务 Radius 支撑开源业务，模式被类比为 MongoDB。若企业愿意为灵活性和可控性接受可能的性能损失，开源 harness 可能成为标准层；但前沿实验室称模型在自家 harness 中表现更好，这一点尚未被证实。",
+      "confidence": "中",
+      "importance": 4,
+      "terms": [
+        {
+          "term": "harness",
+          "gloss": "为大型语言模型提供上下文、工具和运行环境的软件层，是人与模型之间的接口，如 Claude Code、ChatGPT Codex。"
+        }
+      ],
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/"
+        }
+      ]
+    },
+    {
+      "title": "Anthropic 试验暂停用新模型研发更强 AI 14 天",
+      "what": "Anthropic 12 月 21 日公布一项为期 14 天的试验：禁止研究人员用最新内部模型 Model 8 开展旨在提升下一代 AI 能力的研究，安全研究不受限。公司称新模型用于此类研究的算力占比降至 0.3%，上一代约为 12%。Model 8 在机器学习研究和内核代码编写上表现突出，触发等待期。",
+      "background": "Anthropic 12 月 3 日完成 Model 8 训练，早期评测显示其整体能力未明显超过 Model 7，但在机器学习研究和内核代码上更强。公司担心更强的 AI 会加快研发更先进 AI，形成递归式自我改进循环，压缩人类验证安全性的时间，因此主动设限。",
+      "why": "这是前沿实验室首次公开试验“给自我改进限速”的机制，把算力占比作为可观测指标。它也暴露了难点：限制用途容易，追踪研究成果是否回流训练很难，最终因无法可靠执行而取消部分限制。",
+      "next": "Anthropic 称这只是概念验证，正考虑为训练工作设置隔离的数字工作区、邀请内部人员找漏洞，但均未敲定。若未来等待期更长或模型能力跃升更大，现有规则的灰色地带可能带来更严重影响。",
+      "confidence": "中",
+      "importance": 4,
+      "terms": [
+        {
+          "term": "递归式自我改进",
+          "gloss": "指 AI 系统参与改进自身或下一代 AI 的研发，使能力提升速度不断加快的循环。Anthropic 担心这种循环会让人类来不及验证新模型的安全性。"
+        }
+      ],
+      "sources": [
+        {
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/045/451.htm"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "Hacker News",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "Techmeme",
+      "count": 15,
+      "error": ""
+    },
+    {
+      "name": "TechCrunch",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "The Verge",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "Ars Technica",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "Wired",
+      "count": 50,
+      "error": ""
+    },
+    {
+      "name": "MIT Technology Review",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "VentureBeat AI",
+      "count": 0,
+      "error": "请求失败"
+    },
+    {
+      "name": "The Register",
+      "count": 50,
+      "error": ""
+    },
+    {
+      "name": "Engadget",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "IEEE Spectrum",
+      "count": 30,
+      "error": ""
+    },
+    {
+      "name": "Tom's Hardware",
+      "count": 50,
+      "error": ""
+    },
+    {
+      "name": "Hugging Face Blog",
+      "count": 60,
+      "error": ""
+    },
+    {
+      "name": "OpenAI News",
+      "count": 60,
+      "error": ""
+    },
+    {
+      "name": "Google DeepMind",
+      "count": 60,
+      "error": ""
+    },
+    {
+      "name": "NVIDIA Blog",
+      "count": 18,
+      "error": ""
+    },
+    {
+      "name": "Microsoft Research",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "Import AI",
+      "count": 0,
+      "error": "请求失败"
+    },
+    {
+      "name": "Simon Willison",
+      "count": 30,
+      "error": ""
+    },
+    {
+      "name": "SemiAnalysis",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "arXiv cs.AI",
+      "count": 25,
+      "error": ""
+    },
+    {
+      "name": "arXiv cs.LG",
+      "count": 25,
+      "error": ""
+    },
+    {
+      "name": "Reddit r/MachineLearning",
+      "count": 0,
+      "error": "请求失败"
+    },
+    {
+      "name": "Reddit r/LocalLLaMA",
+      "count": 0,
+      "error": "请求失败"
+    },
+    {
+      "name": "GitHub Trending",
+      "count": 13,
+      "error": ""
+    },
+    {
+      "name": "Google Research",
+      "count": 60,
+      "error": ""
+    },
+    {
+      "name": "Apple ML Research",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "AWS Machine Learning",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "PyTorch Blog",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "BAIR",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "CNBC Technology",
+      "count": 30,
+      "error": ""
+    },
+    {
+      "name": "Crunchbase News",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "Platformer",
+      "count": 15,
+      "error": ""
+    },
+    {
+      "name": "Sifted",
+      "count": 24,
+      "error": ""
+    },
+    {
+      "name": "Data Center Dynamics",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "EE Times",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "GitHub Blog",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "Lobsters",
+      "count": 25,
+      "error": ""
+    },
+    {
+      "name": "The New Stack",
+      "count": 0,
+      "error": "请求失败"
+    },
+    {
+      "name": "InfoQ 英文",
+      "count": 15,
+      "error": ""
+    },
+    {
+      "name": "TLDR AI",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "arXiv cs.CL",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "arXiv cs.CV",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "雷峰网",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "量子位",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "钛媒体",
+      "count": 16,
+      "error": ""
+    },
+    {
+      "name": "IT之家",
+      "count": 60,
+      "error": ""
+    },
+    {
+      "name": "新浪科技",
+      "count": 15,
+      "error": ""
+    },
+    {
+      "name": "Solidot",
+      "count": 16,
+      "error": ""
+    },
+    {
+      "name": "爱范儿",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "少数派",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "阮一峰的网络日志",
+      "count": 3,
+      "error": ""
+    },
+    {
+      "name": "InfoQ 中文",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "OSCHINA",
+      "count": 50,
+      "error": ""
+    },
+    {
+      "name": "极客公园",
+      "count": 30,
+      "error": ""
+    },
+    {
+      "name": "界面新闻",
+      "count": 30,
+      "error": ""
+    }
+  ],
+  "degraded": false,
+  "degraded_reason": ""
+}
