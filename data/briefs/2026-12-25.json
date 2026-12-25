@@ -1,0 +1,426 @@
+{
+  "date": "2026-12-25",
+  "generated_at": "10:53",
+  "cards": [
+    {
+      "title": "OpenAI 预计 2027 年算力支出至少 900 亿美元",
+      "what": "据外媒报道，OpenAI 预计 2027 年算力支出至少 900 亿美元，2028 年升至 1200 亿至 1600 亿美元，截至 2030 年计划算力总支出达 7500 亿美元。公司预计 2026、2027 年营收分别为 350 亿和 1050 亿美元，同期现金消耗 450 亿和 400 亿美元。最新一轮融资目标从 1.4 万亿美元估值融资 300 亿美元，下调至 1.25 万亿美元估值融资 200 亿美元。",
+      "background": "OpenAI 首席财务官 Sarah Friar 此前透露公司持有约 1300 亿美元现金。公司已于今年 6 月向美国 SEC 秘密提交 S-1 注册声明草案。报道称，收入增长放缓叠加巨额资金需求，可能迫使其加快 IPO 进程。",
+      "why": "算力支出规模远超同期营收，意味着 OpenAI 需要持续外部融资来填补缺口。融资目标下调与 IPO 提速同时出现，反映市场对其估值和现金消耗节奏的重新定价，也会影响整个 AI 基础设施供应链的预期。",
+      "next": "若报道中的营收与现金消耗预测成立，2027 年前后将是资金压力最集中的时点，IPO 可能成为主要出路。但融资目标已下调，上市窗口能否如期打开仍取决于收入增速能否兑现，以及二级市场对高资本开支 AI 公司的接受度。",
+      "confidence": "中",
+      "importance": 5,
+      "terms": [
+        {
+          "term": "S-1",
+          "gloss": "美国证券交易委员会（SEC）要求的首次公开募股注册声明文件，披露公司财务、业务和风险信息。秘密提交意味着文件不立即公开，公司可在正式路演前与监管沟通。"
+        }
+      ],
+      "sources": [
+        {
+          "name": "极客公园",
+          "url": "http://www.geekpark.net/news/375912"
+        }
+      ]
+    },
+    {
+      "title": "马斯克将1.8万亿参数循环版Grok提前为4.8发布",
+      "what": "马斯克12月25日在X宣布调整Grok 4.8发布计划：原定1.7万亿参数非循环模型，改为1.8万亿参数的循环模型（Looped Model）。该模型已进入强化学习阶段，性能仍在提升，计划圣诞节后不久至少推出一个测试版本。此前他曾称该循环版将于未来3~4周以Grok 4.9发布。",
+      "background": "12月18日马斯克预告Grok三连发，称4.8将用1.7万亿参数非循环模型，性能大幅超越2.5万亿参数的Grok模型；同时透露循环版1.8万亿参数模型预计下周完成强化学习训练，原计划以4.9版本发布。此次调整把循环版提前到4.8，与一周前的预告不一致。",
+      "why": "Loop Transformer让同一组层在一次前向计算中重复执行，不增加参数量却增加有效计算深度，是绕开参数规模竞赛的一条路线。若1.8万亿循环模型真能逼近更大规模系统的表现，会改变业界对参数与算力投入的权衡。",
+      "next": "若马斯克所称的强化学习进度属实，圣诞节后不久可能出现首个测试版本，但版本号从4.9改为4.8，说明发布节奏仍可能再变。后续值得观察的是循环模型的实际评测表现，以及它是否真能以更小参数量对标更大模型。",
+      "confidence": "中",
+      "importance": 5,
+      "terms": [
+        {
+          "term": "Loop Transformer",
+          "gloss": "让同一组 Transformer 层在一次前向计算中重复执行多遍的架构。各轮共用同一套权重，不增加参数量，但增加了有效计算深度，相当于用更多计算换深度。"
+        }
+      ],
+      "sources": [
+        {
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/047/273.htm"
+        }
+      ]
+    },
+    {
+      "title": "三星 Exynos 2700 量产：2nm GAA，改用并排封装",
+      "what": "三星电子在官网披露 Exynos 2700 规格，据韩媒 The Elec 报道，该芯片已进入量产。它采用第二代 2nm GAA 工艺，AP 与 DRAM 由垂直堆叠改为并排封装（SbS），三星内部测试热阻最高降低 20%。CPU 换装两颗 C2-Ultra 核心，主频升至 4.24GHz；NPU 性能最高提升 33%、能效最高提升 50%。",
+      "background": "Exynos 2700 是 2025 年发布的 Exynos 2600 的继任产品，后者已引入铜基散热组件 HPB。三星此前采用 AP 与 DRAM 垂直堆叠，散热是移动 SoC 的长期瓶颈，改用并排封装是这一代最显著的变化。业内预计它将用于 2027 年初的 Galaxy S27 系列。",
+      "why": "在 2nm 节点上，散热与能效比峰值算力更能决定实际体验。三星把封装布局当作提升性能的手段，说明先进制程的收益越来越依赖封装与散热设计。NPU 能效提升 50% 并支持智能体 AI，也指向手机端本地运行多步任务的方向。",
+      "next": "若并排封装在量产中稳定，三星可能把这一思路推广到后续移动平台。Exynos 2700 能否进入 Galaxy S27 全系，仍取决于良率与功耗实测；按 S26 的先例，韩国市场的标准版和 Plus 版机型可能先采用。",
+      "confidence": "中",
+      "importance": 4,
+      "terms": [
+        {
+          "term": "GAA",
+          "gloss": "环绕栅极晶体管结构，栅极从四面环绕沟道，相比 FinFET 对沟道的控制更强，是 2nm 及以下节点的主流工艺路线。"
+        },
+        {
+          "term": "并排封装（SbS）",
+          "gloss": "Side-by-Side，把 AP 与 DRAM 两颗芯片水平并排放置而非垂直堆叠，以降低热阻、改善散热，代价是占用更大的封装面积。"
+        }
+      ],
+      "sources": [
+        {
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/047/304.htm"
+        }
+      ]
+    },
+    {
+      "title": "中美贸易休战延长六个月，AI芯片出口法案待签",
+      "what": "美国财政部长 Bessent 与贸易代表 Greer 12月23日宣布，中美贸易休战延长六个月至7月10日，原定1月10日到期。特朗普同日表示双方将避免进一步升级。此前国会两院通过一项两党法案，限制政府批准向中国出售先进AI芯片的权限，并要求盟友限制芯片制造设备出口。特朗普尚未承诺签署。",
+      "background": "休战协议源于2025年10月特朗普与习近平的会晤，美方放松贸易限制，换取中方放宽关键矿产出口并承诺增购美国农产品。此次是9月以来第二次延长，紧随上周G20峰会两人第四次会面。特朗普政府内部就贸易谈判是否牺牲国家安全公开争执，Bessent 与 Greer 被指为维持贸易关系而阻挠将中国企业列入黑名单。",
+      "why": "法案若签署，将压缩行政部门批准对华AI芯片销售的裁量空间，并推动盟友收紧设备出口。中方已威胁反制，路透报道称北京正考虑更广泛限制稀土出口甚至全面禁止。休战延长可能给特朗普更多犹豫理由，芯片股当日尾盘上涨，英伟达收涨4.4%。",
+      "next": "若特朗普在休战期内签署法案，中方可能以稀土出口限制回应，贸易关系或再度紧张；若他继续拖延，法案支持者与内阁中的安全派可能加压。另需关注1月10日到期的子公司规避规则暂停是否同步延长，材料未说明。",
+      "confidence": "中",
+      "importance": 4,
+      "terms": [],
+      "sources": [
+        {
+          "name": "CNBC Technology",
+          "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html"
+        }
+      ]
+    },
+    {
+      "title": "荷兰法院禁止Meta智能眼镜在荷销售",
+      "what": "阿姆斯特丹法院裁定，Meta及荷兰境内商家不得销售Meta智能眼镜，Meta也不得为训练AI模型处理或使用荷兰居民的录音。法院认为眼镜被用于偷拍他人、造成大规模隐私侵害的可能性“足够可信”。Meta若违反，每日最高罚款10万欧元。Meta称裁决基于“错误评估”，将上诉。",
+      "background": "隐私权团体因Meta推出联网智能眼镜而起诉，批评者称其为“偷窥眼镜”，指其易被用于骚扰女性。裁决引用证据显示数百名女性被秘密拍摄，影像被分享至Telegram群组。Meta主张录制时有白灯提示、用户应对使用方式负责，法院未采纳。",
+      "why": "这是法院首次在销售层面直接禁止一类消费级联网穿戴设备，而非仅要求提示或整改。裁决还把设备录音与AI训练数据用途挂钩，可能为其他司法辖区监管“常听”设备提供参照。",
+      "next": "Meta已表示上诉，荷兰销售禁令在上诉期间是否维持尚不确定。若裁决被维持，可能促使其他欧洲监管机构审视类似设备；报道称至少两名美国州检察长已在调查常听产品，但调查走向仍待观察。",
+      "confidence": "中",
+      "importance": 3,
+      "terms": [],
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/"
+        }
+      ]
+    },
+    {
+      "title": "PJM 容量缺口翻倍至 16.3GW，数据中心需求推高",
+      "what": "据 Data Center Dynamics 报道，PJM 最新一次容量拍卖显示容量缺口达 16.3GW，较 7 月上一次拍卖的 6.8GW 高出 139%。报道将缺口扩大归因于数据中心需求激增。同一来源还提到 Oracle 于 12 月 15 日提前完成 OpenAI 在得克萨斯州 Abilene 的 Stargate 园区。",
+      "background": "PJM 是美国东部的大型区域电网运营商，通过容量拍卖提前锁定发电资源。数据中心用电增长使拍卖中的需求预测持续上调，而新增发电和输电项目投产周期长，供需缺口因此被放大。",
+      "why": "容量缺口直接关系到未来几年的电价和供电可靠性。对 AI 基础设施从业者而言，这意味着数据中心选址、并网排队和长期购电成本都会受到约束，电力可能成为算力扩张的实际瓶颈。",
+      "next": "若数据中心需求继续增长，下一次拍卖的缺口可能进一步扩大，并推高容量价格。前提是新增发电与输电项目仍按现有节奏推进；若 PJM 调整需求预测方法或加速并网，结果可能不同。",
+      "confidence": "中",
+      "importance": 3,
+      "terms": [
+        {
+          "term": "容量拍卖",
+          "gloss": "电网运营商提前数年举行的拍卖，发电商报价承诺提供可用容量，用户侧按拍卖结果分摊容量费用，用于保障高峰时段的供电可靠性。"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Data Center Dynamics",
+          "url": "https://www.datacenterdynamics.com/en/news/pjms-capacity-shortfall-more-than-doubles-to-163gw-amid-surging-data-center-demand/"
+        }
+      ]
+    },
+    {
+      "title": "轮式人形机器人成行业新选择",
+      "what": "IEEE Spectrum 报道，多家机器人公司转向「人形上半身+轮式底座」设计。Walden Robotics 计划 2027 年量产 Walden 1 并扩大与 Toyota、Samsung 的合作；Apptronik 的 Apollo 2 可选轮式底座，称多数客户不要求双腿；Agility Robotics 也在 Digit 5 中展示轮式底座概念。",
+      "background": "双腿人形机器人至今未进入大规模商用，成本、复杂度与平衡风险是主要障碍。轮式底座可沿用工厂已有的自主移动机器人安全规范，而双腿平台的安全认证仍属「科学项目」。",
+      "why": "轮式方案牺牲楼梯和复杂地形能力，换取更低成本、更长续航和更易通过的安全认证，可能让工厂、仓库场景更快落地，也改变人形机器人公司的产品路线。",
+      "next": "若 2027 年 Walden 1 量产顺利且客户接受轮式形态，更多厂商可能推出双腿/轮式双版本；但家庭等非结构化环境仍需要双腿，双腿路线不会消失。",
+      "confidence": "中",
+      "importance": 3,
+      "terms": [],
+      "sources": [
+        {
+          "name": "IEEE Spectrum",
+          "url": "https://spectrum.ieee.org/wheeled-humanoid-robot"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "Hacker News",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "Techmeme",
+      "count": 15,
+      "error": ""
+    },
+    {
+      "name": "TechCrunch",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "The Verge",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "Ars Technica",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "Wired",
+      "count": 50,
+      "error": ""
+    },
+    {
+      "name": "MIT Technology Review",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "VentureBeat AI",
+      "count": 0,
+      "error": "请求失败"
+    },
+    {
+      "name": "The Register",
+      "count": 50,
+      "error": ""
+    },
+    {
+      "name": "Engadget",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "IEEE Spectrum",
+      "count": 30,
+      "error": ""
+    },
+    {
+      "name": "Tom's Hardware",
+      "count": 50,
+      "error": ""
+    },
+    {
+      "name": "Hugging Face Blog",
+      "count": 60,
+      "error": ""
+    },
+    {
+      "name": "OpenAI News",
+      "count": 60,
+      "error": ""
+    },
+    {
+      "name": "Google DeepMind",
+      "count": 60,
+      "error": ""
+    },
+    {
+      "name": "NVIDIA Blog",
+      "count": 18,
+      "error": ""
+    },
+    {
+      "name": "Microsoft Research",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "Import AI",
+      "count": 0,
+      "error": "请求失败"
+    },
+    {
+      "name": "Simon Willison",
+      "count": 30,
+      "error": ""
+    },
+    {
+      "name": "SemiAnalysis",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "arXiv cs.AI",
+      "count": 25,
+      "error": ""
+    },
+    {
+      "name": "arXiv cs.LG",
+      "count": 25,
+      "error": ""
+    },
+    {
+      "name": "Reddit r/MachineLearning",
+      "count": 0,
+      "error": "请求失败"
+    },
+    {
+      "name": "Reddit r/LocalLLaMA",
+      "count": 0,
+      "error": "请求失败"
+    },
+    {
+      "name": "GitHub Trending",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "Google Research",
+      "count": 60,
+      "error": ""
+    },
+    {
+      "name": "Apple ML Research",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "AWS Machine Learning",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "PyTorch Blog",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "BAIR",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "CNBC Technology",
+      "count": 30,
+      "error": ""
+    },
+    {
+      "name": "Crunchbase News",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "Platformer",
+      "count": 15,
+      "error": ""
+    },
+    {
+      "name": "Sifted",
+      "count": 24,
+      "error": ""
+    },
+    {
+      "name": "Data Center Dynamics",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "EE Times",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "GitHub Blog",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "Lobsters",
+      "count": 25,
+      "error": ""
+    },
+    {
+      "name": "The New Stack",
+      "count": 0,
+      "error": "请求失败"
+    },
+    {
+      "name": "InfoQ 英文",
+      "count": 15,
+      "error": ""
+    },
+    {
+      "name": "TLDR AI",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "arXiv cs.CL",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "arXiv cs.CV",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "雷峰网",
+      "count": 0,
+      "error": "请求失败"
+    },
+    {
+      "name": "量子位",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "钛媒体",
+      "count": 18,
+      "error": ""
+    },
+    {
+      "name": "IT之家",
+      "count": 60,
+      "error": ""
+    },
+    {
+      "name": "新浪科技",
+      "count": 15,
+      "error": ""
+    },
+    {
+      "name": "Solidot",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "爱范儿",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "少数派",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "阮一峰的网络日志",
+      "count": 3,
+      "error": ""
+    },
+    {
+      "name": "InfoQ 中文",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "OSCHINA",
+      "count": 50,
+      "error": ""
+    },
+    {
+      "name": "极客公园",
+      "count": 30,
+      "error": ""
+    },
+    {
+      "name": "界面新闻",
+      "count": 30,
+      "error": ""
+    }
+  ],
+  "degraded": false,
+  "degraded_reason": ""
+}
