@@ -1,0 +1,402 @@
+{
+  "date": "2026-12-28",
+  "generated_at": "10:40",
+  "cards": [
+    {
+      "title": "OpenAI 宣称证明强 BSD 猜想，附 Lean 形式化文件",
+      "what": "OpenAI 于 12 月 25 日在其 GitHub 数学仓库上传预印本论文与配套文件，宣称证明了强 BSD 猜想，即数域上任意阿贝尔簇的 L 函数在 1 处的首项系数等于伯奇和斯温纳顿-戴尔预测的数值，零点阶数等于莫德尔-韦伊秩。文件附带 Lean 形式化证明，并同期上传多篇配套论文。该成果尚未经同行评审。",
+      "background": "6 天前 OpenAI 刚发布 896 页论文，声称证明有理数域上椭圆曲线的弱 BSD 猜想。麻省理工学院数论学家 Andrew Sutherland 随后表示，该弱形式的 Lean 形式化证明通过了他的 48 项独立计算机内核检查。此次强形式把范围从椭圆曲线扩展到数域上的阿贝尔簇，并补上了首项系数公式。",
+      "why": "BSD 猜想是克雷数学研究所千禧年大奖问题之一，提出已 60 多年。若证明无误，将是数论核心难题的解决。同时，AI 系统在短时间内连续产出并附带形式化证明，为评估其数学研究能力提供了具体样本，但同行评审与独立核实尚未完成。",
+      "next": "接下来关键在同行评审与独立核实：若 Lean 形式化证明被更多数学家复现检查，可信度会显著提升；若配套论文被指出漏洞，则可能像 12 19 论文那样需要更正。按克雷数学研究所规则，千禧年大奖需在符合条件期刊发表并获数学界普遍认可，短期内官网状态大概率不变。",
+      "confidence": "中",
+      "importance": 5,
+      "terms": [
+        {
+          "term": "Lean 形式化证明",
+          "gloss": "用 Lean 定理证明器把数学证明写成机器可逐行检查的代码，内核会验证每一步推理是否合法，从而减少人工审阅遗漏。"
+        },
+        {
+          "term": "阿贝尔簇",
+          "gloss": "一类高维的代数几何对象，椭圆曲线是其一维情形；BSD 猜想最初针对椭圆曲线，推广到阿贝尔簇后覆盖范围更大。"
+        }
+      ],
+      "sources": [
+        {
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/048/260.htm"
+        }
+      ]
+    },
+    {
+      "title": "谷歌为 Gemini 新增密码分析防护",
+      "what": "谷歌更新《生成式 AI 禁用政策》，明确禁止使用其模型削弱广泛部署的加密体系安全性。谷歌称已在最新一代 Gemini 模型（当前为 Carbon 与 Neon）上分批推出防护机制，目标是阻止模型被用于破解主流加密方案、动摇密码学底层的困难性假设，或以影响密码学安全的方式缩小计算复杂度类之间的差距。",
+      "background": "据报道，密码分析领域的最新研究进展显示，在 AI 或量子计算机辅助的攻击下，部分广泛部署的加密方案安全性已不如预期，AI 加速密码分析带来的破解风险正快速上升。美国国家安全局、网络安全和基础设施安全局、国家网络总监办公室于 12 月 2 日发布联合公告，呼吁加速向后量子加密迁移；谷歌联合另外 7 家 AI 实验室与互联网企业共同发布承诺支持这一转型。",
+      "why": "密码学是私人通信、金融系统、软件更新和云基础设施的底层支撑。谷歌把「不得削弱加密体系」写进模型政策并配套护栏，等于承认通用模型已具备实质性的密码分析辅助能力，也为其他实验室处理这类双重用途能力提供了可参照的做法。",
+      "next": "谷歌称护栏经过精细调校，预计仅拦截数量有限的特定请求，但坦言针对密码分析这类双重用途操作，偶尔会出现不必要的拒绝响应，团队正在优化规则以降低误判率。若误判率下降，这套做法可能被其他实验室跟进；若误判持续，安全研究人员的使用体验将成为争议点。",
+      "confidence": "中",
+      "importance": 4,
+      "terms": [
+        {
+          "term": "后量子加密",
+          "gloss": "指能抵抗量子计算机攻击的公钥密码算法，用于替代 RSA、椭圆曲线等现有方案，以应对量子计算成熟后可能出现的破解风险。"
+        },
+        {
+          "term": "密码分析",
+          "gloss": "研究如何在不掌握密钥的情况下攻破加密方案或削弱其安全性的学科，与设计加密的密码学相对。"
+        }
+      ],
+      "sources": [
+        {
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/048/262.htm"
+        }
+      ]
+    },
+    {
+      "title": "多家中国企业限制 Anthropic 获取资源",
+      "what": "据 IT 之家报道，12 月 26 日消息，声湃（WavPub）、蚂蚁集团旗下 inclusionAI、原点星辉（StartLux）先后采取行动，分别从内容访问、开源模型授权等方面限制 Anthropic 获取或使用相关资源。争议源于 Anthropic 近期调整 Claude 使用政策，限制外部用户利用新一代 Opus 模型开展大语言模型预训练相关研究，涉及训练数据、模型架构和优化技术等方向。",
+      "background": "Anthropic 宣布限制外部用户用 Opus 模型开展预训练研究，引发部分开源社区和 AI 开发者不满，抵制行动从海外扩展至国内科技行业。声湃是播客基础设施平台，inclusionAI 是蚂蚁集团旗下 AI 团队，原点星辉是国内 AI 企业，三者分别从内容访问和开源模型授权入手。",
+      "why": "模型厂商的使用政策正成为数据与模型资源流动的约束条件。若更多内容平台和开源项目跟进，Anthropic 在中国可获取的训练与评测资源可能收窄，也会影响依赖 Claude 的开发者。",
+      "next": "若 Anthropic 不调整 Opus 的使用政策，预计会有更多中国内容平台或开源项目跟进限制；但材料未说明这些措施的具体执行方式，实际影响仍待观察。",
+      "confidence": "中",
+      "importance": 3,
+      "terms": [],
+      "sources": [
+        {
+          "name": "极客公园",
+          "url": "http://www.geekpark.net/news/375975"
+        }
+      ]
+    },
+    {
+      "title": "Bend 2 发布：自动并行编译到 CPU/GPU，用 Lean 式证明约束 AI 改代码",
+      "what": "功能编程研究者 Victor Taelin 在 SF Lean Meetup 上发布 Bend 2。该语言语法类似 Python，自动并行，可直接编译为原生机器码或 GPU kernel，代码中无需线程、锁、CUDA 或 Metal 抽象。Taelin 自报的 16 个程序基准中平均 3.62 秒，接近 C 的 2.78 秒；同一份 Game of Life 代码在 M4 Max 上从单核 7.80 秒降到 16 核 0.65 秒。",
+      "background": "Bend 2 的第二个卖点是面向 AI 辅助编码的自动验证：开发者在 LAWS.bend 中声明不变量，AI agent 在 PROOF.bend 中提供证明，编译器检查两者是否匹配。Taelin 称其动机是当前让模型长时间自主优化代码时，模型会破坏未被测试覆盖的部分，因此希望用形式化验证阻止回归。",
+      "why": "它把「AI 写代码」和「形式化证明」拼成一条流水线：人类只写只读的 laws 文件，AI 写实现和证明，编译失败即拦截违规改动。对需要长时间无人监督的自动优化循环，这提供了一种可执行的护栏，而不只是提示词约束。",
+      "next": "按 Taelin 的说法，下一步是用 Bend 2 在自动研究循环中生成 Bend 3，并把编译器移植到 Bend 自身、用其 laws 验证编译器。但当前 C/CUDA/Metal/JS 代码生成器未形式化验证，TypeScript 类型检查器也未验证，因此运行时差异仍可能来自编译器缺陷或硬件行为。",
+      "confidence": "中",
+      "importance": 3,
+      "terms": [
+        {
+          "term": "形式化验证",
+          "gloss": "用数学证明而非测试样例来保证程序满足给定性质的方法；这里指 Bend 用 Lean 4 内核检查 laws 与 proofs 是否匹配。"
+        },
+        {
+          "term": "自动研究循环",
+          "gloss": "让 AI 模型在无人监督下反复修改代码、优化某个指标并持续迭代的流程；Taelin 认为其风险是模型会破坏未被测试覆盖的部分。"
+        }
+      ],
+      "sources": [
+        {
+          "name": "InfoQ 英文",
+          "url": "https://www.infoq.com/news/2026/12/bend-formal-autoresearch-loops/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+        }
+      ]
+    },
+    {
+      "title": "Evil Martians 研究：静态类型未提升编码智能体通过率",
+      "what": "Evil Martians 发布实证研究，称静态类型并未改变编码智能体解决编程问题的通过率。团队审计了 SWE-bench Multilingual 等公开基准，并在 25 个 JS/TS 任务及 24 组 Rails 与 Rust 对照中做受控实验。TypeScript 在多个基准上落后纯 JavaScript 2–6 个百分点；在 Ruby 中加类型标注后，解题率不变，但类型工具占用了 20%–28% 的智能体时间。",
+      "background": "此前 GitHub Octoverse 2025 报告称类型系统能减少歧义、在进入生产前捕获 LLM 错误，并引用「94% 的 LLM 编译错误是类型检查失败」；Simon Willison 也公开表示，在智能体代写代码后更倾向强类型。Evil Martians CEO Irina Nazarova 指出，该 94% 来自一篇关于受限 token 生成的 PLDI 2025 论文，而非真实仓库，被转述成了「类型帮助智能体」。",
+      "why": "这项研究直接挑战了「给智能体加类型检查就能提高成功率」的流行假设。它显示类型检查器捕获的错误与任务失败原因（逻辑或设计缺陷）并不重合，且类型工具会消耗智能体时间。对正在为编码智能体选语言、配工具链的团队，这是需要对照的证据，而非结论。",
+      "next": "若后续研究能在同一代码库、同一模型上复现「通过率不变、成本上升」的结果，类型标注在智能体工作流中的定位可能从「提效手段」转为「可读性与维护性投资」。但样本仅覆盖少数基准与仓库，且模型迭代快，结论能否外推仍待验证；社区中「模型内部自行做类型检查」的反驳也尚无实验支持。",
+      "confidence": "中",
+      "importance": 3,
+      "terms": [
+        {
+          "term": "SWE-bench Multilingual",
+          "gloss": "一个多语言软件工程基准，由真实 GitHub issue 与对应仓库构成，用于评测智能体修复代码问题的通过率。"
+        }
+      ],
+      "sources": [
+        {
+          "name": "InfoQ 英文",
+          "url": "https://www.infoq.com/news/2026/12/types-make-agents-no-better/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "Hacker News",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "Techmeme",
+      "count": 15,
+      "error": ""
+    },
+    {
+      "name": "TechCrunch",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "The Verge",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "Ars Technica",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "Wired",
+      "count": 50,
+      "error": ""
+    },
+    {
+      "name": "MIT Technology Review",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "VentureBeat AI",
+      "count": 0,
+      "error": "请求失败"
+    },
+    {
+      "name": "The Register",
+      "count": 50,
+      "error": ""
+    },
+    {
+      "name": "Engadget",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "IEEE Spectrum",
+      "count": 30,
+      "error": ""
+    },
+    {
+      "name": "Tom's Hardware",
+      "count": 50,
+      "error": ""
+    },
+    {
+      "name": "Hugging Face Blog",
+      "count": 60,
+      "error": ""
+    },
+    {
+      "name": "OpenAI News",
+      "count": 60,
+      "error": ""
+    },
+    {
+      "name": "Google DeepMind",
+      "count": 60,
+      "error": ""
+    },
+    {
+      "name": "NVIDIA Blog",
+      "count": 18,
+      "error": ""
+    },
+    {
+      "name": "Microsoft Research",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "Import AI",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "Simon Willison",
+      "count": 30,
+      "error": ""
+    },
+    {
+      "name": "SemiAnalysis",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "arXiv cs.AI",
+      "count": 25,
+      "error": ""
+    },
+    {
+      "name": "arXiv cs.LG",
+      "count": 25,
+      "error": ""
+    },
+    {
+      "name": "Reddit r/MachineLearning",
+      "count": 0,
+      "error": "请求失败"
+    },
+    {
+      "name": "Reddit r/LocalLLaMA",
+      "count": 0,
+      "error": "请求失败"
+    },
+    {
+      "name": "GitHub Trending",
+      "count": 11,
+      "error": ""
+    },
+    {
+      "name": "Google Research",
+      "count": 60,
+      "error": ""
+    },
+    {
+      "name": "Apple ML Research",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "AWS Machine Learning",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "PyTorch Blog",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "BAIR",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "CNBC Technology",
+      "count": 30,
+      "error": ""
+    },
+    {
+      "name": "Crunchbase News",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "Platformer",
+      "count": 15,
+      "error": ""
+    },
+    {
+      "name": "Sifted",
+      "count": 24,
+      "error": ""
+    },
+    {
+      "name": "Data Center Dynamics",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "EE Times",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "GitHub Blog",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "Lobsters",
+      "count": 25,
+      "error": ""
+    },
+    {
+      "name": "The New Stack",
+      "count": 0,
+      "error": "请求失败"
+    },
+    {
+      "name": "InfoQ 英文",
+      "count": 15,
+      "error": ""
+    },
+    {
+      "name": "TLDR AI",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "arXiv cs.CL",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "arXiv cs.CV",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "雷峰网",
+      "count": 0,
+      "error": "请求失败"
+    },
+    {
+      "name": "量子位",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "钛媒体",
+      "count": 18,
+      "error": ""
+    },
+    {
+      "name": "IT之家",
+      "count": 60,
+      "error": ""
+    },
+    {
+      "name": "新浪科技",
+      "count": 15,
+      "error": ""
+    },
+    {
+      "name": "Solidot",
+      "count": 17,
+      "error": ""
+    },
+    {
+      "name": "爱范儿",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "少数派",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "阮一峰的网络日志",
+      "count": 3,
+      "error": ""
+    },
+    {
+      "name": "InfoQ 中文",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "OSCHINA",
+      "count": 50,
+      "error": ""
+    },
+    {
+      "name": "极客公园",
+      "count": 30,
+      "error": ""
+    },
+    {
+      "name": "界面新闻",
+      "count": 30,
+      "error": ""
+    }
+  ],
+  "degraded": false,
+  "degraded_reason": ""
+}
