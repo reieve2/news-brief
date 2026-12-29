@@ -1,0 +1,444 @@
+{
+  "date": "2026-12-29",
+  "generated_at": "12:33",
+  "cards": [
+    {
+      "title": "摩尔线程发布 MTT S6000 旗舰 GPU 及十万卡集群方案",
+      "what": "摩尔线程在 MUSA 开发者大会 2026 上发布旗舰 GPU MTT S6000，原生支持 FP4 至 FP64 全精度计算，AI 算力为前代 S5000 的 3 倍，支持 MXFP4 等低精度计算。同步发布单机集成 16 颗芯片的 SGX6000H 服务器、单层全互联 256 颗 GPU 的 C256 超节点，以及夸娥 3.0 十万卡级智算集群方案。",
+      "background": "摩尔线程此前已推出 S5000 并落地千卡级智算中心，MUSA 开发者数量据称超过 100 万。此次发布把产品线从单卡扩展到服务器、超节点和集群，指向万亿级参数大模型训练与高并发推理场景。",
+      "why": "国产 GPU 厂商开始提供从芯片到十万卡集群的完整方案，而非单卡对标。若性能数据成立，将影响国内大模型训练算力的采购选择，也意味着国产加速卡在互联与集群软件栈上需要同步跟上。",
+      "next": "接下来要看第三方实测能否验证 3 倍算力和 5 倍整机性能的说法，以及夸娥 3.0 十万卡集群的实际交付规模。前提是这些数据来自厂商自述，尚无独立评测佐证。",
+      "confidence": "中",
+      "importance": 5,
+      "terms": [
+        {
+          "term": "MXFP4",
+          "gloss": "一种 4 位浮点数据格式，带共享指数，用于低精度推理和训练，可降低显存占用并提升吞吐。"
+        },
+        {
+          "term": "超节点",
+          "gloss": "把大量 GPU 通过高速互联组成单一逻辑计算单元的系统，卡间通信延迟低于跨节点网络，常用于大模型训练。"
+        }
+      ],
+      "sources": [
+        {
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/048/908.htm"
+        }
+      ]
+    },
+    {
+      "title": "摩尔线程发布 MTT C256 超节点，算力 610 PFLOPS",
+      "what": "摩尔线程在 MUSA 开发者大会 2026 上发布 MTT C256 超节点，由 256 颗 MTT S6000 组成，AI 算力 610 PFLOPS，面向 10 万亿参数模型训练与高并发云端推理。显存统一编址 37TB，聚合显存带宽 1024 TB/s，GPU 间通信总带宽 315 TB/s，采用 8192 根高速铜缆、112 Gbps 互联。",
+      "background": "摩尔线程同期发布 MTT S6000 旗舰 GPU 与夸娥 3.0 十万卡集群，并称 MUSA 中国开发者超 100 万。超节点是当前国产算力厂商对标国际旗舰机柜形态的主要路径，此次发布正值国产 AI 基础设施密集迭代期。",
+      "why": "超节点把数百颗 GPU 做成统一编址、高带宽互联的整体，直接决定万亿参数模型能否在单柜内高效训练。摩尔线程称其在 Kimi K3.1 Pro 训练性能上超越“国际旗舰”6%，若可复现，将影响国产算力的选型与议价。",
+      "next": "接下来要看第三方基准能否复现该 6% 的对比结论，以及 L11 整机柜交付与多柜二层互联的实际落地规模。前提是客户能拿到稳定供货，且 MUSA 软件栈对主流训练框架的适配持续跟进。",
+      "confidence": "中",
+      "importance": 5,
+      "terms": [
+        {
+          "term": "超节点",
+          "gloss": "把多颗 GPU 通过高速互联组成一个统一编址、可协同通信的计算单元，对外表现为一台大机器，用于承载单卡放不下的大模型训练。"
+        },
+        {
+          "term": "PFLOPS",
+          "gloss": "每秒千万亿次浮点运算，衡量 AI 算力的常用单位；610 PFLOPS 指该超节点的峰值算力。"
+        }
+      ],
+      "sources": [
+        {
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/048/933.htm"
+        }
+      ]
+    },
+    {
+      "title": "特朗普拒签AI芯片出口管制法案，但将任其自动生效",
+      "what": "特朗普在 Truth Social 表示不会签署限制中国获取先进 AI 芯片的《2026 年出口管制现代化法案》，称其「方向错误」且会「严重损害对华关系」，但允许其自动成为法律。该法案上周获国会一致通过，禁止向中国出售 Nvidia 最先进的 Blackwell 芯片，并要求企业出口前部署芯片位置验证机制。",
+      "background": "法案由 AI 芯片走私担忧推动，报道提到 Nvidia CEO 黄仁勋与一名被指为中国间谍的人有牵连。特朗普上周还告诉 NBC 会签署该法案，如今改口。按美国立法程序，国会会期内总统十天内不签署，法案自动生效。",
+      "why": "法案把芯片位置验证等安全机制写进出口规则，并推动盟友跟进、提高违规处罚，直接约束 Nvidia 高端芯片的对华销售路径。特朗普公开反对却任其生效，说明行政与立法在出口管制上出现分歧，企业需按新规调整合规。",
+      "next": "若国会会期内特朗普不签署，法案将自动生效，中国已威胁反制。后续看点在于政府如何执行位置验证与国会通报要求，以及 Nvidia 等企业如何调整对华销售；前提是法案未被撤回或修改。",
+      "confidence": "中",
+      "importance": 5,
+      "terms": [
+        {
+          "term": "Blackwell",
+          "gloss": "Nvidia 最新一代数据中心 GPU 架构，材料中称其为该公司最先进的芯片，法案禁止向中国出售。"
+        }
+      ],
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act"
+        }
+      ]
+    },
+    {
+      "title": "DeepSeek 称华为卡算子 MFU 优化至 95% 以上",
+      "what": "DeepSeek 算子研发工程师刘胜与发布 2026 年总结长文，称今年 DeepSeek「来了很多华为卡」，团队将相关算子的 MFU 优化至 95% 以上。他同时预测 2027 年 AI 会继续冲击更多行业，RSI 飞轮将持续运转。该言论经财联社报道后引发关注。",
+      "background": "国产 AI 芯片的软件栈成熟度长期落后于英伟达，算子优化是模型在国产卡上跑出可用性能的关键环节。DeepSeek 此前以在受限算力下做训练优化著称，此次披露的华为卡适配进展，是国产算力替代路径上少见的量化数据。",
+      "why": "95% 的 MFU 若属实，意味着国产卡在特定算子上的利用率已接近硬件上限，这会直接影响训练和推理的成本结构。对从业者而言，它提供了一个判断国产算力是否具备规模化可用性的具体参照，而不只是宣传口径。",
+      "next": "需要观察的是这些数字对应哪些算子、哪些模型规模，以及是否可复现。若后续有第三方基准或更多团队披露类似结果，国产卡的可用性判断会更扎实；若仅停留在个人长文层面，则仍属单点信息。",
+      "confidence": "中",
+      "importance": 4,
+      "terms": [
+        {
+          "term": "MFU",
+          "gloss": "模型浮点运算利用率，指训练或推理中实际用于有效计算的算力占硬件峰值算力的比例，用来衡量硬件被用得多满。"
+        },
+        {
+          "term": "RSI",
+          "gloss": "递归自我改进，指 AI 系统参与改进自身或后续 AI 系统的能力，被视为能力加速的关键假设。"
+        }
+      ],
+      "sources": [
+        {
+          "name": "极客公园",
+          "url": "http://www.geekpark.net/news/376058"
+        }
+      ]
+    },
+    {
+      "title": "OpenAI 宣称完整证明 BSD 猜想，发布 8 篇论文",
+      "what": "OpenAI 在 GitHub 发布 8 篇数学论文，宣称完整证明 BSD 猜想，共 2478 页、近 430 万行形式化证明代码。此前 12 月 19 日其已宣布证明有理数域上椭圆曲线的秩猜想，但承认首项系数一般公式未解决；6 天后称已补齐，并将范围推广到阿贝尔簇、一般数域及带对称结构的版本。",
+      "background": "BSD 猜想诞生于上世纪 60 年代，与黎曼猜想同属七大千禧年数学难题，悬赏 100 万美元。OpenAI 本月密集发布数学成果：12 月 12 日公布 ABC 猜想、广义黎曼猜想相关成果，14 日宣称证明比尔猜想，19 日公布 BSD 秩猜想证明，25 日宣称完成强 BSD 猜想证明。",
+      "why": "若证明成立，其范围已超出原悬赏题要求，且 AI 构建了名为合成算术上同调的新理论。验证过程同样值得关注：MIT 教授 Andrew Sutherland 用 Claude Code 对前一批成果做了 48 项检查全部通过，新一轮 88 项检查截至 12 月 28 日凌晨已通过 45 项。",
+      "next": "克雷数学研究所 12 月 23 日已发声明，承认成果具历史重要性，但强调从公布到数学界建立严谨理解仍需艰难过程，且评审规则制定于 20 多年前，未预料 AI 大规模参与。若形式化验证全部通过且命题被确认准确表达原猜想，评审可能推进；否则仍存变数。",
+      "confidence": "中",
+      "importance": 4,
+      "terms": [
+        {
+          "term": "形式化证明代码",
+          "gloss": "用 Lean 等定理证明工具把数学定义、定理和证明写成计算机可逐步检查的形式，使数千页证明的逻辑推导可由机器验证。"
+        }
+      ],
+      "sources": [
+        {
+          "name": "量子位",
+          "url": "https://www.qbitai.com/2026/12/519877.html"
+        }
+      ]
+    },
+    {
+      "title": "Claude 桌面端被曝内置隐藏设备检查模块",
+      "what": "一名开发者逆向 Claude Desktop 客户端并开源反检测框架 LiteLoaderCC，称安装包内含约 255 KB 的加密模块 umber-finch，登录后由服务端下发临时密钥解锁，采集硬件公钥、开放端口、进程与安全状态等并加密回传。Claude Code 团队成员 Addy Osmani 回应称这是针对部分桌面账号抓「账号农场」的测试，未读取聊天内容，目前已关闭。",
+      "background": "该开发者称其付费账号在 12 月 16 日被冻结、申诉无门，重开账号三天后再次被封，退款也被拒，于是转向逆向客户端。12 月 27 日技术拆解发上 X 后浏览量超过 150 万，随后登上 Hacker News 热榜。报道还提到，此前已有未告知的护栏和封号潮等争议。",
+      "why": "桌面 AI 客户端握有高权限与自动更新通道，云端下发密钥、本地静默执行未知二进制，等于在用户生产机上开了一条供应链暗门。采集范围覆盖企业域控、SSH、BitLocker 等内网信息，已超出设备指纹的常见边界，对在公司电脑上使用个人账号的开发者风险尤其直接。",
+      "next": "报道称 Mac 版同样内置哈希一致的模块，Anthropic 随后紧急编译 20.3155.2 并在后台静默更新，抹除了加密载荷。若官方不公开测试涉及多少账号、已上传的机器指纹是否销毁，争议可能转向监管与合规审查；前提是第三方能独立复核逆向结论。",
+      "confidence": "中",
+      "importance": 4,
+      "terms": [],
+      "sources": [
+        {
+          "name": "极客公园",
+          "url": "http://www.geekpark.net/news/376057"
+        }
+      ]
+    },
+    {
+      "title": "AWS 在 Bedrock 上托管 OpenAI Codex 智能体循环",
+      "what": "AWS 发布 Amazon Bedrock Managed Agents for OpenAI（BMA）预览版，把 OpenAI 的 Codex 智能体循环作为托管能力运行在 Amazon Bedrock 上。推理与会话状态留在 Bedrock，工具执行在用户控制的算力环境，请求用 IAM 和 SigV4 授权并可用 CloudTrail 记录，API 沿用 OpenAI Agents API。",
+      "background": "自建智能体需要编写并托管循环、存储会话、裁剪上下文、安全执行工具、处理中断恢复并接入认证与审计，团队往往为每个智能体重复搭建同一套基础设施。AWS 称 BMA 把这些交给托管服务，让用户只保留指令、工具、执行环境和权限边界。",
+      "why": "对已有 OpenAI 智能体代码的团队，BMA 提供了一条把长时、多步任务迁到 AWS 的路径，同时保留对工具执行环境和数据的控制。推理与会话状态留在 Bedrock、命令在自有环境运行，也回应了企业对数据驻留和审计的要求。",
+      "next": "目前为预览版，后续可能扩展模型选择、子智能体编排和 AgentCore gateway 等能力。若企业采用，关键观察点是会话持久性、上下文压缩在长任务中的实际表现，以及预览版到正式版之间 API 与配额的变化。",
+      "confidence": "中",
+      "importance": 4,
+      "terms": [
+        {
+          "term": "SigV4",
+          "gloss": "AWS Signature Version 4，AWS 的请求签名协议，用 IAM 凭证对请求签名以完成鉴权，替代 API key。"
+        }
+      ],
+      "sources": [
+        {
+          "name": "AWS Machine Learning",
+          "url": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "Hacker News",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "Techmeme",
+      "count": 15,
+      "error": ""
+    },
+    {
+      "name": "TechCrunch",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "The Verge",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "Ars Technica",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "Wired",
+      "count": 50,
+      "error": ""
+    },
+    {
+      "name": "MIT Technology Review",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "VentureBeat AI",
+      "count": 0,
+      "error": "请求失败"
+    },
+    {
+      "name": "The Register",
+      "count": 50,
+      "error": ""
+    },
+    {
+      "name": "Engadget",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "IEEE Spectrum",
+      "count": 30,
+      "error": ""
+    },
+    {
+      "name": "Tom's Hardware",
+      "count": 50,
+      "error": ""
+    },
+    {
+      "name": "Hugging Face Blog",
+      "count": 60,
+      "error": ""
+    },
+    {
+      "name": "OpenAI News",
+      "count": 60,
+      "error": ""
+    },
+    {
+      "name": "Google DeepMind",
+      "count": 60,
+      "error": ""
+    },
+    {
+      "name": "NVIDIA Blog",
+      "count": 18,
+      "error": ""
+    },
+    {
+      "name": "Microsoft Research",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "Import AI",
+      "count": 0,
+      "error": "请求失败"
+    },
+    {
+      "name": "Simon Willison",
+      "count": 30,
+      "error": ""
+    },
+    {
+      "name": "SemiAnalysis",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "arXiv cs.AI",
+      "count": 25,
+      "error": ""
+    },
+    {
+      "name": "arXiv cs.LG",
+      "count": 25,
+      "error": ""
+    },
+    {
+      "name": "Reddit r/MachineLearning",
+      "count": 0,
+      "error": "请求失败"
+    },
+    {
+      "name": "Reddit r/LocalLLaMA",
+      "count": 0,
+      "error": "请求失败"
+    },
+    {
+      "name": "GitHub Trending",
+      "count": 13,
+      "error": ""
+    },
+    {
+      "name": "Google Research",
+      "count": 60,
+      "error": ""
+    },
+    {
+      "name": "Apple ML Research",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "AWS Machine Learning",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "PyTorch Blog",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "BAIR",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "CNBC Technology",
+      "count": 30,
+      "error": ""
+    },
+    {
+      "name": "Crunchbase News",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "Platformer",
+      "count": 15,
+      "error": ""
+    },
+    {
+      "name": "Sifted",
+      "count": 24,
+      "error": ""
+    },
+    {
+      "name": "Data Center Dynamics",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "EE Times",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "GitHub Blog",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "Lobsters",
+      "count": 25,
+      "error": ""
+    },
+    {
+      "name": "The New Stack",
+      "count": 0,
+      "error": "请求失败"
+    },
+    {
+      "name": "InfoQ 英文",
+      "count": 15,
+      "error": ""
+    },
+    {
+      "name": "TLDR AI",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "arXiv cs.CL",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "arXiv cs.CV",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "雷峰网",
+      "count": 0,
+      "error": "请求失败"
+    },
+    {
+      "name": "量子位",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "钛媒体",
+      "count": 16,
+      "error": ""
+    },
+    {
+      "name": "IT之家",
+      "count": 60,
+      "error": ""
+    },
+    {
+      "name": "新浪科技",
+      "count": 15,
+      "error": ""
+    },
+    {
+      "name": "Solidot",
+      "count": 18,
+      "error": ""
+    },
+    {
+      "name": "爱范儿",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "少数派",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "阮一峰的网络日志",
+      "count": 3,
+      "error": ""
+    },
+    {
+      "name": "InfoQ 中文",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "OSCHINA",
+      "count": 50,
+      "error": ""
+    },
+    {
+      "name": "极客公园",
+      "count": 30,
+      "error": ""
+    },
+    {
+      "name": "界面新闻",
+      "count": 30,
+      "error": ""
+    }
+  ],
+  "degraded": false,
+  "degraded_reason": ""
+}
