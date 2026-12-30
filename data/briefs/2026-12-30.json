@@ -1,0 +1,439 @@
+{
+  "date": "2026-12-30",
+  "generated_at": "11:14",
+  "cards": [
+    {
+      "title": "Google 称攻击者窃取两款 Gemini 模型代码",
+      "what": "Alphabet 在提交给 SEC 的文件中称，攻击者于 12 月 24 日至 25 日利用员工凭据漏洞闯入 Gemini 的云端测试环境，获取了 Gemini 4 Hydrogen 与 Gemini 4 Carbon 两个模型版本的代码副本。Google 称安全团队已阻断访问，未发现模型被篡改、内部人员参与或客户、用户及训练数据被未授权访问。",
+      "background": "AI 能力快速推进，安全团队承压，大型公司开始通过监管文件正式告知股东。Google 正与 Anthropic、OpenAI 争夺前沿模型领先地位，三家公司同时面临 AI 相关网络安全事件上升。同日 Anthropic 也因一项欺诈预防测试的隐私争议宣布删除数据。",
+      "why": "模型代码外泄可能暴露架构与训练细节，削弱竞争壁垒，也为后续攻击提供线索。Google 选择用 SEC 文件披露而非内部处理，说明这类事件已被视为可能影响股东的重大风险；AI 公司安全事件正从技术问题变成治理与合规问题。",
+      "next": "Google 称正配合执法部门调查并识别攻击者。若调查确认代码未涉及权重或训练数据，影响可能限于知识产权层面；但若攻击者进一步利用员工凭据横向移动，或引发对云端测试环境隔离措施的审查。前提是后续披露信息准确且完整。",
+      "confidence": "中",
+      "importance": 5,
+      "terms": [
+        {
+          "term": "SEC",
+          "gloss": "美国证券交易委员会，上市公司须向其提交重大事件披露文件。"
+        },
+        {
+          "term": "云端测试环境",
+          "gloss": "用于验证模型或系统、通常与生产环境隔离的云上运行环境；本次攻击即发生在此类环境中。"
+        }
+      ],
+      "sources": [
+        {
+          "name": "CNBC Technology",
+          "url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html"
+        }
+      ]
+    },
+    {
+      "title": "DeepSeek 称华为卡算子 MFU 优化至 95% 以上",
+      "what": "DeepSeek 算子研发工程师刘胜与发布长文总结 2026 年，称今年团队「来了很多华为卡」，并将相关算子的 MFU 优化至 95% 以上。他同时预测 2027 年 AI 会继续冲击多个行业，RSI 飞轮会继续转动。该言论经财联社报道后引发关注。",
+      "background": "国产算力替代是今年国内大模型团队的共同课题，DeepSeek 此前以在受限算力下做推理优化著称。华为卡进入其训练或推理链路，说明国产加速卡在算子层面的适配已从可用走向可调优。",
+      "why": "MFU 是衡量加速卡实际算力利用率的直接指标，95% 以上意味着硬件瓶颈被大幅压低。若该数字可复现，国产卡在成本与供给上的替代价值会显著上升，也会影响其他团队对算力路线的选择。",
+      "next": "接下来要看是否有第三方复现或更多公开数据，以及该优化是否覆盖训练而非仅推理。若更多团队跟进，国产卡的算子生态可能加速成熟；但单一研究员的说法尚不足以判断整体水平。",
+      "confidence": "中",
+      "importance": 4,
+      "terms": [
+        {
+          "term": "MFU",
+          "gloss": "模型浮点运算利用率，指加速卡理论峰值算力中被模型实际计算用到的比例，越高说明硬件闲置越少。"
+        },
+        {
+          "term": "RSI",
+          "gloss": "递归自我改进，指 AI 系统参与改进自身或后续模型，使能力提升形成自我加速循环的设想。"
+        }
+      ],
+      "sources": [
+        {
+          "name": "极客公园",
+          "url": "http://www.geekpark.net/news/376058"
+        }
+      ]
+    },
+    {
+      "title": "Sand.ai 开源旗舰视频模型 MAGI-2 权重与推理代码",
+      "what": "Sand.ai 于 12 月 29 日开源旗舰视频生成模型 MAGI-2 的基础模型权重及推理代码。该模型有 4820 亿参数，支持文生视频、首帧图生视频及图片、视频、音频参考生成，可直接输出 540P 或 720P 有声视频。推理代码采用纯 PyTorch 和 FlashAttention 实现，部署时需加载 Qwen3.5-27B 文本编码器、Wan2.2 VAE 视频编解码器和 εar-VAE 音频编解码器。",
+      "background": "MAGI-2 于 11 月 25 日正式发布，据称在独立评测机构 Artificial Analysis 的图生视频带音频盲测榜上以 1165 Elo 登顶。今年 8 月 Sand.ai 曾开源 114B 参数的 MAGI-2 Preview，三个月后正式版参数规模翻了两番多，预训练数据达 4 万亿 Token。同期阿里 HappyWan、快手可灵 4.5 Preview 等新一代视频模型接连登场。",
+      "why": "在 AA 图生视频榜前十名中，排在 MAGI-2 之前的均为闭源模型，此次开源让研究者可直接在第一梯队视频模型上验证推理加速、量化等技术，无需从头训练。开源首日已有沐曦、摩尔线程等芯片厂商及 vLLM、SGLang、LightX2V 等开源社区和推理服务平台完成或推进适配。",
+      "next": "若开源社区延续此前对 Preview 版的探索，量化、步数蒸馏和芯片适配三条路线可能很快在 MAGI-2 上跑出结果。前提是 965GB 的 BF16 权重能被有效压缩、去噪步数能被蒸馏到数步，且国产芯片与推理框架的适配按期完成，届时云端推理成本有望下降。",
+      "confidence": "中",
+      "importance": 4,
+      "terms": [],
+      "sources": [
+        {
+          "name": "量子位",
+          "url": "https://www.qbitai.com/2026/12/520025.html"
+        }
+      ]
+    },
+    {
+      "title": "字节发布 SeedWorld 世界模型，支持 4D 场景与交互",
+      "what": "字节跳动发布 SeedWorld 世界模型，称其支持文本、图片、视频、草图和三维几何体创建动态世界，可控制空间布局、物体运动、相机视角与事件逻辑，并模拟重力、惯性、碰撞等物理规律。官方称该模型在物理预测、相机控制、交互导航和长时模拟等公开基准测试中取得最佳成绩。",
+      "background": "世界模型被视为具身智能与内容生成的关键基础设施，需要同时理解外观与运行规律。字节此前已发布豆包世界模型 Seed-World 1.0 Preview，此次 SeedWorld 是同一方向的正式版本，并新增 4D 场景构建、子弹时间和多视角生成等能力。",
+      "why": "若官方评测成立，SeedWorld 把可交互、可长时间推演的场景生成与 VLA 策略训练连在一起，意味着世界模型可能从内容创作工具变成机器人训练的仿真环境，降低真机数据依赖。",
+      "next": "字节称将继续提升仿真精度、控制能力并降低交互延迟。若这些指标在第三方复现中成立，世界模型可能更多进入机器人仿真与游戏、AR 内容管线；但官方基准成绩尚待独立验证。",
+      "confidence": "中",
+      "importance": 4,
+      "terms": [
+        {
+          "term": "VLA",
+          "gloss": "视觉语言动作模型，输入图像与语言指令、直接输出机器人动作的策略模型。"
+        }
+      ],
+      "sources": [
+        {
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/049/429.htm"
+        }
+      ]
+    },
+    {
+      "title": "PyTorch 重写 AMD GPU 上 index_select 反向传播",
+      "what": "Meta 与 AMD 贡献者重写了 PyTorch 在 AMD GPU（Instinct MI300X、MI350X）上 index_select 的反向传播路径，用排序分块归约替代直接原子 scatter-add。官方博客称，在索引高度重复的推荐模型批次上，峰值延迟加速达 100 倍（MI350X）和 119 倍（MI300X），符合条件调用的几何平均加速为 5.6 倍和 6.7 倍。",
+      "background": "推荐模型批次常含重复的用户或物品 ID，去重后 index_select 负责把结果映射回原批次位置，反向传播则需把梯度 scatter-add 回唯一行。大量索引指向同一行时，原子加会争用同一内存地址。博客称，在 ROCm 上 bf16/fp16 原子操作除非走 packed-pair 路径，否则是 compare-and-swap 重试循环，进一步放大开销。",
+      "why": "原子争用是 GPU 上 scatter-add 类算子的常见瓶颈，推荐模型训练尤其受影响。此次改动把排序分块归约接入 index_add_ 底层，在索引分布偏斜时收益显著；但博客也承认，初版在均匀分布索引上性能回退约 3 倍，说明优化需按数据分布做取舍。",
+      "next": "博客称，初版排序路径在均匀分布下回退，团队随后分析 compact reduction 等组件的耗时并继续改进。若后续版本能避免 CPU-GPU 同步地判断索引偏斜度，或把新路径扩展到更多算子，收益可能覆盖更广的调用场景；否则该优化可能只对偏斜批次生效。",
+      "confidence": "中",
+      "importance": 4,
+      "terms": [
+        {
+          "term": "scatter-add",
+          "gloss": "把源张量的值按索引累加到目标张量对应位置的算子，多个索引指向同一位置时需要原子操作保证正确性。"
+        },
+        {
+          "term": "compare-and-swap",
+          "gloss": "一种原子指令：比较内存当前值是否等于预期值，相等才写入新值，否则重试。低精度浮点原子加在部分硬件上用它实现，争用高时会反复重试。"
+        }
+      ],
+      "sources": [
+        {
+          "name": "PyTorch Blog",
+          "url": "https://pytorch.org/blog/from-atomic-contention-to-100x-speedups-redesigning-pytorchs-index_select-backward-on-amd-gpus/"
+        }
+      ]
+    },
+    {
+      "title": "美国芯片出口管制新法案1月生效，特朗普拒签",
+      "what": "美国《出口管制现代化法案》将于1月1日生效。法案要求政府批准对华出售特定芯片时须通知国会，禁止向中国出售英伟达更先进的 Blackwell 芯片，并要求出货附带位置验证等技术以防转运。特朗普拒绝签署，称该法案会严重损害对华关系。中国外交部此前表示将采取反制措施。",
+      "background": "该法案在华盛顿与北京贸易休战延长六个月后出台，此前多名民主党参议员曾呼吁对华 AI 技术实施更强出口管制。法案通过后，特朗普拒签但未能否决，法律仍将生效。",
+      "why": "法案把对华芯片出口从行政裁量转为国会监督，并首次要求位置验证等防转运手段。执行力度将决定中美关系走向，也影响英伟达等厂商的对华销售与产业链预期。",
+      "next": "若特朗普政府执行宽松，科技板块可能回归基本面；若严格执行，中国可能以稀土出口限制等反制。前提是双方仍维持避免全面贸易战的共同利益。",
+      "confidence": "中",
+      "importance": 4,
+      "terms": [],
+      "sources": [
+        {
+          "name": "CNBC Technology",
+          "url": "https://www.cnbc.com/2026/12/29/chip-export-bill-us-china.html"
+        }
+      ]
+    },
+    {
+      "title": "微软提出 SMAT 框架，智能体自主招募组队",
+      "what": "微软亚洲研究院与华中科技大学、复旦大学研究人员 12 月 21 日在 arXiv 发布论文，提出 SMAT（自管理智能体团队）框架：每个智能体可自主招募新成员、等待、唤醒队友或退出，并通过共享看板认领任务、修改过时信息。在 ProgramBench 最难五个任务上，三小时平均通过率 73.05%，比固定 32 个智能体的 Agensh 团队高 8.91 个百分点，总成本低 43.2%。",
+      "background": "多智能体协作是当前热门方向，但论文指出单纯增加智能体数量并不高效：缺乏组织时会出现重复劳动、覆盖进度、读无用信息等问题，成本相同时不少多智能体系统甚至不如投入更多算力的单智能体。现有做法要么预先固定角色与规模，要么由中央协调器统一分配任务，在长周期任务中难以跟上变化。",
+      "why": "论文认为，一线智能体最先发现哪里需要加人、哪些共享信息已过时，却没有调整权限。SMAT 把组织权下放给每个成员，实验显示自主调整团队结构贡献最大：FFmpeg 任务上仅加入该机制就比固定团队高约 22 个百分点。这为多智能体编排提供了一条不同于固定角色和中央调度的路径。",
+      "next": "论文称 SMAT 从空仓库起步构建 SMT 求解器，不到 19 分钟扩展到 147 个活跃成员，本地评估在 SMT-COMP 2026 五个赛道均超过冠军方案。若这些结果能被独立复现，自主招募式编排可能成为多智能体系统的新基线；但目前仅为单一论文的 arXiv 预印本，实际部署效果仍待观察。",
+      "confidence": "中",
+      "importance": 3,
+      "terms": [
+        {
+          "term": "SMT",
+          "gloss": "可满足性模理论（Satisfiability Modulo Theories），判断一阶逻辑公式在特定理论（如整数、数组）下是否可满足的求解问题，SMT 求解器是形式化验证与程序分析的核心工具。"
+        }
+      ],
+      "sources": [
+        {
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/049/480.htm"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "Hacker News",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "Techmeme",
+      "count": 15,
+      "error": ""
+    },
+    {
+      "name": "TechCrunch",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "The Verge",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "Ars Technica",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "Wired",
+      "count": 50,
+      "error": ""
+    },
+    {
+      "name": "MIT Technology Review",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "VentureBeat AI",
+      "count": 0,
+      "error": "请求失败"
+    },
+    {
+      "name": "The Register",
+      "count": 50,
+      "error": ""
+    },
+    {
+      "name": "Engadget",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "IEEE Spectrum",
+      "count": 30,
+      "error": ""
+    },
+    {
+      "name": "Tom's Hardware",
+      "count": 50,
+      "error": ""
+    },
+    {
+      "name": "Hugging Face Blog",
+      "count": 60,
+      "error": ""
+    },
+    {
+      "name": "OpenAI News",
+      "count": 60,
+      "error": ""
+    },
+    {
+      "name": "Google DeepMind",
+      "count": 60,
+      "error": ""
+    },
+    {
+      "name": "NVIDIA Blog",
+      "count": 18,
+      "error": ""
+    },
+    {
+      "name": "Microsoft Research",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "Import AI",
+      "count": 0,
+      "error": "请求失败"
+    },
+    {
+      "name": "Simon Willison",
+      "count": 30,
+      "error": ""
+    },
+    {
+      "name": "SemiAnalysis",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "arXiv cs.AI",
+      "count": 25,
+      "error": ""
+    },
+    {
+      "name": "arXiv cs.LG",
+      "count": 25,
+      "error": ""
+    },
+    {
+      "name": "Reddit r/MachineLearning",
+      "count": 0,
+      "error": "请求失败"
+    },
+    {
+      "name": "Reddit r/LocalLLaMA",
+      "count": 0,
+      "error": "请求失败"
+    },
+    {
+      "name": "GitHub Trending",
+      "count": 11,
+      "error": ""
+    },
+    {
+      "name": "Google Research",
+      "count": 60,
+      "error": ""
+    },
+    {
+      "name": "Apple ML Research",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "AWS Machine Learning",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "PyTorch Blog",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "BAIR",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "CNBC Technology",
+      "count": 30,
+      "error": ""
+    },
+    {
+      "name": "Crunchbase News",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "Platformer",
+      "count": 15,
+      "error": ""
+    },
+    {
+      "name": "Sifted",
+      "count": 24,
+      "error": ""
+    },
+    {
+      "name": "Data Center Dynamics",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "EE Times",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "GitHub Blog",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "Lobsters",
+      "count": 25,
+      "error": ""
+    },
+    {
+      "name": "The New Stack",
+      "count": 0,
+      "error": "请求失败"
+    },
+    {
+      "name": "InfoQ 英文",
+      "count": 15,
+      "error": ""
+    },
+    {
+      "name": "TLDR AI",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "arXiv cs.CL",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "arXiv cs.CV",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "雷峰网",
+      "count": 0,
+      "error": "请求失败"
+    },
+    {
+      "name": "量子位",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "钛媒体",
+      "count": 18,
+      "error": ""
+    },
+    {
+      "name": "IT之家",
+      "count": 60,
+      "error": ""
+    },
+    {
+      "name": "新浪科技",
+      "count": 15,
+      "error": ""
+    },
+    {
+      "name": "Solidot",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "爱范儿",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "少数派",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "阮一峰的网络日志",
+      "count": 3,
+      "error": ""
+    },
+    {
+      "name": "InfoQ 中文",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "OSCHINA",
+      "count": 50,
+      "error": ""
+    },
+    {
+      "name": "极客公园",
+      "count": 30,
+      "error": ""
+    },
+    {
+      "name": "界面新闻",
+      "count": 30,
+      "error": ""
+    }
+  ],
+  "degraded": false,
+  "degraded_reason": ""
+}
