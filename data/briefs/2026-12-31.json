@@ -1,0 +1,440 @@
+{
+  "date": "2026-12-31",
+  "generated_at": "11:25",
+  "cards": [
+    {
+      "title": "OpenAI 发布邀请制模型 GPT-Ada，可设计芯片与重写内核",
+      "what": "OpenAI 推出面向企业和科研机构的合作计划 OpenAI Voyager，并发布首个模型 GPT-Ada。该模型采取严格邀请制，首批名单包括 AMD、Epic Games、Shopify 等。据官网实测，它从零写出吞吐量达参考核心 5 倍的 64 位 RISC-V 处理器并启动 Linux，重写 GPU 内核将 1 亿美元硬件开销降至 2800 万美元。",
+      "background": "OpenAI 目前公开发售的最强旗舰为 GPT-6.3 Astra，GPT-Ada 定位显著更高。据 Axios 报道，OpenAI 和 Anthropic 都在向头部企业出售未公开前沿模型的访问权，部分谈判涉及数亿美元。OpenAI 三季度运营亏损 135 亿美元，超过当季 100 亿美元收入，对外云算力承诺总额已超 7100 亿美元。",
+      "why": "若软件优化能稳定抹平一代硬件的代差，大厂算力预算分配将变化：单纯买最新显卡的边际收益下降，算力成本定价权可能从硬件厂商转向掌握顶尖优化模型的 AI 实验室。同时，最强模型使用权向少数机构集中，普通开发者和中小企业能接触到的可能只有逐步下放的部分能力。",
+      "next": "若这套优化方法在更多业务上复现，领先实验室可能用当前模型设计芯片、重写算子，压低下一代模型的训练和推理成本，二三梯队追赶难度上升。但独立评估口径更克制：英国 AI 安全研究所测得单次成功率 89.4%，与上一代 88.6% 区间重叠，且该测试已接近分辨极限。",
+      "confidence": "中",
+      "importance": 5,
+      "terms": [
+        {
+          "term": "RISC-V",
+          "gloss": "一种开源指令集架构，任何人都可免费用于设计处理器，无需向厂商支付授权费。"
+        }
+      ],
+      "sources": [
+        {
+          "name": "极客公园",
+          "url": "http://www.geekpark.net/news/376141"
+        }
+      ]
+    },
+    {
+      "title": "Google 两款 Gemini 模型代码在测试环境被盗",
+      "what": "Google 周二称，12 月 24—25 日托管 Gemini 高级模型的一处测试环境遭网络入侵，攻击者获取了 Gemini 4 Hydrogen 与 Gemini 4 Carbon 两款模型的代码副本。Google 表示暂无证据显示模型被篡改、存在内部人员涉案，也没有客户、用户、训练数据被非授权访问，其他已发布及未发布模型未被入侵，但未确认失窃是否包含模型权重。Alphabet 已向 SEC 提交文件，将本次攻击定性为重大事件。",
+      "background": "据环球市场播报报道，Google 已报案并配合调查。近期 AI 工具驱动的网络攻击数量大幅攀升，安全风险持续加剧；同一时期，财新报道称 50 多家第三方支付机构的银企直连端口遭黑客借助 AI 工具入侵，个别企业账户被盗划数百万元。两起事件都指向 AI 能力被用于攻击侧。",
+      "why": "一名英国前高级安全官员称，后果「可能极其严重」，关键取决于黑客是否拿到模型权重——若拿到，攻击者可移除安全护栏，释放出目前只有顶尖实验室掌握的危险能力。知情人士则表示，仅凭代码副本复刻这两款模型难度很高。这暴露了前沿模型知识产权在测试环境中的防护薄弱点。",
+      "next": "若调查确认权重未被窃取，事件可能停留在代码泄露层面；若后续发现权重外流，Google 可能面临更严格的监管与披露要求。前提是调查结果公开。同时，企业侧可能收紧测试环境访问控制，银企直连类系统或普遍增加二次审核。",
+      "confidence": "中",
+      "importance": 5,
+      "terms": [
+        {
+          "term": "模型权重",
+          "gloss": "神经网络训练完成后得到的参数数值集合，是模型能力的载体。拿到权重即可直接运行或微调模型，因此比代码副本更敏感。"
+        }
+      ],
+      "sources": [
+        {
+          "name": "极客公园",
+          "url": "http://www.geekpark.net/news/376122"
+        }
+      ]
+    },
+    {
+      "title": "Oracle 拟借 157 亿美元向 Broadcom 采购 OpenAI 芯片",
+      "what": "据 The Information 报道，Oracle 已安排从 Broadcom 借款至多 157 亿美元，用于购买 OpenAI 定制的 Jalapeño 芯片，并可能将其租给 OpenAI。Oracle 与 Broadcom 在各自监管文件中披露了匹配的融资条款，但均未点名交易对手或芯片型号。Oracle 称可在 2029 年 3 月 29 日前以 5.5% 固定年利率提款，每笔分五年按季偿还；截至 11 月 30 日尚无未偿借款。",
+      "background": "Jalapeño 是 OpenAI 首款自研 AI 芯片，2026 年 6 月与 Broadcom 一同发布，面向推理。8 月基准结果公布后，有分析师认为其推理效率可匹敌 Nvidia Blackwell 级 GPU。OpenAI 此前据报与 Oracle 签下约 3000 亿美元算力采购，Oracle 在 Abilene 的 Stargate 园区已提前完工，其数据中心目前仍以 Nvidia GPU 为主。",
+      "why": "若报道属实，这是 OpenAI 自研芯片首次以大规模融资采购的形式落地，意味着推理算力开始从 Nvidia 转向定制芯片。Oracle 以借款买芯片再出租的模式，把资本开支压力部分转给供应商融资，也说明其算力扩张高度依赖外部资金安排。",
+      "next": "后续可关注 Oracle 与 Broadcom 是否在下一份监管文件中确认交易对手，以及 Jalapeño 的实际部署规模。前提是 The Information 的报道准确；若采购总额确实超过贷款额，Oracle 还需说明差额资金来源。",
+      "confidence": "中",
+      "importance": 4,
+      "terms": [
+        {
+          "term": "推理",
+          "gloss": "运行已训练好的模型、生成输出的过程，与训练相对；推理对芯片的能效和成本更敏感。"
+        }
+      ],
+      "sources": [
+        {
+          "name": "CNBC Technology",
+          "url": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html"
+        }
+      ]
+    },
+    {
+      "title": "小米发布通用机器人基座模型 Xiaomi-Robotics-2",
+      "what": "12月30日，小米发布通用机器人基座模型 Xiaomi-Robotics-2，官方称其为国内首个“真实场景开箱即用”的机器人基座模型。据官方信息，该模型在训练中未见过的环境中仅凭自然语言指令完成200+开放任务；在小米汽车超级工厂两台机器人连续20小时折叠3294个料箱；在RoboCasa365基准上以69.2%平均任务成功率位列Non-agentic组第一。",
+      "background": "近期 GPT-6.3 Astra、GPT-Ada 等通用大模型相继发布，展示了对机器人的直接控制与零样本操作潜力，业内出现“具身模型已被通用大模型覆盖”的声音。小米此次发布并公布工厂与家庭实测数据，为这场路线之争提供了另一个观察样本。",
+      "why": "文章认为通用大模型擅长语义理解与任务规划，但真实作业要求开箱即用、长时稳定和足够快，需要模型在物理世界完成感知、判断与连续动作的闭环。实测显示，同样从3D打印机取物料，Xiaomi-Robotics-2 用时49秒，而 GPT-Ada 的公开演示由4段素材组成、合计约73分钟。",
+      "next": "若小米公布的工厂与家庭实测数据可被第三方复现，具身模型与通用大模型的分工可能更清晰：前者负责连续动作与产线节拍，后者负责语义理解与任务规划。但该文由小米提供、量子位获授权转载，观点归原作者所有，后续仍需独立评测验证。",
+      "confidence": "中",
+      "importance": 4,
+      "terms": [
+        {
+          "term": "RoboCasa365",
+          "gloss": "一个国际机器人评测基准，用于衡量模型在多种家庭与操作任务上的平均任务成功率。"
+        },
+        {
+          "term": "Non-agentic",
+          "gloss": "评测分组名称，指不借助外部智能体规划、由模型直接输出动作的评测方式。"
+        }
+      ],
+      "sources": [
+        {
+          "name": "量子位",
+          "url": "https://www.qbitai.com/2026/12/520099.html"
+        }
+      ]
+    },
+    {
+      "title": "阿里发布Qwen-Audio-4语音模型系列",
+      "what": "12月30日，阿里发布Qwen-Audio-4系列，含实时交互（Live）、语音合成（TTS）、语音识别（ASR）三款专项模型。据阿里提供材料，TTS模型在Artificial Analysis语音合成与声音复刻榜位列全球第一；ASR可识别153种语言并实时分离多说话人；Live为原生全双工模型，在FDB全双工评测六项指标中五项第一。三款模型均通过千问AI平台提供API。",
+      "background": "语音交互正从单轮问答转向实时、多任务场景，智能座舱与办公Agent对低时延、可打断的对话能力有明确需求。阿里此次将语音能力拆成Live、TTS、ASR三条线分别优化，并称部分后训练在自研平头哥真武810芯片上完成，显示其在模型能力与国产算力迁移上同步推进。",
+      "why": "若榜单与评测结果成立，意味着语音合成与实时全双工交互的领先位置出现中国厂商身影，且API定价低于业界前沿模型，会压低语音能力的调用成本。ASR引入视觉上下文、支持分角色转写，也把语音识别从单纯转写推向会议、办公等企业场景。",
+      "next": "接下来值得观察的是第三方复现Artificial Analysis与FDB评测结果，以及Live模型在真实智能座舱、办公Agent中的时延与稳定性表现。若API价格优势能维持，可能带动更多应用接入；国产芯片训练部分目前仅为初步迁移，规模化效果仍待验证。",
+      "confidence": "中",
+      "importance": 4,
+      "terms": [
+        {
+          "term": "全双工",
+          "gloss": "指模型可以同时听和说，不必等对方说完再回应，能自主判断何时接话、停顿或打断，是实时语音交互的关键能力。"
+        }
+      ],
+      "sources": [
+        {
+          "name": "量子位",
+          "url": "https://www.qbitai.com/2026/12/520085.html"
+        }
+      ]
+    },
+    {
+      "title": "TLX 内核让 Muse Spark Open 在 MI350X 上解码提速 19–61%",
+      "what": "PyTorch 博客称，用 Meta 的 TLX 内核替换 SGLang 1.0.0 的大部分 GPU 内核后，Muse Spark Open（MXFP4）在 8 张 AMD MI350X（TP8/EP8）上，batch size 1–64 的每输出 token 时间（TPOT）降低 19–61%，单卡吞吐提升 1.26–2.6 倍；GSM8K 等基准无显著精度回退。",
+      "background": "Muse Spark Open 是 Meta 的开源权重 MoE 模型，816B 参数、每 token 约 42B 激活，专家层经 AMD Quark 量化为 MXFP4。此前在 AMD 上服务该模型依赖 SGLang 的 Triton/AITER 内核，小 batch 解码时内核启动开销占比高。",
+      "why": "小 batch 解码是交互式推理的典型场景，TPOT 直接决定用户感知延迟。该结果说明在 AMD 硬件上，用硬件原生内核融合可显著压缩启动开销，且精度未受损，为 AMD 推理栈提供了可复用的优化路径。",
+      "next": "若 TLX 内核与 monokernel 集成方式被上游 SGLang 采纳，AMD 上的小 batch 解码性能可能进一步改善；但当前方案把每卡权重占用从 87.4 GB 抬到 186.5 GB、KV 缓存池从 19.2M 缩到 3.1M token，能否在显存受限部署中落地仍待观察。",
+      "confidence": "中",
+      "importance": 3,
+      "terms": [
+        {
+          "term": "TPOT",
+          "gloss": "Time Per Output Token，每输出一个 token 的平均耗时，衡量解码延迟的核心指标，数值越低越好。"
+        },
+        {
+          "term": "monokernel",
+          "gloss": "把一层解码所需的多个内核合并成单次启动的融合内核，以减少内核启动开销，小 batch 场景收益最大。"
+        }
+      ],
+      "sources": [
+        {
+          "name": "PyTorch Blog",
+          "url": "https://pytorch.org/blog/faster-muse-spark-open-decoding-on-amd-mi350x-with-tlx-kernels/"
+        }
+      ]
+    },
+    {
+      "title": "美众议院民主党传唤五家AI公司CEO二月作证",
+      "what": "据 CNBC 报道，即将出任众议院能源与商业委员会主席的 Frank Pallone 宣布，Anthropic 的 Dario Amodei、Alphabet 的 Sundar Pichai、Meta 的 Mark Zuckerberg、OpenAI 的 Sam Altman 和 SpaceX 的 Elon Musk 将于 2 月 9 日出席听证会。Pallone 称美国民众希望国会为 AI 制定规则。同日，参议员 Bernie Sanders 也致信上述五人及微软 CEO Satya Nadella，要求公开作证。",
+      "background": "民主党在 2026 年中期选举中赢得众议院和参议院多数，将于 1 月接管两院，并承诺为 AI 设立监管护栏。众议院议长人选 Hakeem Jeffries 已于 12 月发布 AI「权利法案」，列出 AI 安全、劳动者保护和网络安全等优先事项。此次听证是民主党接管国会后的首批重大动作之一。",
+      "why": "这是美国国会首次集中传唤前沿 AI 公司负责人就监管规则公开表态，听证内容可能影响后续立法方向。Sanders 的信件把议题扩展到就业、退休金、儿童心理健康和隐私，显示监管压力不只来自安全议题，也来自经济与社会影响。",
+      "next": "若听证按计划在 2 月 9 日举行，民主党可能据此推动可执行的 AI 监管立法；但具体条文和两党共识程度仍不确定。Sanders 尚未确定作证日期，其委员会是否另行举行听证也待观察。",
+      "confidence": "中",
+      "importance": 3,
+      "terms": [],
+      "sources": [
+        {
+          "name": "CNBC Technology",
+          "url": "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "Hacker News",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "Techmeme",
+      "count": 15,
+      "error": ""
+    },
+    {
+      "name": "TechCrunch",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "The Verge",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "Ars Technica",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "Wired",
+      "count": 50,
+      "error": ""
+    },
+    {
+      "name": "MIT Technology Review",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "VentureBeat AI",
+      "count": 0,
+      "error": "请求失败"
+    },
+    {
+      "name": "The Register",
+      "count": 0,
+      "error": "请求失败"
+    },
+    {
+      "name": "Engadget",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "IEEE Spectrum",
+      "count": 30,
+      "error": ""
+    },
+    {
+      "name": "Tom's Hardware",
+      "count": 50,
+      "error": ""
+    },
+    {
+      "name": "Hugging Face Blog",
+      "count": 60,
+      "error": ""
+    },
+    {
+      "name": "OpenAI News",
+      "count": 60,
+      "error": ""
+    },
+    {
+      "name": "Google DeepMind",
+      "count": 60,
+      "error": ""
+    },
+    {
+      "name": "NVIDIA Blog",
+      "count": 18,
+      "error": ""
+    },
+    {
+      "name": "Microsoft Research",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "Import AI",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "Simon Willison",
+      "count": 30,
+      "error": ""
+    },
+    {
+      "name": "SemiAnalysis",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "arXiv cs.AI",
+      "count": 25,
+      "error": ""
+    },
+    {
+      "name": "arXiv cs.LG",
+      "count": 25,
+      "error": ""
+    },
+    {
+      "name": "Reddit r/MachineLearning",
+      "count": 0,
+      "error": "请求失败"
+    },
+    {
+      "name": "Reddit r/LocalLLaMA",
+      "count": 0,
+      "error": "请求失败"
+    },
+    {
+      "name": "GitHub Trending",
+      "count": 11,
+      "error": ""
+    },
+    {
+      "name": "Google Research",
+      "count": 60,
+      "error": ""
+    },
+    {
+      "name": "Apple ML Research",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "AWS Machine Learning",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "PyTorch Blog",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "BAIR",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "CNBC Technology",
+      "count": 30,
+      "error": ""
+    },
+    {
+      "name": "Crunchbase News",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "Platformer",
+      "count": 15,
+      "error": ""
+    },
+    {
+      "name": "Sifted",
+      "count": 24,
+      "error": ""
+    },
+    {
+      "name": "Data Center Dynamics",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "EE Times",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "GitHub Blog",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "Lobsters",
+      "count": 25,
+      "error": ""
+    },
+    {
+      "name": "The New Stack",
+      "count": 0,
+      "error": "请求失败"
+    },
+    {
+      "name": "InfoQ 英文",
+      "count": 15,
+      "error": ""
+    },
+    {
+      "name": "TLDR AI",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "arXiv cs.CL",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "arXiv cs.CV",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "雷峰网",
+      "count": 0,
+      "error": "请求失败"
+    },
+    {
+      "name": "量子位",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "钛媒体",
+      "count": 19,
+      "error": ""
+    },
+    {
+      "name": "IT之家",
+      "count": 60,
+      "error": ""
+    },
+    {
+      "name": "新浪科技",
+      "count": 15,
+      "error": ""
+    },
+    {
+      "name": "Solidot",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "爱范儿",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "少数派",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "阮一峰的网络日志",
+      "count": 3,
+      "error": ""
+    },
+    {
+      "name": "InfoQ 中文",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "OSCHINA",
+      "count": 50,
+      "error": ""
+    },
+    {
+      "name": "极客公园",
+      "count": 30,
+      "error": ""
+    },
+    {
+      "name": "界面新闻",
+      "count": 30,
+      "error": ""
+    }
+  ],
+  "degraded": false,
+  "degraded_reason": ""
+}
