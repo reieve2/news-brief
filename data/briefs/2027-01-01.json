@@ -1,0 +1,414 @@
+{
+  "date": "2027-01-01",
+  "generated_at": "11:31",
+  "cards": [
+    {
+      "title": "SpaceXSI 推出 Grok 5 测试版，首次回复提速约 60%",
+      "what": "SpaceXSI 于北京时间 1 月 1 日凌晨推出 Grok 5 测试版，首批面向 Ultra 订阅用户和受邀测试者开放。官方称换用新模型后，Grok Bot 首次回复速度提升约 60%，一轮对话提速约 25% 至 40%。Grok 5 主攻编程和工程领域，在 Artificial Analysis 智能指数测试中得分从 Grok 4.7 的 34 分升至 60 分。",
+      "background": "马斯克在 X 平台透露，Grok 5 于去年 12 月 12 日才开始训练，几乎每天快速迭代。SpaceXSI 把自家工程师设计可重复使用火箭制导系统时遇到的实际难题搬进了测试。测试期间 API 每百万输入 Token 收费 2 美元、输出 6 美元，一律半价。",
+      "why": "官方公布的智能指数得分 60 分，领先 Gemini 4 Neon 1 分、落后 GPT-6.3 Astra 1 分，Claude Opus 5.6 为 65 分，说明头部模型差距已收窄到个位数。首次回复提速约 60% 直接改善交互体验，编程与工程场景也是付费用户最集中的需求。",
+      "next": "若马斯克所说属实，百万 Token 上下文版本预计未来几天发布，测试范围可能从 Ultra 订阅用户扩大到更多申请者。但上述成绩均为官方公布，尚缺独立复现；后续值得观察第三方评测是否给出相近分数，以及半价 API 结束后定价是否维持。",
+      "confidence": "中",
+      "importance": 5,
+      "terms": [
+        {
+          "term": "Token",
+          "gloss": "模型处理文本的基本单位，一个 Token 大致对应一个词或词的一部分；API 按输入和输出的 Token 数量计费。"
+        }
+      ],
+      "sources": [
+        {
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/050/682.htm"
+        }
+      ]
+    },
+    {
+      "title": "OpenAI 开源 55 篇 AI 生成研究手稿",
+      "what": "OpenAI 在 2026 年最后一天更新 GitHub 数学研究项目，一次性公布 55 篇由内部 AI 模型生成的研究手稿，涵盖数论、广义相对论、流体力学和牛顿多体引力。其中一篇宣称在四维真空时空中构造出裸奇点，使弱、强宇宙监督猜想同时失效。全部手稿仅署名 OpenAI，未经同行评审，OpenAI 称成果处于不同验证阶段，未形式化验证的部分可能有问题。",
+      "background": "这批手稿指向彭罗斯等人提出的宇宙监督猜想，以及纳维-斯托克斯方程、黎曼猜想等长期未解问题。OpenAI 未公布生成论文的模型名称，仓库说明仅将其定性为“原始研究数据”。据报道，宇宙监督猜想相关论文的形式化证明文件已公开，但尚无外部专家核查结论。",
+      "why": "若结论成立，将动摇广义相对论中黑洞遮蔽奇点与决定论的基础，并触及千禧年难题。但手稿未经同行评审、部分缺少可机检的形式化证明，OpenAI 自己也承认可能存在问题，因此目前只能视为待验证的宣称，而非已确立的数学结果。",
+      "next": "接下来取决于外部数学家和物理学家能否复核这些手稿，尤其是已公开形式化证明文件的宇宙监督猜想论文。若核查发现漏洞，这批成果的可信度会受质疑；若部分结论被确认，AI 生成数学证明的验证流程可能成为讨论焦点。",
+      "confidence": "中",
+      "importance": 5,
+      "terms": [
+        {
+          "term": "形式化证明",
+          "gloss": "用可被计算机逐步检查的形式语言写出的证明，每一步推理都能由证明助手自动核验，从而不依赖人工审阅。"
+        },
+        {
+          "term": "裸奇点",
+          "gloss": "没有被黑洞事件视界遮住的时空奇点，理论上外界可以直接观测到它，因此会破坏广义相对论的经典决定论。"
+        }
+      ],
+      "sources": [
+        {
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/050/719.htm"
+        }
+      ]
+    },
+    {
+      "title": "SpaceX 向 FCC 申请部署 605 颗月球卫星",
+      "what": "据 Data Center Dynamics 报道，SpaceX 已向美国联邦通信委员会（FCC）提交申请，计划部署 605 颗卫星，用于名为「Lunarlink」的月球网络。报道称这是「Starlink for the Moon」。材料未披露卫星轨道、频段、发射时间表或服务对象等细节。",
+      "background": "SpaceX 的 Starlink 已在近地轨道运行多年，此次申请把卫星通信延伸到月球。材料未说明申请的具体时间与背景，也未提及与 NASA 或其他月球任务的关系；正文节选中另有一条关于 Oracle 完成 OpenAI 得州 Abilene 园区的无关内容。",
+      "why": "若获批，这将是首个面向月球的商业卫星通信网络申请，可能为月球着陆器、轨道站和未来月面设施提供通信与导航中继。对关注太空基础设施的从业者，它标志着通信网络从地球轨道向地月空间扩展。",
+      "next": "后续取决于 FCC 的审批进度与频谱分配，也取决于月球任务的实际需求。若审批顺利，SpaceX 可能先以少量卫星验证地月链路，再逐步扩容；但材料未给出时间表，这一路径只是推测。",
+      "confidence": "中",
+      "importance": 4,
+      "terms": [],
+      "sources": [
+        {
+          "name": "Data Center Dynamics",
+          "url": "https://www.datacenterdynamics.com/en/news/spacex-files-with-fcc-for-605-satellite-lunarlink-deployment-for-moon-network/"
+        }
+      ]
+    },
+    {
+      "title": "Xcel Energy 签下 20 年 4.4GW 超大规模数据中心供电协议",
+      "what": "据 Data Center Dynamics 报道，Xcel Energy 与一家超大规模数据中心客户签署为期 20 年、容量 4.4GW 的供电协议，公司称需要为此追加约 80 亿美元资本开支。报道未披露客户名称，也未说明项目选址和投运时间。",
+      "background": "AI 数据中心的用电需求正从数兆瓦级转向吉瓦级，电力供应成为选址和建设进度的主要约束。同一来源的报道提到，Oracle 已于 2026 年 12 月提前完成 OpenAI 在得州 Abilene 的 Stargate 园区，这类项目对长期、大容量供电合同的需求正在上升。",
+      "why": "20 年期、4.4GW 的合同把电力从配套条件变成长期资产承诺，80 亿美元追加开支意味着成本会通过电价或费率结构传导。对从业者而言，这是判断数据中心选址、并网排队和电力成本趋势的一个具体参照。",
+      "next": "若此类长期大额合同继续增加，公用事业公司可能面临监管审查，要求把新增资本开支在数据中心客户与普通用户之间分摊。前提是监管机构介入费率设计，且后续项目规模维持当前水平。",
+      "confidence": "中",
+      "importance": 4,
+      "terms": [
+        {
+          "term": "超大规模数据中心",
+          "gloss": "指由云厂商或大型科技公司运营、规模通常在数十兆瓦以上的数据中心园区，特点是自建自营、按集群批量部署服务器。"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Data Center Dynamics",
+          "url": "https://www.datacenterdynamics.com/en/news/xcel-energy-enters-into-20-year-44gw-hyperscale-data-center-energy-deal/"
+        }
+      ]
+    },
+    {
+      "title": "Snap 与 38 州达成最高 5 亿美元儿童安全和解",
+      "what": "Snap 同意向 38 个州、领地及华盛顿特区支付约 3.5 亿美元，分八年支付，若更多州加入总额可升至 5 亿美元，另含与内华达州就未成年人使用 Snapchat 达成的同意判决。和解需各州法院批准，2 月 1 日生效。Snap 将改造青少年功能：聊天记录默认保留七天而非 24 小时，并默认自动模糊可能含裸露内容的照片。",
+      "background": "这是社交平台儿童安全和解潮的最新一笔。Meta 在 8 月以 167 亿美元与州总检察长联盟达成标志性和解；上月 Snap 还就两名青少年指控平台成瘾、造成心理困扰的案件达成保密和解。加州总检察长称，Snap 的和解让各州更接近触发 Meta 和解中约定的额外付款与更严格禁令条款。",
+      "why": "和解把「默认设置」变成监管抓手：聊天留存期延长、裸露内容自动模糊、家长控制扩展，都会改变青少年产品的默认设计。对从业者而言，这意味着儿童安全不再只是合规条款，而是直接影响产品架构与默认参数。",
+      "next": "若更多州在 2 月 1 日生效前加入，总额可能接近 5 亿美元上限。按加州总检察长的说法，其他平台跟进后可能触发 Meta 和解中的额外付款与禁令条款，因此后续看点在于 YouTube、TikTok 等是否接受类似默认设置改造。",
+      "confidence": "中",
+      "importance": 3,
+      "terms": [],
+      "sources": [
+        {
+          "name": "CNBC Technology",
+          "url": "https://www.cnbc.com/2026/12/30/snap-to-pay-up-to-500-million-in-settlement-child-social-media-use.html"
+        }
+      ]
+    },
+    {
+      "title": "AlphaBelief 在变筹码多人扑克中击败职业选手",
+      "what": "arXiv 论文称，AlphaBelief 是首个在筹码与规则可变的多人扑克中击败顶尖职业选手的 AI。它仅靠单台服务器上的自我对弈训练一个模型，不使用人类对局数据，并在牌桌上实时计算每个决策。在三种规则变体、每手重新抽取筹码的 12,000 余手对局中，两名前 100 名职业选手各对阵五个 AlphaBelief 副本，合计每手估计亏损 97±38 毫大盲。",
+      "background": "扑克长期是不完全信息博弈的 AI 基准。此前系统只在固定筹码和规则下击败过职业选手，而真实牌桌两者都会变化。论文把这一设定作为主要难点，并用自我对弈加实时搜索来应对。",
+      "why": "若结果成立，说明单一自我对弈模型加实时搜索能泛化到规则和筹码持续变化的多人牌桌，而不依赖人类数据或针对固定设定调参。这对不完全信息博弈和实时决策研究有参考价值。",
+      "next": "接下来值得关注的是代码与网站公开后能否复现，以及该结果是否经独立评测验证。若复现成立，类似方法可能被用于其他规则多变的多人决策场景；但论文目前仅给出作者自述的对局数据。",
+      "confidence": "中",
+      "importance": 3,
+      "terms": [
+        {
+          "term": "毫大盲",
+          "gloss": "扑克中常用的收益单位，1 毫大盲等于 1/1000 个大盲注，用于衡量每手牌的期望收益。"
+        }
+      ],
+      "sources": [
+        {
+          "name": "arXiv cs.AI",
+          "url": "https://arxiv.org/abs/2612.50198v1"
+        },
+        {
+          "name": "arXiv cs.LG",
+          "url": "https://arxiv.org/abs/2612.50198v1"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "Hacker News",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "Techmeme",
+      "count": 15,
+      "error": ""
+    },
+    {
+      "name": "TechCrunch",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "The Verge",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "Ars Technica",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "Wired",
+      "count": 50,
+      "error": ""
+    },
+    {
+      "name": "MIT Technology Review",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "VentureBeat AI",
+      "count": 0,
+      "error": "请求失败"
+    },
+    {
+      "name": "The Register",
+      "count": 50,
+      "error": ""
+    },
+    {
+      "name": "Engadget",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "IEEE Spectrum",
+      "count": 30,
+      "error": ""
+    },
+    {
+      "name": "Tom's Hardware",
+      "count": 50,
+      "error": ""
+    },
+    {
+      "name": "Hugging Face Blog",
+      "count": 60,
+      "error": ""
+    },
+    {
+      "name": "OpenAI News",
+      "count": 60,
+      "error": ""
+    },
+    {
+      "name": "Google DeepMind",
+      "count": 60,
+      "error": ""
+    },
+    {
+      "name": "NVIDIA Blog",
+      "count": 18,
+      "error": ""
+    },
+    {
+      "name": "Microsoft Research",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "Import AI",
+      "count": 0,
+      "error": "请求失败"
+    },
+    {
+      "name": "Simon Willison",
+      "count": 30,
+      "error": ""
+    },
+    {
+      "name": "SemiAnalysis",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "arXiv cs.AI",
+      "count": 25,
+      "error": ""
+    },
+    {
+      "name": "arXiv cs.LG",
+      "count": 25,
+      "error": ""
+    },
+    {
+      "name": "Reddit r/MachineLearning",
+      "count": 0,
+      "error": "请求失败"
+    },
+    {
+      "name": "Reddit r/LocalLLaMA",
+      "count": 0,
+      "error": "请求失败"
+    },
+    {
+      "name": "GitHub Trending",
+      "count": 16,
+      "error": ""
+    },
+    {
+      "name": "Google Research",
+      "count": 60,
+      "error": ""
+    },
+    {
+      "name": "Apple ML Research",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "AWS Machine Learning",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "PyTorch Blog",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "BAIR",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "CNBC Technology",
+      "count": 30,
+      "error": ""
+    },
+    {
+      "name": "Crunchbase News",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "Platformer",
+      "count": 15,
+      "error": ""
+    },
+    {
+      "name": "Sifted",
+      "count": 24,
+      "error": ""
+    },
+    {
+      "name": "Data Center Dynamics",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "EE Times",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "GitHub Blog",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "Lobsters",
+      "count": 25,
+      "error": ""
+    },
+    {
+      "name": "The New Stack",
+      "count": 0,
+      "error": "请求失败"
+    },
+    {
+      "name": "InfoQ 英文",
+      "count": 15,
+      "error": ""
+    },
+    {
+      "name": "TLDR AI",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "arXiv cs.CL",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "arXiv cs.CV",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "雷峰网",
+      "count": 0,
+      "error": "请求失败"
+    },
+    {
+      "name": "量子位",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "钛媒体",
+      "count": 0,
+      "error": ""
+    },
+    {
+      "name": "IT之家",
+      "count": 60,
+      "error": ""
+    },
+    {
+      "name": "新浪科技",
+      "count": 15,
+      "error": ""
+    },
+    {
+      "name": "Solidot",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "爱范儿",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "少数派",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "阮一峰的网络日志",
+      "count": 3,
+      "error": ""
+    },
+    {
+      "name": "InfoQ 中文",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "OSCHINA",
+      "count": 50,
+      "error": ""
+    },
+    {
+      "name": "极客公园",
+      "count": 30,
+      "error": ""
+    },
+    {
+      "name": "界面新闻",
+      "count": 30,
+      "error": ""
+    }
+  ],
+  "degraded": false,
+  "degraded_reason": ""
+}
