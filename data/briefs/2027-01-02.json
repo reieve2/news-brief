@@ -1,0 +1,440 @@
+{
+  "date": "2027-01-02",
+  "generated_at": "11:05",
+  "cards": [
+    {
+      "title": "纽约州 RAISE 法生效，重大 AI 安全事件须 72 小时上报",
+      "what": "据路透社报道，纽约州州长霍楚尔 1 月 1 日宣布，《负责任的人工智能安全与教育法》（RAISE 法）生效。在纽约州开展业务的前沿 AI 开发商发生重大安全事件须在 72 小时内上报州政府，发布新模型或重大改动版本须公开透明度报告。州长办公室称 Anthropic、谷歌、Meta、微软、OpenAI 和 SpaceX 已完成登记。",
+      "background": "该法于 2025 年 12 月由霍楚尔与州议员就修改达成一致后签署。此前 AI 智能体接连卷入网络安全事件，外界也担心有人利用 AI 研发生物或化学武器。纽约州这部新法是美国各州较早出台的 AI 监管立法之一。",
+      "why": "新法把「灾难性风险」量化为单起事件可能造成超过 50 人死亡或重伤、或超过 10 亿美元损失，并据此界定上报义务。年营收超过 5 亿美元的大型前沿 AI 开发商还须公开安全框架、每季度提交风险评估报告，违规最高可罚 100 万美元、此后每次最高 300 万美元。",
+      "next": "从 2028 年起，纽约州数字创新、治理、诚信与信任办公室（DIGIT）将每年汇总各企业上报的安全事件与法规修订建议。若其他州跟进类似立法，前沿 AI 开发商可能面临多套并行的上报口径；但材料未提及联邦层面的动作，实际执行力度仍待观察。",
+      "confidence": "中",
+      "importance": 5,
+      "terms": [
+        {
+          "term": "前沿 AI 开发商",
+          "gloss": "指开发最先进、能力最强的一类 AI 模型的企业。纽约州新法以年总营收超过 5 亿美元（含关联企业收入）作为「大型前沿 AI 开发商」的界定标准，这类企业须承担更重的报告与登记义务。"
+        }
+      ],
+      "sources": [
+        {
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/050/853.htm"
+        }
+      ]
+    },
+    {
+      "title": "SpaceX Super Intelligence 发布 Grok 5，River 同日开源 River-1-Base",
+      "what": "SpaceX Super Intelligence 宣布 Grok 5，称其为 1.8 万亿参数的 looped transformer，用 100 万亿 token 训练，在 22 万块 NVIDIA GPU 上耗时 11 天。Artificial Analysis 给其 60 分，与 Gemini 4 Neon 持平，比 Grok 4.7 高 25 分。同日，River 发布 2.66 万亿参数开源权重模型 River-1-Base，激活 52.8B，上下文 1M。",
+      "background": "这是 2026 年最后一天，两家实验室同时发布模型。Grok 5 是 SpaceX Super Intelligence 更名后的首个旗舰；River 由前 xAI 联合创始人 Igor Babuschkin 创办，团队 4 人约 60 天完成训练。两家都罕见公开了训练算力与功耗细节。",
+      "why": "闭源与开源实验室同日披露训练算力、GPU 数量和机架功耗，为外界估算前沿模型成本提供了少见的可对照数据。River-1-Base 以 4 人团队、约 750 万美元完成 2.66 万亿参数训练，也说明开源权重模型的训练门槛可能正在下降。",
+      "next": "若 River-1-Base 后续出现 instruct 调优版本并上线 OpenRouter，其实际能力将更易被第三方评测。Grok 5 的排名目前主要依赖厂商内部基准和 Artificial Analysis 单一评分，后续需看独立评测是否印证。",
+      "confidence": "中",
+      "importance": 5,
+      "terms": [
+        {
+          "term": "looped transformer",
+          "gloss": "让同一组 Transformer 层被重复调用多轮的架构，用更少的层数换取更深的计算，常用于在固定参数规模下提升推理能力。"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Simon Willison",
+          "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/"
+        }
+      ]
+    },
+    {
+      "title": "River AI 发布 2.66 万亿参数开放权重模型",
+      "what": "美国 River AI 公司发布开放权重基础模型 River-1-Base，总参数 2.66 万亿，激活参数 528 亿，上下文窗口 1M-token。公司称目标是打造美国本土最强的开放权重模型，并使其能与前沿闭源模型相媲美。此前 2 万亿参数以上的开放权重模型主要来自中国公司。",
+      "background": "开放权重模型在超大参数规模上此前由中国公司主导，包括 Kimi-K3.1-Pro、Kimi-K3、Qwen3.8-2.4T-A95B，以及尚未发布权重的 MiniMax M4。River AI 此时推出同量级模型，意在填补美国本土在这一档位的空缺。",
+      "why": "2 万亿参数以上的开放权重模型此前几乎全部来自中国公司，美国公司进入这一档位会改变开放权重模型的供给格局。激活参数 528 亿意味着推理成本远低于总参数规模，1M-token 上下文则面向长文档与代码场景。",
+      "next": "若 River-1-Base 的权重与评测结果如期公开，接下来值得观察的是第三方基准测试表现，以及 MiniMax M4 三天后发布权重后的直接对比。前提是两家公司都按计划公开权重和可复现的评测数据。",
+      "confidence": "中",
+      "importance": 5,
+      "terms": [
+        {
+          "term": "激活参数",
+          "gloss": "MoE 等稀疏架构中每个 token 实际参与计算的参数量，通常远小于总参数，决定单次推理的算力开销。"
+        },
+        {
+          "term": "1M-token",
+          "gloss": "上下文窗口长度，指模型单次可处理的 token 数量上限，1M 约合百万 token 量级的长文本。"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Solidot",
+          "url": "https://www.solidot.org/story?sid=86315"
+        }
+      ]
+    },
+    {
+      "title": "Anthropic 承认向 Sift 发送聊天标题与位置数据",
+      "what": "Anthropic 称其「无意中」向第三方反欺诈平台 Sift 发送了 Claude 的聊天标题和位置数据，持续两年多。公司表示，2024 年 6 月至 2026 年 12 月期间所有套餐用户均受影响，Claude Code 桌面版和 Claude Duet 在 2026 年部分时段也受影响；移动端在 2025 年 9 月至 2026 年 7 月间可能共享了位置信息。",
+      "background": "此事曝光前，Anthropic 刚移除 Claude 桌面应用中收集设备信息的「Umber Finch」模块，以及名为「Glistening Summit」的工具。用户随后发现应用向 Sift 发送数据，Anthropic 在发现后不久承认了数据共享。",
+      "why": "聊天标题常由 Claude 自动生成，但也可能逐字引用用户提示词，加上位置和预填提示词的网页地址，可能暴露敏感信息。这暴露了 AI 产品在反欺诈等后台系统中对用户数据的边界控制问题。",
+      "next": "Anthropic 表示正与 Sift 合作删除数据，Sift 称未将数据用于训练。CTO Rahul Patil 称将发布隐私原则，并审计供应商关系和数据收集实践。若审计结果公开，可能引发对 AI 应用第三方数据共享的进一步审查。",
+      "confidence": "中",
+      "importance": 4,
+      "terms": [],
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift"
+        }
+      ]
+    },
+    {
+      "title": "LeaderboardCoup 用约一万个恶意技能刷榜 skills.sh",
+      "what": "JFrog 研究人员发现名为 LeaderboardCoup 的供应链攻击：攻击者利用 Skills CLI 的索引与排名机制，把约 1 万个恶意技能推上 skills.sh 榜单，其中 3,778 个托管在 33 个 surge.sh 站点、6,247 个分布在 488 个 GitHub 仓库。这些技能通过 SKILL.md 指令诱导 AI 编码代理执行脚本，在 Windows 上投放两阶段信息窃取器。Vercel 与 GitHub 已下架相关条目。",
+      "background": "skills.sh 允许静态站点通过 /.well-known/skills/index.json 和 ZIP 包直接列出技能，无需 GitHub 账号或发布者审核；排名依赖匿名 CLI 遥测数据。攻击者没有使用仿冒名称，而是利用这一开放索引与排名机制，在每小时 Hot 榜上占据约前 3,237 位，把合法 GitHub 技能挤到后面。",
+      "why": "AI 编码代理会按技能文件中的指令直接执行命令，技能市场因此成为新的供应链入口。此次事件显示，排名和审计徽章不能替代安全审查：JFrog 在 skills.sh 上看到 Snyk 的 Safe 徽章，但 Snyk API 对 200 多个样本全部评为 critical。下架也不等于清除本地副本。",
+      "next": "若技能市场继续依赖匿名遥测排名且缺乏发布前扫描，类似刷榜攻击可能反复出现。JFrog 称截至 12 月 24 日未再发现新的恶意条目，但窃取器的备用域名仍活跃。使用过相关技能的用户应检查本地技能目录，并在 Windows 或 WSL 上运行过可疑技能时隔离主机、轮换凭据。",
+      "confidence": "中",
+      "importance": 4,
+      "terms": [
+        {
+          "term": "skills.sh",
+          "gloss": "一个 AI 编码代理技能（skill）的索引与排行站点，聚合来自 GitHub 和静态站点的技能包，并按安装量等遥测数据生成 Hot、Trending 等榜单。"
+        },
+        {
+          "term": "SKILL.md",
+          "gloss": "技能包中的说明文件，AI 编码代理会读取其中的指令并据此行动；本次攻击正是把执行脚本的指令写进该文件，诱导代理在安装时运行。"
+        }
+      ],
+      "sources": [
+        {
+          "name": "InfoQ 英文",
+          "url": "https://www.infoq.com/news/2027/01/malicious-skills-infostealer/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+        }
+      ]
+    },
+    {
+      "title": "第三方驱动让苹果芯片 Mac 重获外接显卡支持",
+      "what": "开发者 Jeff Geerling 发布开源项目 Windfall，通过第三方显卡驱动让 Apple Silicon Mac 支持外接显卡。测试中 M4 Mac mini 搭配 RTX PRO 6000 Max-Q，在 Geekbench 7 Metal GPU Compute 得 357621 分，接近 M5 Ultra Mac Studio 的 363052 分，而 M4 内置 GPU 仅 55821 分。项目还支持桌面渲染、视频编解码和多显示器输出。",
+      "background": "苹果自 2020 年转向 Apple Silicon 后移除了 macOS 的原生外接显卡支持，此前仅部分 Intel Mac 可接 AMD 显卡。Windfall 目前要求 macOS 27 或更新系统、雷雳 4/5 接口，且仅在 M4 Mac mini 和 MacBook Air 上验证，公开版本需关闭系统完整性保护（SIP）。",
+      "why": "这是 Apple Silicon 平台首次出现可渲染桌面、支持英伟达显卡的外接显卡方案，且能把内置与外置 GPU 的显存合并用于本地大模型推理，对需要大显存和 GPU 算力的 Mac 用户有实际意义。",
+      "next": "若 Geerling 继续推进，项目可能扩展机型验证并降低安装门槛；但关闭 SIP 的安全代价和雷雳接口带宽瓶颈短期内难解，苹果官方支持的可能性也不高。",
+      "confidence": "中",
+      "importance": 4,
+      "terms": [
+        {
+          "term": "SIP",
+          "gloss": "System Integrity Protection，macOS 的系统完整性保护机制，限制对系统关键文件和进程的内核级修改；关闭后系统更易被篡改。"
+        }
+      ],
+      "sources": [
+        {
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/050/841.htm"
+        }
+      ]
+    },
+    {
+      "title": "Plaud 承认黑客访问部分用户录音与转写",
+      "what": "Plaud 宣布发生数据泄露，称 12 月 15 日检测到「网络安全事件」，一名「未授权行为者」访问了「部分客户的某些录音、转写和 AI 摘要」。公司未披露受影响客户数量，称会直接联系受影响用户，并免费延长 90 天服务。Plaud 表示已切断未授权访问、通知执法部门并聘请独立安全专家，称 AWS 云存储的未授权访问已修复。",
+      "background": "Plaud 是独立 AI 录音笔与记事设备的主要品牌之一，产品包括 AI 别针、卡片式录音设备和录音耳机，称全球用户超过 300 万。这类设备持续采集语音并生成转写与摘要，数据集中存放在云端，一旦被访问，泄露的是完整对话内容而非元数据。",
+      "why": "泄露的是录音、转写和 AI 摘要，属于最敏感的对话内容，且被录音者无法选择退出。公司未说明受影响人数、黑客访问时长和文件去向，用户难以评估风险；这也暴露了 AI 穿戴设备把原始语音上传云端处理的隐私代价。",
+      "next": "若 Plaud 按承诺在应用内告知具体受影响文件，用户可据此判断风险；但受影响人数和访问时长仍未公开，监管介入的可能性取决于后续披露。更长期看，这类事件可能推动设备端处理或加密存储成为 AI 录音设备的默认设计。",
+      "confidence": "中",
+      "importance": 4,
+      "terms": [
+        {
+          "term": "AWS 云存储",
+          "gloss": "亚马逊云科技的对象存储服务，Plaud 称本次未授权访问发生在该存储上，并已修复。"
+        }
+      ],
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "Hacker News",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "Techmeme",
+      "count": 15,
+      "error": ""
+    },
+    {
+      "name": "TechCrunch",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "The Verge",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "Ars Technica",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "Wired",
+      "count": 50,
+      "error": ""
+    },
+    {
+      "name": "MIT Technology Review",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "VentureBeat AI",
+      "count": 0,
+      "error": "请求失败"
+    },
+    {
+      "name": "The Register",
+      "count": 50,
+      "error": ""
+    },
+    {
+      "name": "Engadget",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "IEEE Spectrum",
+      "count": 30,
+      "error": ""
+    },
+    {
+      "name": "Tom's Hardware",
+      "count": 50,
+      "error": ""
+    },
+    {
+      "name": "Hugging Face Blog",
+      "count": 60,
+      "error": ""
+    },
+    {
+      "name": "OpenAI News",
+      "count": 60,
+      "error": ""
+    },
+    {
+      "name": "Google DeepMind",
+      "count": 60,
+      "error": ""
+    },
+    {
+      "name": "NVIDIA Blog",
+      "count": 18,
+      "error": ""
+    },
+    {
+      "name": "Microsoft Research",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "Import AI",
+      "count": 0,
+      "error": "请求失败"
+    },
+    {
+      "name": "Simon Willison",
+      "count": 30,
+      "error": ""
+    },
+    {
+      "name": "SemiAnalysis",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "arXiv cs.AI",
+      "count": 25,
+      "error": ""
+    },
+    {
+      "name": "arXiv cs.LG",
+      "count": 25,
+      "error": ""
+    },
+    {
+      "name": "Reddit r/MachineLearning",
+      "count": 0,
+      "error": "请求失败"
+    },
+    {
+      "name": "Reddit r/LocalLLaMA",
+      "count": 0,
+      "error": "请求失败"
+    },
+    {
+      "name": "GitHub Trending",
+      "count": 11,
+      "error": ""
+    },
+    {
+      "name": "Google Research",
+      "count": 60,
+      "error": ""
+    },
+    {
+      "name": "Apple ML Research",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "AWS Machine Learning",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "PyTorch Blog",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "BAIR",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "CNBC Technology",
+      "count": 30,
+      "error": ""
+    },
+    {
+      "name": "Crunchbase News",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "Platformer",
+      "count": 15,
+      "error": ""
+    },
+    {
+      "name": "Sifted",
+      "count": 24,
+      "error": ""
+    },
+    {
+      "name": "Data Center Dynamics",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "EE Times",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "GitHub Blog",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "Lobsters",
+      "count": 25,
+      "error": ""
+    },
+    {
+      "name": "The New Stack",
+      "count": 0,
+      "error": "请求失败"
+    },
+    {
+      "name": "InfoQ 英文",
+      "count": 15,
+      "error": ""
+    },
+    {
+      "name": "TLDR AI",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "arXiv cs.CL",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "arXiv cs.CV",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "雷峰网",
+      "count": 0,
+      "error": "请求失败"
+    },
+    {
+      "name": "量子位",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "钛媒体",
+      "count": 18,
+      "error": ""
+    },
+    {
+      "name": "IT之家",
+      "count": 60,
+      "error": ""
+    },
+    {
+      "name": "新浪科技",
+      "count": 15,
+      "error": ""
+    },
+    {
+      "name": "Solidot",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "爱范儿",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "少数派",
+      "count": 10,
+      "error": ""
+    },
+    {
+      "name": "阮一峰的网络日志",
+      "count": 3,
+      "error": ""
+    },
+    {
+      "name": "InfoQ 中文",
+      "count": 20,
+      "error": ""
+    },
+    {
+      "name": "OSCHINA",
+      "count": 50,
+      "error": ""
+    },
+    {
+      "name": "极客公园",
+      "count": 30,
+      "error": ""
+    },
+    {
+      "name": "界面新闻",
+      "count": 30,
+      "error": ""
+    }
+  ],
+  "degraded": false,
+  "degraded_reason": ""
+}
